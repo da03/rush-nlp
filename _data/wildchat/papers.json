@@ -1710,5 +1710,289 @@
     "issue": "44",
     "pages": "37259–37267",
     "publisher": "AAAI Press"
+  },
+  {
+    "id": "ai-observatory",
+    "title": "The AI Observatory: A Public Measure of Real-World AI Use",
+    "authors": [
+      {
+        "given": "Shayne",
+        "family": "Longpre"
+      },
+      {
+        "given": "Anka",
+        "family": "Reuel"
+      },
+      {
+        "given": "Dayeon",
+        "family": "Ki"
+      },
+      {
+        "given": "Cathy Mengying",
+        "family": "Fang"
+      },
+      {
+        "given": "Megan",
+        "family": "Richards"
+      },
+      {
+        "given": "Zhiping",
+        "family": "Zhang"
+      },
+      {
+        "given": "Chuanyang",
+        "family": "Jin"
+      },
+      {
+        "given": "Jenn",
+        "family": "Mickel"
+      },
+      {
+        "given": "Cedric Deslandes",
+        "family": "Whitney"
+      },
+      {
+        "given": "Ahmet",
+        "family": "Üstün"
+      },
+      {
+        "given": "Niloofar",
+        "family": "Mireshghallah"
+      },
+      {
+        "given": "Victor",
+        "family": "Ojewale"
+      },
+      {
+        "given": "Ariel",
+        "family": "Lee"
+      },
+      {
+        "given": "Alex (Sandy)",
+        "family": "Pentland"
+      },
+      {
+        "given": "Tianshi",
+        "family": "Li"
+      },
+      {
+        "given": "Yuntian",
+        "family": "Deng"
+      },
+      {
+        "given": "Mykel",
+        "family": "Kochenderfer"
+      },
+      {
+        "given": "Sara",
+        "family": "Hooker"
+      },
+      {
+        "given": "Sanmi",
+        "family": "Koyejo"
+      }
+    ],
+    "first_public": "2026-08-18",
+    "date_note": "Public launch coverage is dated August 18, 2026. This establishes public availability by that date, not the first manuscript submission. Counts and methods describe the current public PDF checked November 22, 2026.",
+    "date_source": "https://www.washingtonpost.com/business/2026/08/18/ai-observatory-tries-reveal-how-people-really-use-technology/",
+    "year": 2026,
+    "venue": "NeurIPS 2026 Evaluations and Datasets Track",
+    "paper_url": "https://www.dataprovenance.org/ai_observatory.pdf",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "23,158 conversations and 85,633 turns across seven sources. The annotated WildChat sample contains 14,648 conversations, 50,152 turns, and 4,439 users, drawn from unfiltered collection data spanning April 2023–July 2025.",
+    "summary": "Introduces a public measurement platform and a 145-feature taxonomy for comparing real-world AI use across sources, models, and time. WildChat supplies longitudinal conversations and returning-user data; the study connects these to cross-source analyses of tasks, interaction patterns, and sensitive uses.",
+    "finding": "Usage patterns differ substantially across sources. Applying an occupational filter removes 47.9% of the studied conversations, excluding personal, social, cultural, and safety-relevant uses.",
+    "evidence_url": "https://www.dataprovenance.org/ai_observatory.pdf",
+    "evidence_note": "Sections 2–3 and Table 1: sources, sampling, annotation, and analysis. References cite WildChat and WildBench. The public annotation release does not redistribute raw conversations.",
+    "bibtex_key": "longpre2026aiobservatory",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/ai-observatory/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "The AI Observatory: A Public Measure of Real-World AI Use",
+    "citation_type": "paper-conference",
+    "bibtex_type": "inproceedings",
+    "citation_url": "https://www.dataprovenance.org/ai_observatory.pdf",
+    "citation_year": 2026,
+    "citation_note": "NeurIPS 2026 citation follows the authors’ public annotation dataset card. The linked PDF is the public manuscript.",
+    "date_label": "Public availability documented by",
+    "date_source_label": "Dated launch coverage",
+    "container_title": "Proceedings of the 40th Conference on Neural Information Processing Systems",
+    "author_note": "Shayne Longpre, Anka Reuel, and Dayeon Ki are co-first authors.",
+    "dataset_releases": [
+      {
+        "action": "Read",
+        "name": "AI Observatory annotations and citation",
+        "url": "https://huggingface.co/datasets/aiobservatory/annotations"
+      }
+    ],
+    "dataset_release_summary": "The released resource contains annotations rather than raw conversations."
+  },
+  {
+    "id": "dataset-signatures",
+    "title": "Dataset Signatures in Human-LLM Interactions and User Modeling",
+    "authors": [
+      {
+        "given": "Joseph",
+        "family": "Suh"
+      },
+      {
+        "given": "Serina",
+        "family": "Chang"
+      }
+    ],
+    "first_public": "2026-10-04",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2610.05534",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2610.05534",
+    "category": "evaluation",
+    "relationship": "uses",
+    "dataset_version": "Seven conversation datasets, including WildChat-1M and WildChat-4.8M, with controlled comparisons to LMSYS-Chat-1M, ShareGPT, and other interaction sources.",
+    "summary": "Studies how conversation sources differ and how those differences propagate into trained user simulators and assistant evaluations. Uses the AI Observatory taxonomy to compare dataset categories alongside learned source classifiers.",
+    "finding": "Classifiers identify the source from user messages above chance even after taxonomy matching. Dataset choice changes user-model behavior and downstream evaluations.",
+    "evidence_url": "https://arxiv.org/html/2610.05534v1",
+    "evidence_note": "Sections 2–3 and Appendices A–C: dataset sampling, source classifiers, taxonomy matching, and user modeling. Cites WildChat, WildBench, and AI Observatory.",
+    "bibtex_key": "datasetsignatures2026",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/dataset-signatures/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Dataset Signatures in Human-LLM Interactions and User Modeling",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2610.05534",
+    "citation_year": 2026,
+    "citation_note": "arXiv preprint.",
+    "arxiv": "2610.05534",
+    "doi": "10.48550/arXiv.2610.05534"
+  },
+  {
+    "id": "quilt",
+    "title": "QUILT: Query–User Interaction Linguistic Taxonomy",
+    "authors": [
+      {
+        "given": "Yuyang",
+        "family": "Dai"
+      }
+    ],
+    "first_public": "2026-11-06",
+    "date_note": "The proceedings date the conference November 6–10, 2026; the Anthology lists publication in November 2026.",
+    "date_source": "https://aclanthology.org/2026.aacl-long.138/",
+    "year": 2026,
+    "venue": "AACL-IJCNLP 2026",
+    "paper_url": "https://aclanthology.org/2026.aacl-long.138/",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "3,000 English-labeled WildChat dialogues, with task type and expressed expertise annotated from the first user turn.",
+    "summary": "Introduces a joint taxonomy of task intent and query-level expertise expressed in language. Combines model annotation and human review, then evaluates classification and task–expertise-conditioned responses.",
+    "finding": "Debugging queries are disproportionately labeled Expert, and Expert-labeled queries are longer within task categories. Joint task–expertise conditioning improves mean response-calibration scores. These labels describe linguistic evidence, not verified personal competence.",
+    "evidence_url": "https://aclanthology.org/2026.aacl-long.138.pdf",
+    "evidence_note": "Sections 3–6 and appendices: annotation, analysis, classification, and response adaptation. The PDF defines query-level expertise and cites WildChat; this entry follows the full paper rather than the broader wording in the landing-page abstract.",
+    "bibtex_key": "dai-2026-quilt",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/quilt/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "QUILT: Query–User Interaction Linguistic Taxonomy",
+    "citation_type": "paper-conference",
+    "bibtex_type": "inproceedings",
+    "citation_url": "https://aclanthology.org/2026.aacl-long.138/",
+    "citation_year": 2026,
+    "citation_note": "AACL-IJCNLP 2026 proceedings paper.",
+    "date_label": "Conference begins",
+    "date_source_label": "Proceedings metadata",
+    "container_title": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "publisher": "Association for Computational Linguistics",
+    "pages": "3018–3035",
+    "doi": "10.18653/2026.aacl-long.138"
+  },
+  {
+    "id": "ai-altered-linkedin",
+    "title": "Perceived Trust and Transparency in AI-Altered vs. Human-Written LinkedIn Posts",
+    "authors": [
+      {
+        "given": "Thomas Christian",
+        "family": "Joos"
+      },
+      {
+        "given": "Azza",
+        "family": "Bouleimen"
+      },
+      {
+        "given": "Anikó",
+        "family": "Hannák"
+      },
+      {
+        "given": "Nicolò",
+        "family": "Pagan"
+      }
+    ],
+    "first_public": "2026-11-04",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.06660",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2611.06660",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "WildChat conversations are analyzed to derive realistic social-media rewriting prompts; a separate preregistered experiment involves 214 participants.",
+    "summary": "Uses real AI-assisted writing requests from WildChat to design alteration conditions for LinkedIn-style posts. Compares readers’ judgments of human-written posts and versions altered by AI.",
+    "finding": "The experiment detects no overall effect of AI alteration on perceived trustworthiness or transparency. Participants identify AI alteration with 49% accuracy; ratings vary across prompts, models, and posts.",
+    "evidence_url": "https://arxiv.org/html/2611.06660v1",
+    "evidence_note": "Section 3.1: WildChat formative analysis. Subsequent methods and results: preregistered within-subject experiment. Cites the original WildChat paper.",
+    "bibtex_key": "aialteredlinkedin2026",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/ai-altered-linkedin/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Perceived Trust and Transparency in AI-Altered vs. Human-Written LinkedIn Posts",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.06660",
+    "citation_year": 2026,
+    "citation_note": "arXiv preprint.",
+    "arxiv": "2611.06660",
+    "doi": "10.48550/arXiv.2611.06660"
+  },
+  {
+    "id": "kv-cache-token-recovery",
+    "title": "When Shuffling Fails: Token Recovery from Obfuscated KV Caches",
+    "authors": [
+      {
+        "given": "Chengzhi",
+        "family": "Yi"
+      },
+      {
+        "given": "Xiao",
+        "family": "Cheng"
+      },
+      {
+        "given": "Wei",
+        "family": "Song"
+      },
+      {
+        "given": "Haoyu",
+        "family": "Wang"
+      }
+    ],
+    "first_public": "2026-11-18",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.24276",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2611.24276",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "3,000 real user prompts from WildChat, used to evaluate recovery from obfuscated KV caches.",
+    "summary": "Studies how repeated-token calibration defeats shuffled KV-cache obfuscation when secrets are reused across requests. Uses WildChat prompts to test token recovery and evaluates token ordering separately.",
+    "finding": "Reports 100% token-multiset recovery on GPU for the evaluated configurations. Recovering the token multiset does not establish exact original order. Refreshing row-level secrets interrupts transfer of the calibrated attack across requests.",
+    "evidence_url": "https://arxiv.org/html/2611.24276v1",
+    "evidence_note": "Sections III–V: mechanism, attack assumptions, and WildChat evaluation. The abstract and evaluation section differ in model/configuration counts; this entry reports the shared 3,000-prompt scope. Cites WildChat.",
+    "bibtex_key": "kvcachetokenrecovery2026",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/kv-cache-token-recovery/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "When Shuffling Fails: Token Recovery from Obfuscated KV Caches",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.24276",
+    "citation_year": 2026,
+    "citation_note": "arXiv preprint.",
+    "arxiv": "2611.24276",
+    "doi": "10.48550/arXiv.2611.24276"
   }
 ]

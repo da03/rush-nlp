@@ -1,7 +1,7 @@
 {
-  "/wildchat/": "2026-11-14",
-  "/wildchat/about/": "2026-10-19",
-  "/wildchat/data/": "2026-11-11",
+  "/wildchat/": "2026-11-22",
+  "/wildchat/about/": "2026-11-22",
+  "/wildchat/data/": "2026-11-22",
   "/wildchat/papers/adopt-adapt/": "2026-10-19",
   "/wildchat/papers/ai-fiction/": "2026-10-19",
   "/wildchat/papers/ai-fluency/": "2026-10-19",
@@ -35,9 +35,14 @@
   "/wildchat/papers/wildteaming/": "2026-10-19",
   "/wildchat/papers/wildvis/": "2026-10-19",
   "/wildchat/releases/": "2026-11-14",
-  "/wildchat/research/": "2026-11-14",
+  "/wildchat/research/": "2026-11-22",
   "/wildchat/zh/": "2026-11-14",
   "/wildchat/zh/data/": "2026-11-11",
   "/wildchat/zh/papers/wildchat/": "2026-11-14",
-  "/wildchat/zh/releases/": "2026-11-14"
+  "/wildchat/zh/releases/": "2026-11-14",
+  "/wildchat/papers/ai-observatory/": "2026-11-22",
+  "/wildchat/papers/dataset-signatures/": "2026-11-22",
+  "/wildchat/papers/quilt/": "2026-11-22",
+  "/wildchat/papers/ai-altered-linkedin/": "2026-11-22",
+  "/wildchat/papers/kv-cache-token-recovery/": "2026-11-22"
 }

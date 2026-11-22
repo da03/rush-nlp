@@ -1,0 +1,7 @@
+---
+layout: null
+paper_id: kv-cache-token-recovery
+permalink: /wildchat/papers/kv-cache-token-recovery/citation.csl.json
+---
+{%- assign paper = site.data.wildchat.papers | where: 'id', page.paper_id | first -%}
+{% include wildchat/csl.json paper=paper %}
