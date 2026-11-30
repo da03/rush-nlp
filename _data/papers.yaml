@@ -137,6 +137,7 @@ papers:
       paper_url: https://arxiv.org/abs/2611.35225
       pdf_url: https://arxiv.org/pdf/2611.35225
       code: https://github.com/yuntian-group/surfaceprint
+      image: /images/surfaceprint.png
       conference: EACL 2027
       year: 2027
     - title: "Compile by Training: Turning Natural-Language Specifications into Local Neural Functions"
