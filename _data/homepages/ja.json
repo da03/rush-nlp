@@ -8,7 +8,7 @@
     "ハーバード大学 コンピュータサイエンス博士"
   ],
   "intro_html": [
-    "私は自然言語処理と機械学習を研究しています。記号的なプログラムや明示的な推論ステップで行う計算を、ニューラルモデルに学習させることがテーマです。私の研究室では、自然言語による関数の仕様を再利用可能なニューラルプログラムにコンパイルする <a href=\"https://programasweights.com\">ProgramAsWeights</a>、生成モデルで対話的な計算環境をシミュレートする <a href=\"https://neural-os.com\">NeuralOS</a>、そして<a href=\"https://latent-implicit-thinking.github.io/\">暗黙的な思考の連鎖（Implicit CoT）</a>と推論の内在化に取り組んでいます。また、<a href=\"/wildchat/\">WildChat</a> の対話データと <a href=\"https://wildvisualizer.com\">WildVis</a> の分析ツールを通じて、人々が言語モデルをどのように使っているかを調べています。",
+    "私は、小さな特化型モデルを組み合わせてAIシステムを構築しています。目標は、タスクと実行環境のハードウェアに合わせてモデルを生成し、ソフトウェアの中で組み合わせることです。<a href=\"https://programasweights.com\">ProgramAsWeights</a> では、関数の英語による説明を、ローカルで動作する小型モデルの重みに変換するニューラルコンパイラを訓練しています。<a href=\"https://neural-os.com\">NeuralOS</a> では、マウスやキーボードを操作するたびに画面に何が表示されるかを予測し、OSのインターフェースをシミュレートする生成モデルを訓練しています。<a href=\"https://latent-implicit-thinking.github.io/\">暗黙的な思考の連鎖（Implicit CoT）</a>の研究では、小型言語モデルが推論の中間ステップを内部で実行できるように学習させています。また、実際の対話を集めたデータセット <a href=\"/wildchat/\">WildChat</a> と、その対話を探索するために開発したツール <a href=\"https://wildvisualizer.com\">WildVis</a> を使い、人々が言語モデルをどのように利用しているかを調べています。",
     "研究者がこれらのアイデアを試し、評価し、発展させられるよう、オープンソースのシステムと<a href=\"/demos/\">対話型デモ</a>を開発しています。WildChat は OpenAI と Anthropic によるモデルの安全性評価に使われています。ニューラル機械翻訳のオープンソースツールキット <a href=\"https://opennmt.net/\">OpenNMT</a> の共同開発者でもあります。ハーバード大学で <a href=\"https://rush-nlp.com/\">Alexander Rush</a> と <a href=\"https://www.eecs.harvard.edu/shieber/\">Stuart Shieber</a> の指導を受け、コンピュータサイエンスの博士号を取得しました。その後、Allen Institute for AI で <a href=\"https://yejinc.github.io/\">Yejin Choi</a> とともに博士研究員として研究しました。"
   ],
   "vision_label": "問題を解くモデルから、道具を作るモデルへ",
