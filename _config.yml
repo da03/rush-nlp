@@ -8,7 +8,7 @@
 # Site settings
 title: Yuntian Deng
 email: yuntian@uwaterloo.ca
-description: "Yuntian Deng is an Assistant Professor at Waterloo working on ProgramAsWeights, NeuralOS, implicit chain of thought, and real-world language-model use."
+description: "Yuntian Deng is an Assistant Professor at Waterloo working on ProgramAsWeights, NeuralOS, implicit chain of thought, and WildChat"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://yuntiandeng.com" # the base hostname & protocol, without a trailing slash
 twitter_username: yuntiandeng
