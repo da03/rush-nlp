@@ -233,6 +233,10 @@
     "height": 1336,
     "webp": "/images/optimized/unicorn_cropped-jpg.webp"
   },
+  "/images/video-as-weights.png": {
+    "width": 744,
+    "height": 714
+  },
   "/images/wildbench.png": {
     "width": 994,
     "height": 798,

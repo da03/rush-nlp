@@ -140,6 +140,14 @@ papers:
       image: /images/surfaceprint.png
       conference: EACL 2027
       year: 2027
+    - title: "Video-as-Weights: Compiling a Video Once into Parametric and Token Memory"
+      authors: Wentao Zhang, Ian Miao, Chen Qu, Bill Bi, Donna Schut, <strong>Yuntian Deng</strong>, Yale Song
+      paper_url: https://arxiv.org/abs/2611.28221
+      pdf_url: https://arxiv.org/pdf/2611.28221
+      html_url: https://arxiv.org/html/2611.28221v1
+      image: /images/video-as-weights.png
+      conference: arXiv 2026
+      year: 2026
     - title: "Compile by Training: Turning Natural-Language Specifications into Local Neural Functions"
       authors: <strong>Yuntian Deng</strong>, Pengyu Nie, Stuart Shieber
       paper_url: https://aclanthology.org/2026.emnlp-demos.78/
