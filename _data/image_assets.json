@@ -67,6 +67,11 @@
     "height": 656,
     "webp": "/images/optimized/cifar-synthetic-evidence-png.webp"
   },
+  "/images/cikm-visual-evidence.png": {
+    "width": 904,
+    "height": 684,
+    "webp": "/images/optimized/cikm-visual-evidence-png.webp"
+  },
   "/images/claudish.png": {
     "width": 910,
     "height": 531,
