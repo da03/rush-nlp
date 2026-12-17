@@ -448,6 +448,12 @@ papers:
       code: 
       image: /images/ICDAR19_table.png
       year: 2019
+    - title: "Visual Attention Model for Cross-Sectional Stock Return Prediction and End-to-End Multimodal Market Representation Learning"
+      authors: Ran Zhao, <strong>Yuntian Deng</strong>, Mark Dredze, Arun Verma, David Rosenberg, Amanda Stent
+      conference: FLAIRS 2019
+      paper_url: https://cdn.aaai.org/ocs/18282/18282-78901-1-PB.pdf
+      image: /images/flairs-2019-market-attention.png
+      year: 2019
     - title: "Latent Alignment and Variational Attention"
       research_guide: /research/probabilistic-attention/
       authors: <strong>Yuntian Deng</strong>*, Yoon Kim*, Justin Chiu, Demi Guo, Alexander M. Rush
