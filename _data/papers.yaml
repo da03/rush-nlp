@@ -343,6 +343,13 @@ papers:
       image: /images/tree_prompt.png
       conference: EMNLP 2023
       year: 2023
+    - title: "DeepSpeed4Science Initiative: Enabling Large-Scale Scientific Discovery through Sophisticated AI System Technologies"
+      authors: Shuaiwen Leon Song, Bonnie Kruft, Minjia Zhang, …, <strong>Yuntian Deng</strong>, …, Rick Stevens
+      paper_url: https://arxiv.org/abs/2310.04610
+      pdf_url: https://arxiv.org/pdf/2310.04610
+      image: /images/deepspeed4science.png
+      conference: arXiv 2023
+      year: 2023
     - title: "Markup-to-Image Diffusion Models with Scheduled Sampling"
       demo_url: https://huggingface.co/spaces/yuntian-deng/latex2im
       research_guide: /research/learned-rendering/
