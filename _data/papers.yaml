@@ -464,6 +464,13 @@ papers:
       pdf_url: https://arxiv.org/pdf/1808.10792
       image: /images/bottomup.png
       year: 2018
+    - title: "OpenNMT: Neural Machine Translation Toolkit"
+      authors: Guillaume Klein, Yoon Kim, <strong>Yuntian Deng</strong>, Vincent Nguyen, Jean Senellart, Alexander M. Rush
+      conference: AMTA 2018
+      paper_url: https://aclanthology.org/W18-1817/
+      pdf_url: https://aclanthology.org/W18-1817.pdf
+      image: /images/opennmt-amta-2018.png
+      year: 2018
     - title: "Image-to-Markup Generation with Coarse-to-Fine Attention"
       authors: <strong>Yuntian Deng</strong>, Anssi Kanervisto, Jeffrey Ling, and Alexander M. Rush
       conference: ICML 2017
