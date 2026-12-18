@@ -1,11 +1,11 @@
 # Interactive Training：人和大语言模型在训练过程中实时干预
 
-Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 [Interactive Training: Feedback-Driven Neural Network Optimization](https://aclanthology.org/2025.emnlp-demos.65/) 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 [Interactive Training 2](https://arxiv.org/abs/2607.18314) 将它扩展为可复用的实时训练控制协议。
+Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 [Interactive Training: Feedback-Driven Neural Network Optimization](https://aclanthology.org/2025.emnlp-demos.65/) 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 [Interactive Training 2](https://arxiv.org/abs/2607.18314)（EACL 2027 System Demonstrations）将它扩展为可复用的实时训练控制协议。
 
 ## 原始研究
 
 - Wentao Zhang, Yang Young Lu, Yuntian Deng. [Interactive Training: Feedback-Driven Neural Network Optimization](https://aclanthology.org/2025.emnlp-demos.65/). EMNLP 2025 System Demonstrations. [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2025/#citation).
-- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. [Interactive Training 2: Auditable Control Plane for Live Model Training](https://arxiv.org/abs/2607.18314). arXiv · 2026. [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2026/#citation).
+- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. [Interactive Training 2: Auditable Control Plane for Live Model Training](https://arxiv.org/abs/2607.18314). EACL 2027 System Demonstrations. [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2026/#citation).
 
 ## 大语言模型如何与正在运行的训练任务形成闭环？
 
@@ -76,6 +76,6 @@ AI Training Manager 研究一个受约束的 LLM 监督控制器，异步读取�
 ## 参考文献
 
 - Wentao Zhang, Yang Young Lu, Yuntian Deng. Interactive Training: Feedback-Driven Neural Network Optimization. EMNLP 2025 System Demonstrations. https://aclanthology.org/2025.emnlp-demos.65/
-- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. Interactive Training 2: Auditable Control Plane for Live Model Training. arXiv. https://arxiv.org/abs/2607.18314
+- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. Interactive Training 2: Auditable Control Plane for Live Model Training. EACL 2027 System Demonstrations. https://arxiv.org/abs/2607.18314
 - Soheil Zibakhsh Shabgahi, Nojan Sheybani, Aiden Tabrizi, Farinaz Koushanfar. LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization. arXiv. https://arxiv.org/abs/2311.17279
 - Anjali Rao, Nikhil Kamalkumar Advani. AI Training Manager: Bounded Closed-Loop Control of Adaptive Training Recipes. arXiv. https://arxiv.org/abs/2606.29871

@@ -8,11 +8,11 @@
     },
     {
       "path": "papers/",
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-12-18"
     },
     {
       "path": "data/",
-      "updated_at": "2026-11-17"
+      "updated_at": "2026-12-18"
     },
     {
       "path": "about/",
@@ -44,7 +44,7 @@
     },
     {
       "path": "interactive-training/",
-      "updated_at": "2026-11-14"
+      "updated_at": "2026-12-18"
     },
     {
       "path": "papers/tree-prompting/",
@@ -160,7 +160,7 @@
     },
     {
       "path": "papers/interactive-training-2026/",
-      "updated_at": "2026-11-14"
+      "updated_at": "2026-12-18"
     },
     {
       "path": "papers/livetune/",

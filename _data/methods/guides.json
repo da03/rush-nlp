@@ -884,7 +884,7 @@
     "title": "Interactive Training: human and LLM control of ongoing model training",
     "eyebrow": "Live intervention · EMNLP 2025",
     "description": "Humans and LLM agents use live feedback to change learning rates and data or request checkpoints in an active job. Interactive Training introduced the framework at EMNLP 2025.",
-    "lead": "Interactive Training lets a human or LLM agent read live training feedback and intervene in the same active neural-network training job. The controller changes optimizer settings or training data, or requests checkpoint operations, then observes the subsequent training behavior. Wentao Zhang, Yang Young Lu, and Yuntian Deng introduced the framework in <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a>, first released on October 2, 2025 and published at EMNLP 2025 System Demonstrations. <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a>, released on July 17, 2026, extends it with a reusable protocol for live control.",
+    "lead": "Interactive Training lets a human or LLM agent read live training feedback and intervene in the same active neural-network training job. The controller changes optimizer settings or training data, or requests checkpoint operations, then observes the subsequent training behavior. Wentao Zhang, Yang Young Lu, and Yuntian Deng introduced the framework in <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a>, first released on October 2, 2025 and published at EMNLP 2025 System Demonstrations. <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a> (EACL 2027 System Demonstrations), first released on July 17, 2026, extends it with a reusable protocol for live control.",
     "original_papers": [
       "interactive-training-2025",
       "interactive-training-2026"
@@ -997,6 +997,6 @@
       "livetune",
       "ai-training-manager"
     ],
-    "updated_at": "2026-11-14"
+    "updated_at": "2026-12-18"
   }
 ]

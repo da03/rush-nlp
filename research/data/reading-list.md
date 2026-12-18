@@ -292,7 +292,7 @@ The original Interactive Training system connects live monitoring with feedback-
 
 ### Interactive Training 2: Auditable Control Plane for Live Model Training
 
-Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. arXiv.
+Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. EACL 2027 System Demonstrations.
 
 A reusable protocol with typed settings, structured actions, application-selected control points, and an ordered journal shared by humans, scripts, and LLM controllers.
 

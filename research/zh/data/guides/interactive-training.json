@@ -3,7 +3,7 @@
   "title": "Interactive Training：人和大语言模型在训练过程中实时干预",
   "eyebrow": "实时训练干预 · EMNLP 2025",
   "description": "人和大语言模型读取实时训练反馈，在正在运行的任务中动态调整学习率、修改训练数据或请求保存检查点。Interactive Training 框架发表于 EMNLP 2025。",
-  "lead": "Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a> 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a> 将它扩展为可复用的实时训练控制协议。",
+  "lead": "Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a> 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a>（EACL 2027 System Demonstrations）将它扩展为可复用的实时训练控制协议。",
   "original_papers": [
     "interactive-training-2025",
     "interactive-training-2026"
@@ -116,7 +116,7 @@
     "livetune",
     "ai-training-manager"
   ],
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-12-18",
   "url": "https://yuntiandeng.com/research/zh/interactive-training/",
   "original_references": [
     {
@@ -168,11 +168,11 @@
           "name": "Yuntian Deng"
         }
       ],
-      "datePublished": "2026",
+      "datePublished": "2027",
       "url": "https://arxiv.org/abs/2607.18314",
       "isPartOf": {
         "@type": "CreativeWork",
-        "name": "arXiv"
+        "name": "EACL 2027 System Demonstrations"
       }
     }
   ],
@@ -241,16 +241,15 @@
           "family": "Deng"
         }
       ],
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "EACL 2027 System Demonstrations",
       "paper_url": "https://arxiv.org/abs/2607.18314",
       "pdf_url": "https://arxiv.org/pdf/2607.18314",
       "code_url": "https://github.com/yuntian-group/interactive-training",
-      "doi": "10.48550/arXiv.2607.18314",
       "summary": "可复用的协议，提供带类型的设置、结构化动作、由应用选择的控制点，以及由人、脚本和 LLM 控制器共用的有序日志。",
       "connection": "将 2025 年框架从依赖特定 Trainer 的命令接口，扩展为不同训练流程共用的控制协议。",
-      "bibtex_type": "article",
-      "citation_key": "zhang2026interactivetraining2",
+      "bibtex_type": "inproceedings",
+      "citation_key": "zhang2027interactivetraining2",
       "source_urls": [
         "https://arxiv.org/abs/2607.18314",
         "https://arxiv.org/html/2607.18314v1",
@@ -263,11 +262,9 @@
       ],
       "arxiv_id": "2607.18314",
       "arxiv_first_posted": "2026-07-17",
-      "publication_type": "preprint",
-      "container_title": "arXiv",
       "abstract": "Experiment trackers show how training is progressing, but changing a live run still usually requires trainer-specific code. We present Interactive Training 2, an open-source control plane for steering training through a shared protocol. Training applications declare which settings and actions they expose, humans and automated controllers submit requests through the same interface, and the training loop validates and applies them at safe control points. A customized Aim workspace combines live metrics and controls with a chronological record of requests and outcomes. We demonstrate the system across five NLP and reinforcement-learning workflows. The released code and traces provide a reusable foundation for auditable human- and agent-guided training.",
       "abstract_source": "https://arxiv.org/html/2607.18314v1",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-18",
       "description_language": "zh-Hans",
       "abstract_language": "en"
     },

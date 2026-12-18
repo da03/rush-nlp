@@ -292,7 +292,7 @@ Wentao Zhang, Yang Young Lu, Yuntian Deng. EMNLP 2025 System Demonstrations.
 
 ### Interactive Training 2: Auditable Control Plane for Live Model Training
 
-Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. arXiv.
+Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. EACL 2027 System Demonstrations.
 
 可复用的协议，提供带类型的设置、结构化动作、由应用选择的控制点，以及由人、脚本和 LLM 控制器共用的有序日志。
 

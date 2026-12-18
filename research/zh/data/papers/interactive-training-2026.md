@@ -1,6 +1,6 @@
 # Interactive Training 2: Auditable Control Plane for Live Model Training
 
-Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. arXiv (2026).
+Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. EACL 2027 System Demonstrations (2027).
 
 可复用的协议，提供带类型的设置、结构化动作、由应用选择的控制点，以及由人、脚本和 LLM 控制器共用的有序日志。
 
@@ -15,13 +15,13 @@ Experiment trackers show how training is progressing, but changing a live run st
 ## 引用
 
 ```bibtex
-@misc{zhang2026interactivetraining2,
+@inproceedings{zhang2027interactivetraining2,
   title = {{Interactive Training 2: Auditable Control Plane for Live Model Training}},
   author = {Zhang, Wentao and Pan, Xuanhe and Zhou, Han and Lu, Yang and Deng, Yuntian},
-  year = {2026},
+  year = {2027},
+  booktitle = {EACL 2027 System Demonstrations},
   url = {https://arxiv.org/abs/2607.18314},
   eprint = {2607.18314},
-  archivePrefix = {arXiv},
-  doi = {10.48550/arXiv.2607.18314}
+  archivePrefix = {arXiv}
 }
 ```

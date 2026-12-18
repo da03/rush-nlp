@@ -140,6 +140,13 @@ papers:
       image: /images/surfaceprint.png
       conference: EACL 2027
       year: 2027
+    - title: "Interactive Training 2: Auditable Control Plane for Live Model Training"
+      authors: Wentao Zhang*, Xuanhe Pan*, Han Zhou*, Yang Lu†, <strong>Yuntian Deng</strong>†
+      paper_url: https://arxiv.org/abs/2607.18314
+      pdf_url: https://arxiv.org/pdf/2607.18314
+      image: /images/interactive_training_2.png
+      conference: EACL 2027 Demo
+      year: 2027
     - title: "Video-as-Weights: Compiling a Video Once into Parametric and Token Memory"
       authors: Wentao Zhang, Ian Miao, Chen Qu, Bill Bi, Donna Schut, <strong>Yuntian Deng</strong>, Yale Song
       paper_url: https://arxiv.org/abs/2611.28221
@@ -159,13 +166,6 @@ papers:
       authors: Wentao Zhang, Shariyar Murtaza, Junaid Bhatti, Utkarsh Soni, Yifan Nie, Eugene Wen, <strong>Yuntian Deng</strong>
       paper_url: https://openreview.net/forum?id=CH0jT7nyjR
       conference: EMNLP 2026 Findings
-      year: 2026
-    - title: "Interactive Training 2: Auditable Control Plane for Live Model Training"
-      authors: Wentao Zhang*, Xuanhe Pan*, Han Zhou*, Yang Lu†, <strong>Yuntian Deng</strong>†
-      paper_url: https://arxiv.org/abs/2607.18314
-      pdf_url: https://arxiv.org/pdf/2607.18314
-      image: /images/interactive_training_2.png
-      conference: arXiv 2026
       year: 2026
     - title: "Program-as-Weights: A Programming Paradigm for Fuzzy Functions"
       authors: Wentao Zhang*, Liliana Hotsko*, Woojeong Kim*, Pengyu Nie, Stuart Shieber, <strong>Yuntian Deng</strong>

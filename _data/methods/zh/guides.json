@@ -884,7 +884,7 @@
     "title": "Interactive Training：人和大语言模型在训练过程中实时干预",
     "eyebrow": "实时训练干预 · EMNLP 2025",
     "description": "人和大语言模型读取实时训练反馈，在正在运行的任务中动态调整学习率、修改训练数据或请求保存检查点。Interactive Training 框架发表于 EMNLP 2025。",
-    "lead": "Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a> 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a> 将它扩展为可复用的实时训练控制协议。",
+    "lead": "Interactive Training 让人或大语言模型智能体读取实时训练反馈，并在同一个正在运行的神经网络训练任务中进行干预。控制器修改优化器设置或训练数据，或请求执行检查点操作，再观察后续训练行为。Wentao Zhang、Yang Young Lu 和 Yuntian Deng 在 <a href=\"https://aclanthology.org/2025.emnlp-demos.65/\">Interactive Training: Feedback-Driven Neural Network Optimization</a> 中提出这一框架，论文于 2025 年 10 月 2 日首次发布，发表于 EMNLP 2025 System Demonstrations。2026 年 7 月 17 日发布的 <a href=\"https://arxiv.org/abs/2607.18314\">Interactive Training 2</a>（EACL 2027 System Demonstrations）将它扩展为可复用的实时训练控制协议。",
     "original_papers": [
       "interactive-training-2025",
       "interactive-training-2026"
@@ -997,6 +997,6 @@
       "livetune",
       "ai-training-manager"
     ],
-    "updated_at": "2026-11-14"
+    "updated_at": "2026-12-18"
   }
 ]

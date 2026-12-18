@@ -1010,8 +1010,8 @@
     "DOI": "10.18653/v1/2025.emnlp-demos.65"
   },
   {
-    "id": "zhang2026interactivetraining2",
-    "type": "article",
+    "id": "zhang2027interactivetraining2",
+    "type": "paper-conference",
     "title": "Interactive Training 2: Auditable Control Plane for Live Model Training",
     "author": [
       {
@@ -1038,15 +1038,12 @@
     "issued": {
       "date-parts": [
         [
-          2026
+          2027
         ]
       ]
     },
-    "container-title": "arXiv",
-    "URL": "https://arxiv.org/abs/2607.18314",
-    "genre": "preprint",
-    "publisher": "arXiv",
-    "DOI": "10.48550/arXiv.2607.18314"
+    "container-title": "EACL 2027 System Demonstrations",
+    "URL": "https://arxiv.org/abs/2607.18314"
   },
   {
     "id": "shabgahi2023livetune",
