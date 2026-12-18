@@ -147,6 +147,10 @@ papers:
       image: /images/interactive_training_2.png
       conference: EACL 2027 Demo
       year: 2027
+    - title: "c2l-terminal: An On-Device Coding Assistant Supported by Hypernetwork-Generated LoRA Adapters"
+      authors: Liliana Hotsko, Yinxi Li, <strong>Yuntian Deng</strong>, Pengyu Nie
+      conference: EACL 2027 Demo
+      year: 2027
     - title: "Video-as-Weights: Compiling a Video Once into Parametric and Token Memory"
       authors: Wentao Zhang, Ian Miao, Chen Qu, Bill Bi, Donna Schut, <strong>Yuntian Deng</strong>, Yale Song
       paper_url: https://arxiv.org/abs/2611.28221
