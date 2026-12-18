@@ -53,6 +53,11 @@
     "width": 369,
     "height": 176
   },
+  "/images/c2l-terminal.png": {
+    "width": 866,
+    "height": 572,
+    "webp": "/images/optimized/c2l-terminal-png.webp"
+  },
   "/images/cascade.png": {
     "width": 177,
     "height": 162
