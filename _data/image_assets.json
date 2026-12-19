@@ -370,6 +370,11 @@
     "height": 674,
     "webp": "/images/optimized/wildhallucinations-png.webp"
   },
+  "/images/wildvis-demo.gif": {
+    "width": 600,
+    "height": 496,
+    "webp": "/images/optimized/wildvis-demo-gif.webp"
+  },
   "/images/wildvisualizer.gif": {
     "width": 600,
     "height": 600,
