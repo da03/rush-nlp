@@ -61,7 +61,7 @@ demos:
       title: AK Hugging Face Paper Selection Predictor
       authors: Yuntian Deng
       abstract: Predict if @_akhaliq will select a paper into Hugging Face papers based on its title, authors, and abstract.
-      image: /images/ak_paper_selection_predictor.png
+      image: /images/ak-paper-selection-demo.png
       demo: https://huggingface.co/spaces/yuntian-deng/AKSelectionPredictor
       code: https://huggingface.co/spaces/yuntian-deng/AKSelectionPredictor/tree/main
       data: https://huggingface.co/datasets/yuntian-deng/ak-paper-selection

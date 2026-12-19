@@ -49,6 +49,11 @@
     "height": 560,
     "webp": "/images/optimized/ai-observatory-png.webp"
   },
+  "/images/ak-paper-selection-demo.png": {
+    "width": 600,
+    "height": 356,
+    "webp": "/images/optimized/ak-paper-selection-demo-png.webp"
+  },
   "/images/ak_paper_selection_predictor.png": {
     "width": 1740,
     "height": 1334,
