@@ -112,6 +112,11 @@
     "height": 1549,
     "webp": "/images/optimized/deepspeed4science-png.webp"
   },
+  "/images/detectzoo-publications.png": {
+    "width": 600,
+    "height": 412,
+    "webp": "/images/optimized/detectzoo-publications-png.webp"
+  },
   "/images/detectzoo.png": {
     "width": 1178,
     "height": 475,

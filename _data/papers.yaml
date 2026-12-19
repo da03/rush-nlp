@@ -200,7 +200,7 @@ papers:
       authors: Sajad Ebrahimi, Nima Jamali, Bardia Shirsalimian, Kelly McConvey, Wentao Zhang, Jalehsadat Mahdavimoghaddam, Maksym Taranukhin, Maura R. Grossman, Vered Shwartz, <strong>Yuntian Deng</strong>, Ebrahim Bagheri
       paper_url: https://arxiv.org/abs/2606.04205
       pdf_url: https://arxiv.org/pdf/2606.04205
-      image: /images/detectzoo.png
+      image: /images/detectzoo-publications.png
       conference: arXiv 2026
       year: 2026
     - title: "A Benchmark &amp; Dataset for Detecting AI-Manipulated Visual Evidence in the Court System"
