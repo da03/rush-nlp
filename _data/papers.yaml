@@ -212,7 +212,7 @@ papers:
       authors: Kelly McConvey, Jalehsadat Mahdavimoghaddam, Nima Jamali, Maksym Taranukhin, Sajad Ebrahimi, Wentao Zhang, Karen Eltis, <strong>Yuntian Deng</strong>, Maura Grossman, Vered Shwartz, Ebrahim Bagheri
       paper_url: https://arxiv.org/abs/2606.07916
       pdf_url: https://arxiv.org/pdf/2606.07916
-      image: /images/cifar-synthetic-evidence.png
+      image: /images/cifar-synthetic-evidence-publications.png
       conference: arXiv 2026
       year: 2026
     - title: "The AI Observatory: A Public Measure of Real-World AI Use"

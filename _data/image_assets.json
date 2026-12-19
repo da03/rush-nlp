@@ -67,6 +67,11 @@
     "height": 400,
     "webp": "/images/optimized/cascaded-generation-gif.webp"
   },
+  "/images/cifar-synthetic-evidence-publications.png": {
+    "width": 600,
+    "height": 406,
+    "webp": "/images/optimized/cifar-synthetic-evidence-publications-png.webp"
+  },
   "/images/cifar-synthetic-evidence.png": {
     "width": 1600,
     "height": 656,
