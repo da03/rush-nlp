@@ -179,7 +179,7 @@ papers:
       paper_url: https://arxiv.org/abs/2607.02512
       pdf_url: https://arxiv.org/pdf/2607.02512
       code: https://programasweights.com
-      image: /images/paw.png
+      image: /images/paw-publications.png
       conference: NeurIPS 2026
       year: 2026
     - title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"

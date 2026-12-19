@@ -242,6 +242,11 @@
     "width": 192,
     "height": 179
   },
+  "/images/paw-publications.png": {
+    "width": 600,
+    "height": 448,
+    "webp": "/images/optimized/paw-publications-png.webp"
+  },
   "/images/paw.png": {
     "width": 680,
     "height": 399
