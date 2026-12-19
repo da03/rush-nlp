@@ -59,7 +59,7 @@ notable:
       pdf_url: https://arxiv.org/pdf/2310.14034
       html_url: https://arxiv.org/html/2310.14034v1
       code: https://github.com/csinva/tree-prompt
-      image: /images/tree_prompt.png
+      image: /images/tree-prompt-publications.png
       conference: EMNLP 2023
     - title: "Markup-to-Image Diffusion Models with Scheduled Sampling"
       demo_url: https://huggingface.co/spaces/yuntian-deng/latex2im
