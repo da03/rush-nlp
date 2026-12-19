@@ -226,7 +226,7 @@ papers:
       authors: David Acuna, Chao-Han Huck Yang, <strong>Yuntian Deng</strong>, Jaehun Jung, Ximing Lu, Prithviraj Ammanabrolu, Hyunwoo Kim, Yuan-Hong Liao, Yejin Choi
       paper_url: https://arxiv.org/abs/2511.05705
       pdf_url: https://arxiv.org/pdf/2511.05705
-      image: /images/long-grounded-thoughts.png
+      image: /images/long-grounded-thoughts-publications.png
       conference: ICML 2026
       year: 2026
     - title: "TokDrift: When LLM Speaks in Subwords but Code Speaks in Grammar"
