@@ -78,7 +78,7 @@ demos:
       research_guide: /research/learned-rendering/
       authors: Yuntian Deng, Noriyuki Kojima, Alexander M. Rush
       abstract: A learning-based system to <q>compile</q> presentational markup, such as LaTeX, into corresponding images.
-      image: /images/molecules_rendering.gif
+      image: /images/molecules_rendering_cropped.gif
       demo: https://huggingface.co/spaces/yuntian-deng/latex2im
       code: https://github.com/da03/markup2im
       paper: https://arxiv.org/abs/2210.05147
