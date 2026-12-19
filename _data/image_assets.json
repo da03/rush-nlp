@@ -34,6 +34,11 @@
     "height": 1202,
     "webp": "/images/optimized/aggregation-png.webp"
   },
+  "/images/ai-observatory-publications.png": {
+    "width": 600,
+    "height": 394,
+    "webp": "/images/optimized/ai-observatory-publications-png.webp"
+  },
   "/images/ai-observatory.png": {
     "width": 1600,
     "height": 560,
