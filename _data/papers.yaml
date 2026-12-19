@@ -560,6 +560,6 @@ papers:
       conference: ACL 2015
       paper_url: https://aclanthology.org/P15-1125.pdf
       code : 
-      image: /images/acl15_entity.png
+      image: /images/entity-hierarchy-embedding-publications.png
       slides: 
       year: 2015
