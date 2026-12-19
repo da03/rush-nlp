@@ -97,6 +97,11 @@
     "height": 684,
     "webp": "/images/optimized/cikm-visual-evidence-png.webp"
   },
+  "/images/claudish-demo.png": {
+    "width": 600,
+    "height": 392,
+    "webp": "/images/optimized/claudish-demo-png.webp"
+  },
   "/images/claudish.png": {
     "width": 910,
     "height": 531,
