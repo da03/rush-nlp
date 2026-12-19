@@ -114,6 +114,6 @@ demos:
       research_guide: /research/structured-decoding/
       authors: Yuntian Deng, Alexander M. Rush
       abstract: A parallel, fast, autoregressive, and accurate text generation algorithm using high-order Conditional Random Fields (CRFs).
-      image: /images/cascade.png
+      image: /images/cascaded-generation.gif
       code: https://github.com/harvardnlp/cascaded-generation
       paper: https://proceedings.neurips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf
