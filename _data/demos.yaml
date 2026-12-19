@@ -18,7 +18,7 @@ demos:
       title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
       authors: Luke Rivard, Sun Sun, Hongyu Guo, Wenhu Chen, Yuntian Deng
       abstract: A neural generative model that simulates an interactive operating system, with 50,000+ public-demo visits.
-      image: /images/neural-os.gif
+      image: /images/neuralos-demo.gif
       demo: https://neural-os.com
       code: https://github.com/yuntian-group/neural-os
     - link: https://interactivetraining.ai
