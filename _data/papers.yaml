@@ -354,7 +354,7 @@ papers:
       pdf_url: https://arxiv.org/pdf/2310.14034
       html_url: https://arxiv.org/html/2310.14034v1
       code: https://github.com/csinva/tree-prompt
-      image: /images/tree_prompt.png
+      image: /images/tree-prompt-publications.png
       conference: EMNLP 2023
       year: 2023
     - title: "DeepSpeed4Science Initiative: Enabling Large-Scale Scientific Discovery through Sophisticated AI System Technologies"

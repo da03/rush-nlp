@@ -302,6 +302,11 @@
     "height": 1105,
     "webp": "/images/optimized/tokdrift-png.webp"
   },
+  "/images/tree-prompt-publications.png": {
+    "width": 600,
+    "height": 428,
+    "webp": "/images/optimized/tree-prompt-publications-png.webp"
+  },
   "/images/tree_prompt.png": {
     "width": 1562,
     "height": 1039
