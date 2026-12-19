@@ -70,7 +70,7 @@ demos:
       title: OpenAI Watch
       authors: Yuntian Deng
       abstract: Monitoring the consistency of GPT-4 under greedy decoding (T=0) with a web-based application that commands GPT-4 to draw a unicorn every hour.
-      image: /images/unicorn_cropped.jpg
+      image: /images/openai-watch-demo.png
       demo: https://openaiwatch.com/
       data: https://huggingface.co/datasets/yuntian-deng/openaiwatch
     - link: https://huggingface.co/spaces/yuntian-deng/latex2im
