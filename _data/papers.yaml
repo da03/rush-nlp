@@ -512,7 +512,7 @@ papers:
       conference: ACL 2017 Demo (<strong>Best Demonstration Paper Runner-Up</strong>)
       paper_url: https://aclanthology.org/P17-4012.pdf
       code : https://github.com/OpenNMT/OpenNMT-py
-      image: /images/overview.png
+      image: /images/opennmt-acl-publications.png
       slides:
       year: 2017
     - title: "Learning Latent Space Models with Angular Constraints"

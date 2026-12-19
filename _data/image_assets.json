@@ -264,6 +264,11 @@
     "width": 1176,
     "height": 334
   },
+  "/images/opennmt-acl-publications.png": {
+    "width": 600,
+    "height": 368,
+    "webp": "/images/optimized/opennmt-acl-publications-png.webp"
+  },
   "/images/opennmt-amta-2018.png": {
     "width": 390,
     "height": 353
