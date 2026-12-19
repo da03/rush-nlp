@@ -167,6 +167,11 @@
     "height": 4197,
     "webp": "/images/optimized/interactive_training-png.webp"
   },
+  "/images/interactive_training_2.gif": {
+    "width": 600,
+    "height": 364,
+    "webp": "/images/optimized/interactive_training_2-gif.webp"
+  },
   "/images/interactive_training_2.png": {
     "width": 1800,
     "height": 572,
