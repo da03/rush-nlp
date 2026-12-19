@@ -82,6 +82,11 @@
     "height": 531,
     "webp": "/images/optimized/claudish-png.webp"
   },
+  "/images/code2lora-publications.png": {
+    "width": 600,
+    "height": 444,
+    "webp": "/images/optimized/code2lora-publications-png.webp"
+  },
   "/images/code2lora.png": {
     "width": 1600,
     "height": 1044,

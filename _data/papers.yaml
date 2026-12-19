@@ -193,7 +193,7 @@ papers:
       authors: Liliana Hotsko, Yinxi Li, <strong>Yuntian Deng</strong>, Pengyu Nie
       paper_url: https://arxiv.org/abs/2606.06492
       pdf_url: https://arxiv.org/pdf/2606.06492
-      image: /images/code2lora.png
+      image: /images/code2lora-publications.png
       conference: arXiv 2026
       year: 2026
     - title: "DetectZoo: A Unified Toolkit for AI-Generated Content Detection Across Text, Audio, and Image Modalities"
