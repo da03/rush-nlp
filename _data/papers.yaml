@@ -240,7 +240,7 @@ papers:
       authors: Wei Liu, Ruochen Zhou, Yiyun Deng, Yuzhen Huang, Junteng Liu, <strong>Yuntian Deng</strong>, Yizhe Zhang, Junxian He
       paper_url: https://arxiv.org/abs/2505.15612
       pdf_url: https://arxiv.org/pdf/2505.15612
-      image: /images/adaptive-length-reward.png
+      image: /images/adaptive-length-reward-publications.png
       conference: ICLR 2026
       year: 2026
     - title: "Interactive Training: Feedback-Driven Neural Network Optimization"
