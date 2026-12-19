@@ -95,7 +95,7 @@ demos:
     - link: http://opennmt.net
       title: OpenNMT
       abstract: A full service open-source neural machine translation system. Originally developed in Lua with Systran, since ported to PyTorch and TensorFlow and maintained externally.
-      image: /images/aesw2016.png
+      image: /images/opennmt-acl-publications.png
       authors: Guillaume Klein, Yoon Kim, Yuntian Deng, Jean Senellart, Alexander Rush
       code: https://github.com/OpenNMT/OpenNMT-py
       paper: https://aclanthology.org/P17-4012/
