@@ -97,6 +97,11 @@
     "height": 316,
     "webp": "/images/optimized/concept_taxonomy-png.webp"
   },
+  "/images/control-data-flow.gif": {
+    "width": 600,
+    "height": 452,
+    "webp": "/images/optimized/control-data-flow-gif.webp"
+  },
   "/images/deepspeed4science.png": {
     "width": 2336,
     "height": 1549,
