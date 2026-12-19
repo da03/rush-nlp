@@ -50,7 +50,7 @@ notable:
       paper_url: https://arxiv.org/abs/2409.03753
       pdf_url: https://arxiv.org/pdf/2409.03753
       code: https://github.com/da03/WildVisualizer
-      image: /images/wildvisualizer.gif
+      image: /images/wildvis-demo.gif
       conference: EMNLP 2024 Demo
     - title: "Tree Prompting: Efficient Task Adaptation without Fine-Tuning"
       research_guide: /research/llm-decision-trees/
@@ -327,7 +327,7 @@ papers:
       paper_url: https://arxiv.org/abs/2409.03753
       pdf_url: https://arxiv.org/pdf/2409.03753
       code: https://github.com/da03/WildVisualizer
-      image: /images/wildvisualizer.gif
+      image: /images/wildvis-demo.gif
       conference: EMNLP 2024 Demo
       year: 2024
     - title: "WildChat: 1M ChatGPT Interaction Logs in the Wild"
