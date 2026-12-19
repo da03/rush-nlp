@@ -192,6 +192,11 @@
     "height": 674,
     "webp": "/images/optimized/implicit_cot_multiplication-gif.webp"
   },
+  "/images/implicit_cot_multiplication_demo.gif": {
+    "width": 600,
+    "height": 416,
+    "webp": "/images/optimized/implicit_cot_multiplication_demo-gif.webp"
+  },
   "/images/interactive_training.png": {
     "width": 5740,
     "height": 4197,
