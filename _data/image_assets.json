@@ -87,6 +87,11 @@
     "height": 1044,
     "webp": "/images/optimized/code2lora-png.webp"
   },
+  "/images/compile-by-training.gif": {
+    "width": 600,
+    "height": 360,
+    "webp": "/images/optimized/compile-by-training-gif.webp"
+  },
   "/images/concept_taxonomy.png": {
     "width": 754,
     "height": 316,

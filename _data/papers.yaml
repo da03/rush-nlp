@@ -164,6 +164,7 @@ papers:
       authors: <strong>Yuntian Deng</strong>, Pengyu Nie, Stuart Shieber
       paper_url: https://aclanthology.org/2026.emnlp-demos.78/
       pdf_url: https://aclanthology.org/2026.emnlp-demos.78.pdf
+      image: /images/compile-by-training.gif
       conference: EMNLP 2026 System Demonstrations
       notes: '<a href="https://aclanthology.org/2026.emnlp-demos.78.bib">BibTeX</a> &middot; <a href="https://arxiv.org/abs/2609.04199">arXiv</a>'
       year: 2026
