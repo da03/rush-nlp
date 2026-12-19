@@ -41,7 +41,7 @@ demos:
       title: Solving Grade School Math Problems without Intermediate Reasoning Steps
       authors: Yuntian Deng, Yejin Choi, Stuart Shieber
       abstract: Directly predict the answer to grade school math problems without chain-of-thought reasoning at 52% accuracy.
-      image: /images/implicit_cot_grade_school_math_en.gif
+      image: /images/implicit_cot_grade_school_math_demo.gif
       demo: https://huggingface.co/spaces/yuntian-deng/implicit-cot-math
       code: https://github.com/da03/Internalize_CoT_Step_by_Step
     - link: https://vizchatgpt.com/
