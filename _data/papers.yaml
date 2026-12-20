@@ -2,6 +2,9 @@ featured:
     - title: "Program-as-Weights: A Programming Paradigm for Fuzzy Functions"
       authors: Wentao Zhang*, Liliana Hotsko*, Woojeong Kim*, Pengyu Nie, Stuart Shieber, <strong>Yuntian Deng</strong>
       paper_url: https://programasweights.com
+      demo_url: https://programasweights.com/playground
+      demo_label: Compile a function
+      pdf_url: https://arxiv.org/pdf/2607.02512
       code: https://programasweights.com
       image: /images/paw-publications.png
       conference: NeurIPS 2026
