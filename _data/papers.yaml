@@ -47,7 +47,8 @@ featured:
       notes: <strong>Featured in the <a href="https://wapo.st/3A6e4me">Washington Post</a></strong><br>Used in <strong>OpenAI's o1</strong> for safety evaluation<br>Used in <strong>Anthropic's Claude 3</strong> for evaluating refusals
 notable:
     - title: "Interactive Training: Feedback-Driven Neural Network Optimization"
-      demo_url: https://interactivetraining.ai/
+      demo_url: https://interactivetraining.ai/live
+      demo_label: Steer a training run
       research_guide: /research/interactive-training/
       authors: Wentao Zhang, Yang Young Lu, <strong>Yuntian Deng</strong>
       paper_url: https://aclanthology.org/2025.emnlp-demos.65/
