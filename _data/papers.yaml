@@ -467,6 +467,7 @@ papers:
     - title: "Neural Linguistic Steganography"
       authors: Zachary Ziegler*, <strong>Yuntian Deng</strong>*, Alexander Rush
       paper_url: https://steganography.live
+      pdf_url: https://aclanthology.org/D19-1115.pdf
       reading_list: https://steganography.live/reading-list/
       image: /images/emnlp19_arithmetic.png
       conference: EMNLP 2019 (<strong>Oral</strong>)
