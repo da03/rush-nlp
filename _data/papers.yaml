@@ -150,6 +150,7 @@ papers:
       year: 2027
     - title: "c2l-terminal: An On-Device Coding Assistant Supported by Hypernetwork-Generated LoRA Adapters"
       authors: Liliana Hotsko, Yinxi Li, <strong>Yuntian Deng</strong>, Pengyu Nie
+      code: https://github.com/lilianahotsko/c2l_terminal
       image: /images/c2l-terminal.png
       conference: EACL 2027 Demo
       year: 2027
