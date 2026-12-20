@@ -8,8 +8,7 @@ talks:
     title: "Beyond ChatGPT: What Else Can AI Become?"
     venue: "Vision 2026 STEAM Conference, Wilfrid Laurier University, Brantford (Outreach seminar; with Bing Yan)"
     date: "Oct 14, 2026"
-    url: "https://vision-conference.ca/event/artificial-intelligence/"
-    slides_url: "/talks/beyond-chatgpt/"
+    url: "/talks/beyond-chatgpt/"
     demos_url: "/talks/beyond-chatgpt/demos.html"
   - year: 2026
     title: "ProgramAsWeights"
