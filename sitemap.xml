@@ -39,7 +39,8 @@ layout: null
   {% endfor %}
   {% assign slide_urls = site.data.talks.talks | map: 'slides_url' %}
   {% assign demo_urls = site.data.talks.talks | map: 'demos_url' %}
-  {% assign talk_urls = site.data.talks.talks | map: 'url' | concat: slide_urls | concat: demo_urls | compact | uniq %}
+  {% assign surfaceprint_urls = '/talks/surfaceprint/slides.html,/talks/surfaceprint/backup.html' | split: ',' %}
+  {% assign talk_urls = site.data.talks.talks | map: 'url' | concat: slide_urls | concat: demo_urls | concat: surfaceprint_urls | compact | uniq %}
   {% unless talk_urls contains '/talks/research-overview/' %}
     <url><loc>{{ '/talks/research-overview/' | absolute_url | xml_escape }}</loc></url>
   {% endunless %}
