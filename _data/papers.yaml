@@ -528,10 +528,10 @@ papers:
     - title: "Neural Machine Translation with Recurrent Attention Modeling"
       authors: Zichao Yang, Zhiting Hu, <strong>Yuntian Deng</strong>, Chris Dyer, Alex Smola
       conference: EACL 2017
-      paper_url: https://www.aclweb.org/anthology/E17-2061.pdf
+      paper_url: https://aclanthology.org/E17-2061/
+      pdf_url: https://aclanthology.org/E17-2061.pdf
       code :
       image: /images/recurrent_attention.png
-      slides: /slides/icml17.pdf
       year: 2017
     - title: "Dropout with expectation-linear regularization"
       authors: Xuezhe Ma, Yingkai Gao, Zhiting Hu, Yaoliang Yu, <strong>Yuntian Deng</strong>, Eduard Hovy
