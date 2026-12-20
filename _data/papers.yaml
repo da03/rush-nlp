@@ -413,6 +413,7 @@ papers:
       research_guide: /research/structured-decoding/
       authors: <strong>Yuntian Deng</strong>, Alexander M. Rush
       paper_url: https://aclanthology.org/2021.findings-emnlp.318/
+      pdf_url: https://aclanthology.org/2021.findings-emnlp.318.pdf
       image: /images/emnlp21_seq2lattice.png
       conference: EMNLP 2021 Findings
       year: 2021
