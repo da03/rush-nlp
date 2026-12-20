@@ -429,6 +429,7 @@ papers:
       research_guide: /research/energy-based-text-generation/
       authors: Anton Bakhtin*, <strong>Yuntian Deng</strong>*, Sam Gross, Myle Ott, Marc'Aurelio Ranzato, Arthur Szlam
       paper_url: https://www.jmlr.org/papers/v22/20-326.html
+      pdf_url: https://www.jmlr.org/papers/volume22/20-326/20-326.pdf
       image: /images/ICLR20_REBM.png
       conference: JMLR 2021
       year: 2021
