@@ -453,6 +453,7 @@ papers:
     - title: "Algorithm-Hardware Co-Design of Adaptive Floating-Point Encodings for Resilient Deep Learning Inference"
       authors: Thierry Tambe, En-Yu Yang, Zishen Wan, <strong>Yuntian Deng</strong>, Vijay Janapa Reddi, Alexander Rush, David Brooks, Gu-Yeon Wei
       paper_url: https://ieeexplore.ieee.org/document/9218516
+      pdf_url: https://thierrytambe.com/assets/pdf/Tambe_dac_2020_paper.pdf
       image: /images/adapt.png
       conference: DAC 2020 (<strong>Best Paper Award</strong>)
       year: 2020
