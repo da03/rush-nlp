@@ -33,6 +33,10 @@ layout: null
   {% for course in site.data.teaching.teaching %}
   <url><loc>{{ course.course_url | absolute_url | xml_escape }}</loc></url>
   {% endfor %}
+  {% assign lecture_urls = site.data.cs486_s26.schedule | map: 'slides' | compact | uniq %}
+  {% for lecture_url in lecture_urls %}
+  <url><loc>{{ lecture_url | absolute_url | xml_escape }}</loc></url>
+  {% endfor %}
   {% assign slide_urls = site.data.talks.talks | map: 'slides_url' %}
   {% assign demo_urls = site.data.talks.talks | map: 'demos_url' %}
   {% assign talk_urls = site.data.talks.talks | map: 'url' | concat: slide_urls | concat: demo_urls | compact | uniq %}
