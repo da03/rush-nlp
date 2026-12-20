@@ -220,7 +220,7 @@ papers:
       year: 2026
     - title: "The AI Observatory: A Public Measure of Real-World AI Use"
       authors: Shayne Longpre, Anka Reuel, Dayeon Ki, Zhiping Zhang, Cathy Mengying Fang, Chuanyang Jin, Jennifer Mickel, Cedric Deslandes Whitney, Niloofar Mireshghallah, Victor Ojewale, Megan Richards, Ariel N. Lee, Alex Pentland, Tianshi Li, <strong>Yuntian Deng</strong>, Sara Hooker, Mykel Kochenderfer, Sanmi Koyejo
-      paper_url: https://openreview.net/forum?id=o5j63mCxIq
+      paper_url: https://neurips.cc/virtual/2026/poster/139050
       image: /images/ai-observatory-publications.png
       conference: NeurIPS 2026 Evaluations &amp; Datasets Track
       notes: <strong>Featured on <a href="https://www.washingtonpost.com/business/2026/08/18/ai-observatory-tries-reveal-how-people-really-use-technology/">The Washington Post homepage</a></strong><br>Long-form coverage in <strong><a href="https://www.technologyreview.com/2026/08/18/1142226/how-people-use-ai/">MIT Technology Review</a></strong>
