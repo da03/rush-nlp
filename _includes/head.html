@@ -60,11 +60,13 @@
   {% assign stylesheet_version = site.github.build_revision | default: "im2latex-20261019" %}
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}?v={{ stylesheet_version | escape }}">
   <link rel="canonical" href="{{ canonical_url | escape }}">
-  {% if page.homepage_locale %}
+  {% if page.homepage_locale or page.essay_locale %}
+  {% assign alternate_path = '' %}
+  {% if page.essay_locale %}{% assign alternate_path = 'ai-as-tool-builder/' %}{% endif %}
   {% for language in site.data.homepage_languages %}
-  <link rel="alternate" hreflang="{{ language.lang }}" href="{{ language.path | absolute_url }}">
+  <link rel="alternate" hreflang="{{ language.lang }}" href="{{ language.path | append: alternate_path | absolute_url }}">
   {% endfor %}
-  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | append: alternate_path | absolute_url }}">
   {% endif %}
   <link rel="alternate" type="application/rss+xml" title="Yuntian Deng — News" href="{{ '/feed.xml' | absolute_url }}">
   <link rel="describedby" type="text/plain" title="Site guide for AI agents" href="{{ '/llms.txt' | absolute_url }}">

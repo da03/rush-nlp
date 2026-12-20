@@ -1,5 +1,6 @@
 ---
 layout: page
+essay_locale: en
 title: From AI as Problem Solver to AI as Tool Builder
 description: "Pretrain models to produce other models: Yuntian Deng's vision for Program-as-Weights, reusable neural programs, and software people build in natural language."
 permalink: /ai-as-tool-builder/
@@ -153,35 +154,4 @@ AI will make everyone a software producer.
 
 PAW introduces fuzzy-function programming and the compiler–interpreter interface for building reusable local neural programs. Read [how PAW builds and runs neural tools](https://programasweights.com/research/ai-as-tool-builder/), the [research overview](https://programasweights.com/research/), or [download the paper's BibTeX](https://programasweights.com/reading-list/papers/2607.02512/citation.bib).
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "@id": "https://yuntiandeng.com/ai-as-tool-builder/#article",
-  "url": "https://yuntiandeng.com/ai-as-tool-builder/",
-  "mainEntityOfPage": "https://yuntiandeng.com/ai-as-tool-builder/",
-  "headline": {{ page.title | jsonify }},
-  "description": {{ page.description | jsonify }},
-  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-  "dateModified": {{ page.last_modified_at | date: '%Y-%m-%d' | jsonify }},
-  "inLanguage": "en",
-  "author": {"@type": "Person", "name": "Yuntian Deng", "url": "https://yuntiandeng.com/"},
-  "publisher": {"@type": "Person", "name": "Yuntian Deng", "url": "https://yuntiandeng.com/"},
-  "sameAs": "https://x.com/yuntiandeng/article/2063006022344536306",
-  "citation": {
-    "@type": "ScholarlyArticle",
-    "headline": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
-    "url": "https://arxiv.org/abs/2607.02512",
-    "datePublished": "2026-07-02",
-    "isPartOf": {"@type": "CreativeWork", "name": "The Fortieth Annual Conference on Neural Information Processing Systems"},
-    "author": [
-      {"@type": "Person", "name": "Wentao Zhang"},
-      {"@type": "Person", "name": "Liliana Hotsko"},
-      {"@type": "Person", "name": "Woojeong Kim"},
-      {"@type": "Person", "name": "Pengyu Nie"},
-      {"@type": "Person", "name": "Stuart Shieber"},
-      {"@type": "Person", "name": "Yuntian Deng"}
-    ]
-  }
-}
-</script>
+{% include tool-builder-schema.html %}

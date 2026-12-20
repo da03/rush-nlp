@@ -27,6 +27,7 @@ layout: page
   <div class="research-vision">
     <span class="research-vision__label">{{ home.vision_label | escape }}</span>
     <p class="research-vision__quote">{{ home.vision | escape }}</p>
+    {% include tool-builder-link.html %}
   </div>
 
   <h2 id="research">{{ home.labels.research | escape }}</h2>

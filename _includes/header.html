@@ -1,25 +1,28 @@
+{% if nav_locale %}
+  {% assign current_language = site.data.homepage_languages | where: 'id', nav_locale | first %}
+{% endif %}
+{% if page.essay_locale %}{% assign home_path = current_language.path %}{% endif %}
 <header class="site-header">
 
   <div class="wrapper">
 
-    <a class="site-brand" href="{% if page.homepage_locale %}{{ page.url }}{% else %}{{ site.baseurl }}/{% if page.lang == 'zh-Hans' %}zh/{% endif %}{% endif %}" aria-label="{% if homepage_copy.labels.home %}{{ homepage_copy.labels.home | escape }}{% elsif page.lang == 'zh-Hans' %}首页{% else %}Home{% endif %}">
+    <a class="site-brand" href="{% if nav_locale %}{{ current_language.path }}{% else %}{{ site.baseurl }}/{% if page.lang == 'zh-Hans' %}zh/{% endif %}{% endif %}" aria-label="{% if homepage_copy.labels.home %}{{ homepage_copy.labels.home | escape }}{% elsif page.lang == 'zh-Hans' %}首页{% else %}Home{% endif %}">
       <img width="50" height="50" src="/images/waterloo.png" alt="University of Waterloo">
-      {% unless page.homepage_locale %}<span class="site-brand-name" lang="en" dir="ltr">Yuntian Deng</span>{% endunless %}
+      {% unless nav_locale %}<span class="site-brand-name" lang="en" dir="ltr">Yuntian Deng</span>{% endunless %}
     </a>
 
     <div class="site-header-actions">
-      {% if page.homepage_locale %}
+      {% if nav_locale %}
       <details class="language-menu">
-        {% assign current_language = site.data.homepage_languages | where: 'id', page.homepage_locale | first %}
         <summary aria-label="{{ homepage_copy.labels.language | escape }}: {{ current_language.label | escape }}">
           <span lang="{{ current_language.lang }}" dir="{{ current_language.dir }}" translate="no">{{ current_language.label }}</span>
           <svg class="language-menu__chevron" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </summary>
         <ul>
           {% for language in site.data.homepage_languages %}
-          <li><a href="{{ language.path }}" lang="{{ language.lang }}" hreflang="{{ language.lang }}" data-language-id="{{ language.id }}"{% if language.id == page.homepage_locale %} aria-current="page"{% endif %}>
+          <li><a href="{{ language.path }}{% if page.essay_locale %}ai-as-tool-builder/{% endif %}" lang="{{ language.lang }}" hreflang="{{ language.lang }}" data-language-id="{{ language.id }}"{% if language.id == nav_locale %} aria-current="page"{% endif %}>
             <span dir="{{ language.dir }}" translate="no">{{ language.label }}</span>
-            {% if language.id == page.homepage_locale %}<svg class="language-menu__check" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}
+            {% if language.id == nav_locale %}<svg class="language-menu__check" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}
           </a></li>
           {% endfor %}
         </ul>
@@ -60,16 +63,16 @@
         </button>
 
         <div class="trigger" id="primary-nav">
-          {% if page.homepage_locale and page.homepage_locale != 'en' and page.homepage_locale != 'zh' %}
-          <a class="page-link" href="#research">{{ homepage_copy.labels.research | escape }}</a>
-          <a class="page-link" href="#papers">{{ homepage_copy.labels.papers | escape }}</a>
-          <a class="page-link" href="#guides">{{ homepage_copy.labels.guides | escape }}</a>
-          <a class="page-link" href="#prospective-students">{{ homepage_copy.labels.students | escape }}</a>
-          {% elsif page.url == '/zh/' %}
-          <a class="page-link" href="#research">研究方向</a>
-          <a class="page-link" href="#papers">论文</a>
+          {% if nav_locale and nav_locale != 'en' and nav_locale != 'zh' %}
+          <a class="page-link" href="{{ home_path }}#research">{{ homepage_copy.labels.research | escape }}</a>
+          <a class="page-link" href="{{ home_path }}#papers">{{ homepage_copy.labels.papers | escape }}</a>
+          <a class="page-link" href="{{ home_path }}#guides">{{ homepage_copy.labels.guides | escape }}</a>
+          <a class="page-link" href="{{ home_path }}#prospective-students">{{ homepage_copy.labels.students | escape }}</a>
+          {% elsif nav_locale == 'zh' %}
+          <a class="page-link" href="{{ home_path }}#research">研究方向</a>
+          <a class="page-link" href="{{ home_path }}#papers">论文</a>
           <a class="page-link" href="/research/zh/">研究导读</a>
-          <a class="page-link" href="#prospective-students">加入研究组</a>
+          <a class="page-link" href="{{ home_path }}#prospective-students">加入研究组</a>
           {% else %}
           {% assign sorted_pages = site.pages | sort:"weight" %}
           {% for my_page in sorted_pages %}

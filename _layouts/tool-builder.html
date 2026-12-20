@@ -1,0 +1,17 @@
+---
+layout: page
+---
+{% assign locale = site.data.homepage_languages | where: 'id', page.essay_locale | first %}
+<header class="post-header tool-builder-header">
+  <h1 class="post-title">{{ page.title | escape }}</h1>
+  <p class="post-meta">
+    <a href="{{ locale.path }}">{% if page.essay_locale == 'zh' %}邓云天 {% endif %}<bdi lang="en" dir="ltr">Yuntian Deng</bdi></a>
+    · <time datetime="2026-06-05">{{ page.date_label | escape }}</time>
+    · <a href="/ai-as-tool-builder/" hreflang="en">{{ page.original_en | escape }}</a>
+    · <a href="https://x.com/yuntiandeng/article/2063006022344536306" hreflang="en">{{ page.original_x | escape }}</a>
+  </p>
+</header>
+
+{{ content }}
+
+{% include tool-builder-schema.html %}

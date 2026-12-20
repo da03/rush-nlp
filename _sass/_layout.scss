@@ -786,6 +786,11 @@ pre code {
     margin-bottom: $spacing-unit;
 }
 
+.tool-builder-header {
+    .post-title, .post-meta { text-wrap: balance; }
+    .post-meta a, .post-meta time { display: inline-block; }
+}
+
 .post-title {
     font-size: var(--step-3);
     letter-spacing: -0.5px;

@@ -1,0 +1,43 @@
+{% assign essay_url = page.url | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": {{ essay_url | append: '#article' | jsonify }},
+  "url": {{ essay_url | jsonify }},
+  "mainEntityOfPage": {{ essay_url | jsonify }},
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | date: '%Y-%m-%d' | jsonify }},
+  "inLanguage": {{ page.lang | default: 'en' | jsonify }},
+  "author": {"@type": "Person", "name": "Yuntian Deng", "url": "https://yuntiandeng.com/"},
+  "publisher": {"@type": "Person", "name": "Yuntian Deng", "url": "https://yuntiandeng.com/"},
+  {% if page.essay_locale == 'en' %}
+  "sameAs": "https://x.com/yuntiandeng/article/2063006022344536306",
+  {% else %}
+  "translationOfWork": {
+    "@type": "Article",
+    "@id": {{ '/ai-as-tool-builder/#article' | absolute_url | jsonify }},
+    "url": {{ '/ai-as-tool-builder/' | absolute_url | jsonify }},
+    "inLanguage": "en",
+    "datePublished": "2026-06-05T21:12:19Z"
+  },
+  {% endif %}
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "headline": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+    "url": "https://arxiv.org/abs/2607.02512",
+    "datePublished": "2026-07-02",
+    "isPartOf": {"@type": "CreativeWork", "name": "The Fortieth Annual Conference on Neural Information Processing Systems"},
+    "author": [
+      {"@type": "Person", "name": "Wentao Zhang"},
+      {"@type": "Person", "name": "Liliana Hotsko"},
+      {"@type": "Person", "name": "Woojeong Kim"},
+      {"@type": "Person", "name": "Pengyu Nie"},
+      {"@type": "Person", "name": "Stuart Shieber"},
+      {"@type": "Person", "name": "Yuntian Deng"}
+    ]
+  }
+}
+</script>

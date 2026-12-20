@@ -4,6 +4,9 @@
 
   {% include head.html %}
 
+  {% assign nav_locale = page.homepage_locale | default: page.essay_locale %}
+  {% if page.essay_locale %}{% assign homepage_copy = site.data.homepages[page.essay_locale] %}{% endif %}
+
   <body{% if page.homepage_locale %} class="homepage"{% endif %}>
 
     <a class="skip-link" href="#main">{% if homepage_copy.labels.skip %}{{ homepage_copy.labels.skip | escape }}{% elsif page.lang == 'zh-Hans' %}跳至正文{% else %}Skip to main content{% endif %}</a>

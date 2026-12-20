@@ -1,0 +1,4 @@
+{% assign essay = site.pages | where: 'essay_locale', page.homepage_locale | first %}
+{% if essay %}
+<p class="research-vision__more"><a href="{{ essay.url }}">{{ essay.read_more | escape }} · {{ essay.title | escape }}</a></p>
+{% endif %}
