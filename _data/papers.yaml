@@ -378,7 +378,8 @@ papers:
       year: 2023
     - title: "Semi-Parametric Inducing Point Networks and Neural Processes"
       authors: Richa Rastogi, Yair Schiff, Alon Hacohen, Zhaozhi Li, Ian Lee, <strong>Yuntian Deng</strong>, Mert R. Sabuncu, Volodymyr Kuleshov
-      paper_url: https://openreview.net/pdf?id=FE99-fDrWd5
+      paper_url: https://arxiv.org/abs/2205.11718
+      pdf_url: https://arxiv.org/pdf/2205.11718
       image: /images/genome_imputation_full.png
       conference: ICLR 2023
       year: 2023
