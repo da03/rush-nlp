@@ -481,6 +481,7 @@ papers:
       conference: ICDAR 2019
       paper_url: /papers/Deng2019ICDAR.pdf
       code: https://github.com/da03/TABLE2LATEX-450K
+      notes: '<a href="https://huggingface.co/datasets/yuntian-deng/table2latex-450k">TABLE2LATEX-450K dataset</a>'
       image: /images/ICDAR19_table.png
       year: 2019
     - title: "Visual Attention Model for Cross-Sectional Stock Return Prediction and End-to-End Multimodal Market Representation Learning"
