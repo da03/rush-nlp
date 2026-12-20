@@ -544,7 +544,8 @@ papers:
     - title: "Learning Concept Taxonomies from Multi-modal Data"
       authors: Hao Zhang, Zhiting Hu, <strong>Yuntian Deng</strong>, Mrinmaya Sachan, Zhicheng Yan, Eric P. Xing
       conference: ACL 2016
-      paper_url: https://www.aclweb.org/anthology/P16-1169.pdf
+      paper_url: https://aclanthology.org/P16-1169/
+      pdf_url: https://aclanthology.org/P16-1169.pdf
       code :
       image: /images/concept_taxonomy.png
       slides:
