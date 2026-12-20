@@ -538,7 +538,8 @@ papers:
     - title: "Dropout with expectation-linear regularization"
       authors: Xuezhe Ma, Yingkai Gao, Zhiting Hu, Yaoliang Yu, <strong>Yuntian Deng</strong>, Eduard Hovy
       conference: ICLR 2017
-      paper_url: https://openreview.net/pdf?id=rkGabzZgl
+      paper_url: https://arxiv.org/abs/1609.08017
+      pdf_url: https://arxiv.org/pdf/1609.08017
       code : 
       image: /images/dropout.png
       slides: 
