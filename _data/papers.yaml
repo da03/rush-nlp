@@ -397,7 +397,8 @@ papers:
       year: 2023
     - title: "Low-Rank Constraints for Fast Inference in Structured Models"
       authors: Justin Chiu*, <strong>Yuntian Deng</strong>*, Alexander M. Rush
-      paper_url: https://openreview.net/pdf?id=9Zi7t3c5CuF
+      paper_url: https://proceedings.neurips.cc/paper_files/paper/2021/hash/16c0d78ef6a76b5c247113a4c9514059-Abstract.html
+      pdf_url: https://proceedings.neurips.cc/paper_files/paper/2021/file/16c0d78ef6a76b5c247113a4c9514059-Paper.pdf
       image: /images/neurips21_lowrank.png
       slides: /slides/neurips21_lowrank.pdf
       conference: NeurIPS 2021
