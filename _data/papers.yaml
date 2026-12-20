@@ -520,7 +520,8 @@ papers:
     - title: "Learning Latent Space Models with Angular Constraints"
       authors: Pengtao Xie, <strong>Yuntian Deng</strong>, Yi Zhou, Abhimanu Kumar, Yaoliang Yu, James Zou, Eric P Xing
       conference: ICML 2017
-      paper_url: http://proceedings.mlr.press/v70/xie17a/xie17a.pdf
+      paper_url: https://proceedings.mlr.press/v70/xie17a.html
+      pdf_url: https://proceedings.mlr.press/v70/xie17a/xie17a.pdf
       code : 
       image: /images/angular.png
       slides: 
