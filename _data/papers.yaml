@@ -208,6 +208,8 @@ papers:
       year: 2026
     - title: "A Benchmark &amp; Dataset for Detecting AI-Manipulated Visual Evidence in the Court System"
       authors: Kelly McConvey, Sajad Ebrahimi, Nima Jamali, Jalehsadat Mahdavimoghaddam, Matina Mahdizadeh Sani, Maksym Taranukhin, Wentao Zhang, Jaquelyn Burkell, <strong>Yuntian Deng</strong>, Karen Eltis, Maura Grossman, Vered Shwartz, Ebrahim Bagheri
+      paper_url: https://arxiv.org/abs/2609.37783
+      pdf_url: https://arxiv.org/pdf/2609.37783
       image: /images/cikm-visual-evidence.png
       conference: CIKM 2026
       year: 2026
