@@ -480,7 +480,7 @@ papers:
       authors: <strong>Yuntian Deng</strong>, David Rosenberg, Gideon Mann
       conference: ICDAR 2019
       paper_url: /papers/Deng2019ICDAR.pdf
-      code: 
+      code: https://github.com/da03/TABLE2LATEX-450K
       image: /images/ICDAR19_table.png
       year: 2019
     - title: "Visual Attention Model for Cross-Sectional Stock Return Prediction and End-to-End Multimodal Market Representation Learning"
