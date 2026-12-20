@@ -33,7 +33,8 @@ layout: null
   {% for course in site.data.teaching.teaching %}
   <url><loc>{{ course.course_url | absolute_url | xml_escape }}</loc></url>
   {% endfor %}
-  {% assign talk_urls = site.data.talks.talks | map: 'url' | compact | uniq %}
+  {% assign slide_urls = site.data.talks.talks | map: 'slides_url' %}
+  {% assign talk_urls = site.data.talks.talks | map: 'url' | concat: slide_urls | compact | uniq %}
   {% for talk_url in talk_urls %}
   {% assign first_character = talk_url | slice: 0 %}
   {% if first_character == '/' %}
