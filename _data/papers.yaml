@@ -17,7 +17,8 @@ featured:
       demo_label: Try NeuralOS
       pdf_url: https://proceedings.iclr.cc/paper_files/paper/2026/file/2174a6749c3f769358cd21ade1221b34-Paper-Conference.pdf
       reading_list: https://neural-os.com/reading-list/papers/
-      code: https://neural-os.com
+      code: https://github.com/yuntian-group/neural-os
+      show_code: true
       image: /images/neural-os.gif
       conference: ICLR 2026
     - title: "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step"
