@@ -6,7 +6,8 @@ featured:
       demo_label: Compile a function
       pdf_url: https://arxiv.org/pdf/2607.02512
       reading_list: https://programasweights.com/reading-list/weight-space-programming/#reading-path
-      code: https://programasweights.com
+      code: https://github.com/programasweights/programasweights-python
+      show_code: true
       image: /images/paw-publications.png
       conference: NeurIPS 2026
     - title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
