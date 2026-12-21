@@ -51,6 +51,8 @@ featured:
       pdf_url: https://arxiv.org/pdf/2405.01470
       reading_list: /wildchat/research/
       code: https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full
+      code_url: https://github.com/da03/wildchat
+      show_code: true
       image: /images/wildchat.gif
       conference: ICLR 2024 (<strong>Spotlight</strong>)
       notes: <strong>Featured in the <a href="https://wapo.st/3A6e4me">Washington Post</a></strong><br>Used in <strong>OpenAI's o1</strong> for safety evaluation<br>Used in <strong>Anthropic's Claude 3</strong> for evaluating refusals
