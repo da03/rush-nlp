@@ -41,6 +41,7 @@ featured:
       demo_url: https://yuntiandeng.com/wildchat/
       demo_label: Get the dataset
       pdf_url: https://arxiv.org/pdf/2405.01470
+      reading_list: /wildchat/research/
       code: https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full
       image: /images/wildchat.gif
       conference: ICLR 2024 (<strong>Spotlight</strong>)
