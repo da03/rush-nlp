@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "قائمة القراءة",
       "description": "في عام 2023، اقترحنا لأول مرة الاستدلال بسلسلة التفكير الضمنية عبر حالات خفية متصلة، واستخدمنا تقطير المعرفة لنقل الاستدلال الصريح إلى داخل النموذج."
     },
     {

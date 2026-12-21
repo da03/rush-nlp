@@ -71,14 +71,16 @@ description: 邓云天（Yuntian Deng）是滑铁卢大学助理教授，研究�
     <a class="paper" href="{{ paper.paper_url | escape }}" lang="en">{{ paper.title | escape }}</a><br>
     <span lang="en">{{ paper.authors }}.<br>{{ paper.conference }}</span>
     <p class="paper-summary">{{ entry.description | escape }}</p>
+    {% assign reading_list_url = entry.reading_list_url | default: paper.reading_list %}
     {% if entry.demo_label and paper.demo_url %}
       <a class="tag tag-demo" href="{{ paper.demo_url | escape }}">{{ entry.demo_label | escape }}</a>
-    {% else %}
+    {% elsif entry.reading_list_label == nil or reading_list_url == nil %}
       <a class="tag tag-paper" href="{{ paper.paper_url | escape }}">论文与项目</a>
     {% endif %}
     {% if paper.pdf_url %}<a class="tag" href="{{ paper.pdf_url | escape }}">PDF</a>{% endif %}
     {% if paper.html_url %}<a class="tag" href="{{ paper.html_url | escape }}">HTML</a>{% endif %}
     {% if paper.code %}<a class="tag" href="{{ paper.code_zh | default: paper.code | escape }}">代码与资源</a>{% endif %}
+    {% if entry.reading_list_label and reading_list_url %}<a class="tag tag-paper" href="{{ reading_list_url | escape }}">{{ entry.reading_list_label | escape }}</a>{% endif %}
   </div>
 </div>
 {% endfor %}

@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Okuma listesi",
       "description": "2023’te, sürekli gizli durumlar üzerinden örtük düşünce zinciriyle akıl yürütmeyi ilk kez biz önerdik ve açık akıl yürütmeyi modelin içine aktarmak için bilgi damıtma kullandık."
     },
     {

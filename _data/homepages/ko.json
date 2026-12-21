@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "추천 논문",
       "description": "2023년에 연속적인 은닉 상태를 통한 암묵적 사고 사슬 추론을 최초로 제안하고, 지식 증류를 통해 명시적 추론 과정을 모델 내부로 옮겼습니다."
     },
     {

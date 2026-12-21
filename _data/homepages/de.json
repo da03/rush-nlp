@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Leseliste",
       "description": "2023 haben wir erstmals das Schlussfolgern mit impliziten Gedankenketten über kontinuierliche verborgene Zustände vorgeschlagen und Wissensdistillation eingesetzt, um explizite Denkprozesse in das Modell zu übertragen."
     },
     {

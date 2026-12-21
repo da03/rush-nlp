@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "पठन सूची",
       "description": "हमने 2023 में पहली बार सतत hidden states के ज़रिए अंतर्निहित विचार-श्रृंखला से तर्क करने का प्रस्ताव रखा और नॉलेज डिस्टिलेशन से स्पष्ट तर्क प्रक्रिया को मॉडल के भीतर स्थानांतरित किया।"
     },
     {

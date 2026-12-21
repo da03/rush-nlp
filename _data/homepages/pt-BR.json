@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Lista de leitura",
       "description": "Em 2023, propusemos pela primeira vez o raciocínio por cadeia de pensamento implícita por meio de estados ocultos contínuos e usamos destilação de conhecimento para transferir o raciocínio explícito para dentro do modelo."
     },
     {

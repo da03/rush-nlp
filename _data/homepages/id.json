@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Daftar bacaan",
       "description": "Pada 2023, kami menjadi yang pertama mengusulkan penalaran dengan rantai pemikiran implisit melalui keadaan tersembunyi kontinu, dan menggunakan distilasi pengetahuan untuk memindahkan penalaran eksplisit ke dalam model."
     },
     {

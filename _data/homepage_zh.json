@@ -93,6 +93,8 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "阅读路线",
+      "reading_list_url": "https://latent-implicit-thinking.github.io/zh/topics/#reading-path",
       "description": "2023 年首次提出通过连续隐藏状态进行隐式思维链推理，并用知识蒸馏将显式推理过程迁移到模型内部。"
     },
     {

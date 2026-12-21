@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Lista de lectura",
       "description": "En 2023 propusimos por primera vez el razonamiento mediante cadenas de pensamiento implícitas con estados ocultos continuos, y utilizamos la destilación de conocimiento para trasladar el razonamiento explícito al interior del modelo."
     },
     {

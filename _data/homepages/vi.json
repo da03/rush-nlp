@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Danh sách bài đọc",
       "description": "Năm 2023, chúng tôi là những người đầu tiên đề xuất suy luận bằng chuỗi suy nghĩ ngầm qua các trạng thái ẩn liên tục, đồng thời dùng chưng cất tri thức để chuyển suy luận tường minh vào bên trong mô hình."
     },
     {

@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "فهرست مطالعه",
       "description": "در سال ۲۰۲۳ برای نخستین بار استدلال با زنجیرهٔ فکر ضمنی از طریق حالت‌های پنهانِ پیوسته را مطرح کردیم و با تقطیر دانش، فرایند استدلال صریح را به درون مدل انتقال دادیم."
     },
     {

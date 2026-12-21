@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "関連論文",
       "description": "2023 年に、連続値の隠れ状態を通じた暗黙的な思考の連鎖による推論を初めて提案し、知識蒸留によって明示的な推論過程をモデル内部へ移しました。"
     },
     {

@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Letture consigliate",
       "description": "Nel 2023 abbiamo proposto per primi il ragionamento a catena di pensiero implicita attraverso stati nascosti continui e usato la distillazione della conoscenza per trasferire il ragionamento esplicito all’interno del modello."
     },
     {

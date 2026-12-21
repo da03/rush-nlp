@@ -127,6 +127,7 @@
     },
     {
       "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "reading_list_label": "Liste de lecture",
       "description": "En 2023, nous avons proposé pour la première fois le raisonnement par chaîne de pensée implicite au moyen d’états cachés continus et utilisé la distillation de connaissances pour transférer le raisonnement explicite à l’intérieur du modèle."
     },
     {
