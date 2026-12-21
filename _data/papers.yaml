@@ -134,6 +134,7 @@ notable:
       paper_url: https://arxiv.org/abs/1807.03756
       pdf_url: https://arxiv.org/pdf/1807.03756
       code: https://github.com/harvardnlp/var-attn/
+      show_code: true
       image: /images/VariationalAttention.png
     - title: "Image-to-Markup Generation with Coarse-to-Fine Attention"
       authors: <strong>Yuntian Deng</strong>, Anssi Kanervisto, Jeffrey Ling, and Alexander M. Rush
