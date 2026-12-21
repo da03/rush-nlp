@@ -145,6 +145,7 @@ notable:
       demo_label: Explore attention
       pdf_url: https://proceedings.mlr.press/v70/deng17a/deng17a.pdf
       code : https://github.com/harvardnlp/im2markup
+      show_code: true
       image: /images/im2latex_cropped.gif
       slides: /slides/icml17.pdf
       notes: '<span id="im2latex">Our 2016–2017 Image-to-Markup research introduced IM2LATEX-100K (im2latex), a dataset pairing mathematical-expression images with LaTeX source.</span> <a href="https://im2markup.yuntiandeng.com/">Project</a> &middot; <a href="https://im2markup.yuntiandeng.com/data/">Dataset &amp; attribution</a> &middot; <a href="https://im2markup.yuntiandeng.com/data/#citation">Citation</a>'
