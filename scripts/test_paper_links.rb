@@ -93,7 +93,11 @@ class PaperLinksTest < Minitest::Test
   def test_non_arxiv_files_and_publisher_links_remain_available
     urls = papers.map { |paper| paper['paper_url'] }
     assert_includes urls, '/papers/Deng2019ICDAR.pdf'
-    assert_includes urls, 'https://aclanthology.org/P17-4012.pdf'
+    %w[notable papers].each do |section|
+      opennmt = data('_data/papers.yaml').fetch(section).find { |paper| paper['paper_url'] == 'https://aclanthology.org/P17-4012/' }
+      refute_nil opennmt
+      assert_equal 'https://aclanthology.org/P17-4012.pdf', opennmt['pdf_url']
+    end
     assert_includes urls, 'https://aclanthology.org/2022.emnlp-main.815/'
   end
 
