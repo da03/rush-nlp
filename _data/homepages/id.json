@@ -118,6 +118,7 @@
   "papers": [
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+      "demo_label": "Kompilasi fungsi",
       "description": "Mengompilasi spesifikasi fungsi dalam bahasa alami menjadi program neural, dengan bobot model yang menjalankan komputasi fungsi tersebut."
     },
     {

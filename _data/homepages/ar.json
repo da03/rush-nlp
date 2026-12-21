@@ -118,6 +118,7 @@
   "papers": [
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+      "demo_label": "ترجمة دالة برمجية",
       "description": "نحوّل أوصاف الدوال باللغة الطبيعية إلى برامج عصبية تنفّذ حسابات الدوال من خلال أوزان النموذج."
     },
     {

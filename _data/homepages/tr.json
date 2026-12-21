@@ -118,6 +118,7 @@
   "papers": [
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+      "demo_label": "Fonksiyon derle",
       "description": "Doğal dildeki fonksiyon tanımlarını sinirsel programlara derler; fonksiyonların hesaplamalarını model ağırlıklarıyla yürütür."
     },
     {

@@ -118,6 +118,7 @@
   "papers": [
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+      "demo_label": "फ़ंक्शन कंपाइल करें",
       "description": "प्राकृतिक भाषा में दिए गए फ़ंक्शन के विवरण को न्यूरल प्रोग्राम में संकलित करते हैं, जो मॉडल के वज़न के ज़रिए फ़ंक्शन की गणनाएँ करते हैं।"
     },
     {

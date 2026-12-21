@@ -57,7 +57,11 @@ layout: page
           {{ paper.authors }}.<br>{{ paper.conference }}
         </div>
         <p class="paper-summary">{{ entry.description | escape }}</p>
-        <a class="tag tag-paper" href="{{ paper.paper_url | escape }}">{{ home.labels.paper_project | escape }}</a>
+        {% if entry.demo_label and paper.demo_url %}
+          <a class="tag tag-demo" href="{{ paper.demo_url | escape }}">{{ entry.demo_label | escape }}</a>
+        {% else %}
+          <a class="tag tag-paper" href="{{ paper.paper_url | escape }}">{{ home.labels.paper_project | escape }}</a>
+        {% endif %}
         {% if paper.pdf_url %}<a class="tag" href="{{ paper.pdf_url | escape }}" lang="en" dir="ltr">PDF</a>{% endif %}
         {% if paper.html_url %}<a class="tag" href="{{ paper.html_url | escape }}" lang="en" dir="ltr">HTML</a>{% endif %}
         {% if paper.code %}<a class="tag" href="{{ paper.code | escape }}">{{ home.labels.code | escape }}</a>{% endif %}
