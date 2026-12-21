@@ -155,6 +155,8 @@ notable:
       demo_url: https://steganography.live/
       demo_label: Hide a message
       pdf_url: https://aclanthology.org/D19-1115.pdf
+      code: https://github.com/harvardnlp/NeuralSteganography
+      show_code: true
       reading_list: https://steganography.live/reading-list/
       conference: EMNLP 2019 (<strong>Oral</strong>)
       image: /images/emnlp19_arithmetic.png
