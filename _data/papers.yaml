@@ -69,6 +69,7 @@ notable:
       pdf_url: https://arxiv.org/pdf/2409.03753
       reading_list: /wildchat/research/?q=WildVis
       code: https://github.com/da03/WildVisualizer
+      show_code: true
       image: /images/wildvis-demo.gif
       conference: EMNLP 2024 Demo
     - title: "Tree Prompting: Efficient Task Adaptation without Fine-Tuning"
