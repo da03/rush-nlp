@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "함수 컴파일",
+      "reading_list_label": "추천 논문",
       "description": "자연어 함수 명세를 신경 프로그램으로 컴파일하고, 모델 가중치로 함수 계산을 수행합니다."
     },
     {

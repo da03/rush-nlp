@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "Biên dịch hàm",
+      "reading_list_label": "Danh sách bài đọc",
       "description": "Biên dịch đặc tả hàm bằng ngôn ngữ tự nhiên thành chương trình nơ-ron, dùng trọng số mô hình để thực hiện các phép tính của hàm."
     },
     {
