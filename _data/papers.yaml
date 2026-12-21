@@ -126,6 +126,7 @@ notable:
       html_url: https://arxiv.org/html/2004.11714v1
       slides: /slides/openai_EBM.pdf
       code: https://github.com/da03/Residual-EBM
+      show_code: true
       image: /images/ICLR20_REBM.png
       notes: <strong>Referenced by <a href="https://arxiv.org/abs/2307.09288">Meta's Llama 2</a></strong><br><strong>Referenced by the <a href="https://proceedings.neurips.cc/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf">diffusion paper (DDPM)</a></strong>
     - title: "Bottom-Up Abstractive Summarization"
