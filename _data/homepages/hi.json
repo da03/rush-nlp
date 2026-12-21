@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "NeuralOS आज़माएँ",
+      "reading_list_label": "पठन सूची",
       "description": "न्यूरल जनरेटिव मॉडल से पूरे ऑपरेटिंग सिस्टम का अनुकरण करते हैं और उपयोगकर्ता की गतिविधियों के आधार पर इंटरफ़ेस में बदलाव उत्पन्न करते हैं।"
     },
     {

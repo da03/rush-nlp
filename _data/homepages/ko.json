@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "NeuralOS 체험하기",
+      "reading_list_label": "추천 논문",
       "description": "신경 생성 모델로 운영체제를 엔드투엔드로 시뮬레이션하고, 사용자의 동작에 따른 화면 변화를 생성합니다."
     },
     {

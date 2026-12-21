@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "NeuralOS را امتحان کنید",
+      "reading_list_label": "فهرست مطالعه",
       "description": "سیستم‌عامل را با مدل‌های مولد عصبی به‌صورت سرتاسری شبیه‌سازی می‌کنیم و در پاسخ به کنش‌های کاربر، تغییرات رابط کاربری را تولید می‌کنیم."
     },
     {

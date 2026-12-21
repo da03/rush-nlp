@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "NeuralOS’u dene",
+      "reading_list_label": "Okuma listesi",
       "description": "Kullanıcı eylemlerinden arayüz değişiklikleri üreten sinirsel üretici modellerle işletim sistemlerini uçtan uca simüle eder."
     },
     {

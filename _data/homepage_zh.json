@@ -91,6 +91,8 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "体验 NeuralOS",
+      "reading_list_label": "相关论文",
+      "reading_list_url": "https://neural-os.com/reading-list/zh/papers/",
       "description": "用神经生成模型端到端模拟操作系统，根据用户操作生成界面变化。"
     },
     {
