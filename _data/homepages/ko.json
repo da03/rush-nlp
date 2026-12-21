@@ -141,6 +141,7 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "reading_list_label": "추천 논문",
       "description": "실제 사용자와 ChatGPT 사이의 다국어·다중 턴 대화를 수집해 사용자 행동, 모델 안전성, 언어 모델 학습을 위한 연구 데이터를 제공합니다."
     }
   ],

@@ -109,6 +109,7 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "reading_list_label": "相关论文",
       "description": "收集真实用户与 ChatGPT 的多语言、多轮对话，为用户行为、模型安全与语言模型训练提供研究数据。"
     }
   ]

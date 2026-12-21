@@ -141,6 +141,7 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "reading_list_label": "Daftar bacaan",
       "description": "Mengumpulkan percakapan multibahasa yang mencakup banyak giliran antara pengguna nyata dan ChatGPT untuk mempelajari perilaku pengguna, keamanan model, dan pelatihan model bahasa."
     }
   ],

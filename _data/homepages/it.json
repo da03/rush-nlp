@@ -141,6 +141,7 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "reading_list_label": "Letture consigliate",
       "description": "Raccoglie conversazioni multilingue a più turni tra utenti reali e ChatGPT per studiare il comportamento degli utenti, la sicurezza dei modelli e l’addestramento dei modelli linguistici."
     }
   ],
