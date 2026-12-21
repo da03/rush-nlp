@@ -5,6 +5,7 @@ featured:
       demo_url: https://programasweights.com/playground
       demo_label: Compile a function
       pdf_url: https://arxiv.org/pdf/2607.02512
+      html_url: https://arxiv.org/html/2607.02512v2
       reading_list: https://programasweights.com/reading-list/weight-space-programming/#reading-path
       code: https://github.com/programasweights/programasweights-python
       show_code: true
