@@ -128,6 +128,9 @@ notable:
       authors: <strong>Yuntian Deng</strong>, Anssi Kanervisto, Jeffrey Ling, and Alexander M. Rush
       conference: ICML 2017
       paper_url: https://proceedings.mlr.press/v70/deng17a.html
+      demo_url: https://im2markup.yuntiandeng.com/demo.html#align
+      demo_label: Explore attention
+      pdf_url: https://proceedings.mlr.press/v70/deng17a/deng17a.pdf
       code : https://github.com/harvardnlp/im2markup
       image: /images/im2latex_cropped.gif
       slides: /slides/icml17.pdf
