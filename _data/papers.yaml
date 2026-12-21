@@ -67,6 +67,7 @@ notable:
       demo_url: https://wildvisualizer.com/
       demo_label: Explore chat logs
       pdf_url: https://arxiv.org/pdf/2409.03753
+      reading_list: /wildchat/research/?q=WildVis
       code: https://github.com/da03/WildVisualizer
       image: /images/wildvis-demo.gif
       conference: EMNLP 2024 Demo
