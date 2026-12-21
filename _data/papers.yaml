@@ -32,6 +32,7 @@ featured:
       paper_url: https://arxiv.org/abs/2311.01460
       pdf_url: https://arxiv.org/pdf/2311.01460
       html_url: https://arxiv.org/html/2311.01460v1
+      reading_list: https://latent-implicit-thinking.github.io/topics/#reading-path
       code: https://github.com/da03/implicit_chain_of_thought
       image: /images/implicit_cot_large_cropped_2x.gif
       conference: arXiv 2023
