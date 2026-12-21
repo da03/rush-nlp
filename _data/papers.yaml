@@ -176,6 +176,7 @@ notable:
       paper_url: https://aclanthology.org/P17-4012/
       pdf_url: https://aclanthology.org/P17-4012.pdf
       code : https://github.com/OpenNMT/OpenNMT-py
+      show_code: true
       image: /images/opennmt-acl-publications.png
       slides:
 papers:
