@@ -75,7 +75,8 @@ notable:
       image: /images/tree-prompt-publications.png
       conference: EMNLP 2023
     - title: "Markup-to-Image Diffusion Models with Scheduled Sampling"
-      demo_url: https://huggingface.co/spaces/yuntian-deng/latex2im
+      demo_url: https://latex2im.com/#demo
+      demo_label: Render a LaTeX formula
       research_guide: /research/learned-rendering/
       authors: <strong>Yuntian Deng</strong>, Noriyuki Kojima, Alexander M. Rush
       paper_url: https://arxiv.org/abs/2210.05147
