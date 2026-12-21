@@ -122,6 +122,7 @@ notable:
       paper_url: https://arxiv.org/abs/1808.10792
       pdf_url: https://arxiv.org/pdf/1808.10792
       code : https://github.com/sebastianGehrmann/bottom-up-summary
+      show_code: true
       image: /images/bottomup.png
     - title: "Latent Alignment and Variational Attention"
       research_guide: /research/probabilistic-attention/
