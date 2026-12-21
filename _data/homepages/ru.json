@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "Умножить 20-значные числа",
       "description": "Постепенно удаляет явные шаги рассуждения при обучении, чтобы модель научилась рассуждать внутри себя и сразу выдавать ответ."
     },
     {

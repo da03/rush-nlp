@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "جرّب ضرب عددين من 20 رقمًا",
       "description": "نحذف خطوات الاستدلال الصريحة تدريجيًا أثناء التدريب، ليتعلّم النموذج الاستدلال داخليًا وإنتاج الإجابة مباشرةً."
     },
     {

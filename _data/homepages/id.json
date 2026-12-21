@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "Kalikan dua bilangan 20 digit",
       "description": "Secara bertahap menghapus langkah penalaran eksplisit selama pelatihan untuk mengajarkan model bernalar secara internal dan langsung menghasilkan jawaban."
     },
     {

@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "ضرب دو عدد ۲۰ رقمی",
       "description": "با حذف تدریجی مراحل صریح استدلال در آموزش، مدل یاد می‌گیرد در درون خود استدلال کند و مستقیماً پاسخ بدهد."
     },
     {

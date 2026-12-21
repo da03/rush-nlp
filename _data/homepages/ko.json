@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "20자리 수 곱셈 체험하기",
       "description": "학습 과정에서 명시적인 추론 단계를 점진적으로 제거해, 모델이 내부에서 추론하고 답을 바로 출력하도록 학습합니다."
     },
     {

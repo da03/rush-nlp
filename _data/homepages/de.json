@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "20-stellige Zahlen multiplizieren",
       "description": "Entfernt explizite Denkschritte während des Trainings nach und nach. Das Modell lernt so, intern zu schlussfolgern und direkt die Antwort auszugeben."
     },
     {

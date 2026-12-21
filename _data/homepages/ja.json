@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "20桁の掛け算を試す",
       "description": "学習中に明示的な推論ステップを段階的に取り除き、モデルが内部で推論して答えを直接出力するよう学習させます。"
     },
     {

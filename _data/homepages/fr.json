@@ -131,6 +131,7 @@
     },
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
+      "demo_label": "Multiplier deux nombres à 20 chiffres",
       "description": "Supprime progressivement les étapes de raisonnement explicites pendant l’entraînement pour apprendre au modèle à raisonner en interne et à produire directement la réponse."
     },
     {
