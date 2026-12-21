@@ -74,7 +74,7 @@ description: 邓云天（Yuntian Deng）是滑铁卢大学助理教授，研究�
     <a class="tag tag-paper" href="{{ paper.paper_url | escape }}">论文与项目</a>
     {% if paper.pdf_url %}<a class="tag" href="{{ paper.pdf_url | escape }}">PDF</a>{% endif %}
     {% if paper.html_url %}<a class="tag" href="{{ paper.html_url | escape }}">HTML</a>{% endif %}
-    {% if paper.code %}<a class="tag" href="{{ paper.code | escape }}">代码与资源</a>{% endif %}
+    {% if paper.code %}<a class="tag" href="{{ paper.code_zh | default: paper.code | escape }}">代码与资源</a>{% endif %}
   </div>
 </div>
 {% endfor %}

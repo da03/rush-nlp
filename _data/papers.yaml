@@ -50,7 +50,8 @@ featured:
       demo_label: Get the dataset
       pdf_url: https://arxiv.org/pdf/2405.01470
       reading_list: /wildchat/research/
-      code: https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full
+      code: https://yuntiandeng.com/wildchat/
+      code_zh: https://yuntiandeng.com/wildchat/zh/
       code_url: https://github.com/da03/wildchat
       show_code: true
       image: /images/wildchat.gif
