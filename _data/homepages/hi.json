@@ -136,6 +136,7 @@
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
       "demo_label": "20 अंकों की संख्याओं का गुणा करें",
+      "reading_list_label": "पठन सूची",
       "description": "प्रशिक्षण के दौरान तर्क के स्पष्ट चरणों को धीरे-धीरे हटाकर मॉडल को भीतर ही तर्क करना और सीधे उत्तर देना सिखाते हैं।"
     },
     {

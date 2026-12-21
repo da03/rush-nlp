@@ -136,6 +136,7 @@
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
       "demo_label": "20 basamaklı sayıları çarp",
+      "reading_list_label": "Okuma listesi",
       "description": "Modele içsel olarak akıl yürütmeyi ve doğrudan yanıt üretmeyi öğretmek için eğitim sırasında açık akıl yürütme adımlarını aşamalı olarak kaldırır."
     },
     {

@@ -136,6 +136,7 @@
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
       "demo_label": "Multiplicar números de 20 cifras",
+      "reading_list_label": "Lista de lectura",
       "description": "Elimina gradualmente los pasos de razonamiento explícitos durante el entrenamiento para que el modelo aprenda a razonar internamente y produzca la respuesta directamente."
     },
     {

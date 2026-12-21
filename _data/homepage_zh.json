@@ -104,6 +104,7 @@
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
       "demo_label": "试试 20 位数乘法",
+      "reading_list_label": "相关论文",
       "description": "逐步移除训练中的显式推理步骤，让模型学会在内部完成推理，直接输出答案。"
     },
     {

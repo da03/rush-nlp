@@ -136,6 +136,7 @@
     {
       "title": "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step",
       "demo_label": "Nhân hai số có 20 chữ số",
+      "reading_list_label": "Danh sách bài đọc",
       "description": "Loại bỏ dần các bước suy luận tường minh trong quá trình huấn luyện để dạy mô hình suy luận bên trong và đưa ra câu trả lời trực tiếp."
     },
     {
