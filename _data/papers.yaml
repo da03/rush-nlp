@@ -28,6 +28,7 @@ featured:
       html_url: https://arxiv.org/html/2405.14838v1
       reading_list: https://latent-implicit-thinking.github.io/topics/internalized-reasoning/#method-papers-title
       code: https://github.com/da03/Internalize_CoT_Step_by_Step
+      show_code: true
       image: /images/internalize_step_by_step.gif
       conference: arXiv 2024
     - title: "Implicit Chain of Thought Reasoning via Knowledge Distillation"
