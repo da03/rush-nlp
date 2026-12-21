@@ -141,6 +141,8 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "demo_label": "डेटासेट पाएँ",
+      "code_label": "कोड",
       "reading_list_label": "पठन सूची",
       "description": "वास्तविक उपयोगकर्ताओं और ChatGPT के बीच कई भाषाओं में हुई बहु-चरणीय बातचीत एकत्र करते हैं, ताकि उपयोगकर्ता व्यवहार, मॉडल सुरक्षा और भाषा मॉडल के प्रशिक्षण का अध्ययन किया जा सके।"
     }

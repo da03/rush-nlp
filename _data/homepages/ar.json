@@ -141,6 +141,8 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "demo_label": "الحصول على مجموعة البيانات",
+      "code_label": "الكود",
       "reading_list_label": "قائمة القراءة",
       "description": "نجمع محادثات متعددة اللغات والجولات بين مستخدمين حقيقيين وChatGPT، لتوفير بيانات لدراسة سلوك المستخدمين وسلامة النماذج وتدريب النماذج اللغوية."
     }

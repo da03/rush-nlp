@@ -141,6 +141,8 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "demo_label": "Accéder au jeu de données",
+      "code_label": "Code",
       "reading_list_label": "Liste de lecture",
       "description": "Rassemble des conversations multilingues à plusieurs tours entre de vrais utilisateurs et ChatGPT, pour étudier les comportements des utilisateurs, la sécurité des modèles et l’entraînement des modèles de langage."
     }

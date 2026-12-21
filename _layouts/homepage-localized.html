@@ -65,7 +65,8 @@ layout: page
         {% endif %}
         {% if paper.pdf_url %}<a class="tag" href="{{ paper.pdf_url | escape }}" lang="en" dir="ltr">PDF</a>{% endif %}
         {% if paper.html_url %}<a class="tag" href="{{ paper.html_url | escape }}" lang="en" dir="ltr">HTML</a>{% endif %}
-        {% if paper.code %}<a class="tag" href="{{ paper.code | escape }}">{{ home.labels.code | escape }}</a>{% endif %}
+        {% assign code_url = paper.code_url | default: paper.code %}
+        {% if code_url %}<a class="tag" href="{{ code_url | escape }}">{{ entry.code_label | default: home.labels.code | escape }}</a>{% endif %}
         {% if entry.reading_list_label and reading_list_url %}<a class="tag tag-paper" href="{{ reading_list_url | escape }}">{{ entry.reading_list_label | escape }}</a>{% endif %}
       </div>
     </div>

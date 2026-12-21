@@ -141,6 +141,8 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "demo_label": "Lấy bộ dữ liệu",
+      "code_label": "Mã nguồn",
       "reading_list_label": "Danh sách bài đọc",
       "description": "Tập hợp các cuộc hội thoại đa ngôn ngữ, nhiều lượt giữa người dùng thực và ChatGPT để nghiên cứu hành vi người dùng, độ an toàn của mô hình và việc huấn luyện mô hình ngôn ngữ."
     }

@@ -141,6 +141,8 @@
     },
     {
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
+      "demo_label": "Veri kümesine eriş",
+      "code_label": "Kod",
       "reading_list_label": "Okuma listesi",
       "description": "Kullanıcı davranışını, model güvenliğini ve dil modeli eğitimini incelemek için gerçek kullanıcılarla ChatGPT arasındaki çok dilli ve çok turlu konuşmaları bir araya getirir."
     }
