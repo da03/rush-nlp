@@ -112,6 +112,8 @@ notable:
       authors: <strong>Yuntian Deng</strong>, Alexander M. Rush
       paper_url: https://arxiv.org/abs/2006.01112
       pdf_url: https://arxiv.org/pdf/2006.01112
+      code: https://github.com/harvardnlp/cascaded-generation
+      show_code: true
       image: /images/cascaded-generation.gif
       slides: /slides/neurips20_cascaded_generation_10min.pdf
       conference: NeurIPS 2020
