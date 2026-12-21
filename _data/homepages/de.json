@@ -124,6 +124,7 @@
     },
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
+      "demo_label": "NeuralOS ausprobieren",
       "description": "Simuliert Betriebssysteme durchgängig mit neuronalen generativen Modellen, die Änderungen der Benutzeroberfläche aus Nutzeraktionen erzeugen."
     },
     {

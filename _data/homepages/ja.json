@@ -124,6 +124,7 @@
     },
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
+      "demo_label": "NeuralOS を試す",
       "description": "ニューラル生成モデルで OS 全体をエンドツーエンドにシミュレートし、ユーザーの操作に応じて画面の変化を生成します。"
     },
     {
