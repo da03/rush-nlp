@@ -15,6 +15,7 @@ featured:
       demo_url: https://neural-os.com/
       demo_label: Try NeuralOS
       pdf_url: https://proceedings.iclr.cc/paper_files/paper/2026/file/2174a6749c3f769358cd21ade1221b34-Paper-Conference.pdf
+      reading_list: https://neural-os.com/reading-list/papers/
       code: https://neural-os.com
       image: /images/neural-os.gif
       conference: ICLR 2026
