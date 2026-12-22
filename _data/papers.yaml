@@ -163,6 +163,7 @@ notable:
       demo_url: https://im2markup.yuntiandeng.com/demo.html#align
       demo_label: Explore attention
       pdf_url: https://proceedings.mlr.press/v70/deng17a/deng17a.pdf
+      html_url: https://arxiv.org/html/1609.04938v2
       code : https://github.com/harvardnlp/im2markup
       show_code: true
       image: /images/im2latex_cropped.gif
