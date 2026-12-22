@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "جرّب NeuralOS",
+      "slides_label": "الشرائح",
       "reading_list_label": "قائمة القراءة",
       "description": "نحاكي أنظمة التشغيل من البداية إلى النهاية بنماذج توليدية عصبية تنتج تغيّرات الواجهة استجابةً لأفعال المستخدم."
     },

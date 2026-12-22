@@ -125,6 +125,7 @@
     {
       "title": "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models",
       "demo_label": "Dùng thử NeuralOS",
+      "slides_label": "Trang chiếu",
       "reading_list_label": "Danh sách bài đọc",
       "description": "Mô phỏng toàn bộ hệ điều hành bằng mô hình tạo sinh nơ-ron, tạo ra các thay đổi giao diện từ thao tác của người dùng."
     },
