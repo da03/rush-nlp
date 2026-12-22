@@ -110,6 +110,7 @@ notable:
       authors: <strong>Yuntian Deng</strong>, Volodymyr Kuleshov, Alexander M Rush
       paper_url: https://aclanthology.org/2022.emnlp-main.815/
       pdf_url: https://aclanthology.org/2022.emnlp-main.815.pdf
+      html_url: https://arxiv.org/html/2210.08444v1
       code: https://github.com/da03/criticize_text_generation
       show_code: true
       image: /images/model_criticism.png
