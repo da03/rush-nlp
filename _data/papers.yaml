@@ -186,6 +186,7 @@ notable:
       conference: ACL 2017 Demo (<strong>Best Demonstration Paper Runner-Up</strong>)
       paper_url: https://aclanthology.org/P17-4012/
       pdf_url: https://aclanthology.org/P17-4012.pdf
+      html_url: https://arxiv.org/html/1701.02810v2
       code : https://github.com/OpenNMT/OpenNMT-py
       show_code: true
       image: /images/opennmt-acl-publications.png
