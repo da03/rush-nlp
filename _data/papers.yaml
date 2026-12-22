@@ -151,6 +151,7 @@ notable:
       conference: NeurIPS 2018
       paper_url: https://arxiv.org/abs/1807.03756
       pdf_url: https://arxiv.org/pdf/1807.03756
+      html_url: https://arxiv.org/html/1807.03756v2
       code: https://github.com/harvardnlp/var-attn/
       show_code: true
       image: /images/VariationalAttention.png
