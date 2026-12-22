@@ -75,7 +75,7 @@ notable:
       conference: EMNLP 2025 Demo
     - title: "WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild"
       authors: <strong>Yuntian Deng</strong>, Wenting Zhao, Jack Hessel, Xiang Ren, Claire Cardie, Yejin Choi
-      paper_url: https://arxiv.org/abs/2409.03753
+      paper_url: https://aclanthology.org/2024.emnlp-demo.50/
       demo_url: https://wildvisualizer.com/
       demo_label: Explore chat logs
       pdf_url: https://arxiv.org/pdf/2409.03753
