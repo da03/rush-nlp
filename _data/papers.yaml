@@ -136,6 +136,7 @@ notable:
       show_code: true
       image: /images/cascaded-generation.gif
       slides: /slides/neurips20_cascaded_generation_10min.pdf
+      poster_url: /posters/neurips20_cascade.pdf
       video_url: https://neurips.cc/virtual/2020/poster/17199
       video_duration: "3:30"
       conference: NeurIPS 2020
