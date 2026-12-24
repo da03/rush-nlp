@@ -49,7 +49,7 @@ featured:
       conference: arXiv 2023
     - title: "WildChat: 1M ChatGPT Interaction Logs in the Wild"
       authors: Wenting Zhao*, Xiang Ren, Jack Hessel, Claire Cardie, Yejin Choi, <strong>Yuntian Deng</strong>*
-      paper_url: https://arxiv.org/abs/2405.01470
+      paper_url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/9421261e06f1a63a352b068f1ac90609-Abstract-Conference.html
       demo_url: https://yuntiandeng.com/wildchat/
       demo_label: Get the dataset
       pdf_url: https://arxiv.org/pdf/2405.01470
