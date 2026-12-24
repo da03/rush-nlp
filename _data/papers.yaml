@@ -100,6 +100,7 @@ notable:
       html_url: https://arxiv.org/html/2310.14034v1
       code: https://github.com/csinva/tree-prompt
       show_code: true
+      slides: https://docs.google.com/presentation/d/1aZephm_rErDCxgAxdbiO4lhfbTK4ftg-Yav127GfdlQ/preview
       video_url: https://aclanthology.org/2023.emnlp-main.384.mp4
       video_duration: "5:56"
       image: /images/tree-prompt-publications.png
