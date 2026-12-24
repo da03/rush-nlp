@@ -97,6 +97,8 @@ notable:
       html_url: https://arxiv.org/html/2310.14034v1
       code: https://github.com/csinva/tree-prompt
       show_code: true
+      video_url: https://aclanthology.org/2023.emnlp-main.384.mp4
+      video_duration: "5:56"
       image: /images/tree-prompt-publications.png
       conference: EMNLP 2023
     - title: "Markup-to-Image Diffusion Models with Scheduled Sampling"
