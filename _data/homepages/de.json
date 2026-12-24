@@ -145,6 +145,7 @@
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
       "demo_label": "Zum Datensatz",
       "code_label": "Code",
+      "poster_label": "Poster",
       "reading_list_label": "Leseliste",
       "description": "Enthält mehrsprachige Dialoge über mehrere Gesprächsrunden zwischen realen Nutzern und ChatGPT zur Erforschung des Nutzerverhaltens, der Modellsicherheit und des Trainings von Sprachmodellen."
     }

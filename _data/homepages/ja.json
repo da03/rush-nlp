@@ -145,6 +145,7 @@
       "title": "WildChat: 1M ChatGPT Interaction Logs in the Wild",
       "demo_label": "データセットを入手",
       "code_label": "コード",
+      "poster_label": "ポスター",
       "reading_list_label": "関連論文",
       "description": "実際のユーザーと ChatGPT の多言語・複数ターンの対話を収集し、ユーザー行動、モデルの安全性、言語モデルの学習に関する研究データを提供します。"
     }
