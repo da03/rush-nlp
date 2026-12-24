@@ -189,7 +189,7 @@ notable:
       notes: '<span id="im2latex">Our 2016–2017 Image-to-Markup research introduced <a href="https://im2markup.yuntiandeng.com/data/#downloads" style="white-space: nowrap">IM2LATEX-100K</a> (im2latex), a dataset pairing mathematical-expression images with LaTeX source.</span> <a href="https://im2markup.yuntiandeng.com/">Project</a> &middot; <a href="https://im2markup.yuntiandeng.com/data/">Dataset</a>'
     - title: "Neural Linguistic Steganography"
       authors: Zachary Ziegler*, <strong>Yuntian Deng</strong>*, Alexander Rush
-      paper_url: https://steganography.live
+      paper_url: https://aclanthology.org/D19-1115/
       demo_url: https://steganography.live/
       demo_label: Hide a message
       pdf_url: https://aclanthology.org/D19-1115.pdf
