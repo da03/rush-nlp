@@ -83,7 +83,7 @@ notable:
       paper_url: https://aclanthology.org/2024.emnlp-demo.50/
       demo_url: https://wildvisualizer.com/
       demo_label: Explore chat logs
-      pdf_url: https://arxiv.org/pdf/2409.03753
+      pdf_url: https://aclanthology.org/2024.emnlp-demo.50.pdf
       html_url: https://arxiv.org/html/2409.03753v2
       reading_list: /wildchat/research/?q=WildVis
       code: https://github.com/da03/WildVisualizer
