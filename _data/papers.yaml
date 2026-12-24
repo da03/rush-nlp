@@ -22,6 +22,7 @@ featured:
       code: https://github.com/yuntian-group/neural-os
       slides: /talks/neuralos/
       show_code: true
+      poster_url: https://iclr.cc/media/PosterPDFs/ICLR%202026/10009335.png
       image: /images/neural-os.gif
       conference: ICLR 2026
     - title: "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step"
