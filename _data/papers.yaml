@@ -83,6 +83,8 @@ notable:
       reading_list: /wildchat/research/?q=WildVis
       code: https://github.com/da03/WildVisualizer
       show_code: true
+      video_url: https://aclanthology.org/2024.emnlp-demo.50.mp4
+      video_duration: "2:01"
       image: /images/wildvis-demo.gif
       conference: EMNLP 2024 Demo
     - title: "Tree Prompting: Efficient Task Adaptation without Fine-Tuning"
