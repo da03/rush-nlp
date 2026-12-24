@@ -9,6 +9,7 @@ featured:
       reading_list: https://programasweights.com/reading-list/weight-space-programming/#reading-path
       code: https://github.com/programasweights/programasweights-python
       show_code: true
+      poster_url: https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149479.png
       image: /images/paw-publications.png
       conference: NeurIPS 2026
     - title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
