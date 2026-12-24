@@ -113,6 +113,7 @@ notable:
       pdf_url: https://arxiv.org/pdf/2210.05147
       code: https://github.com/da03/markup2im
       show_code: true
+      poster_url: https://iclr.cc/media/PosterPDFs/ICLR%202023/11768.png
       image: /images/molecules_rendering_cropped.gif
       conference: ICLR 2023
     - title: "Model Criticism for Long-Form Text Generation"

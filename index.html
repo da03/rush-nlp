@@ -238,6 +238,7 @@ I build open-source systems and <a href="https://yuntiandeng.com/demos/">interac
     {% if paper.html_url %} <a class="tag" href="{{ paper.html_url | escape }}">HTML</a>{% endif %}
     {% if paper.show_code and paper.code %} <a class="tag tag-code" href="{{ paper.code | escape }}">code</a>{% endif %}
     {% if paper.slides %} <a class="tag tag-slides" href="{{ paper.slides | escape }}">slides</a>{% endif %}
+    {% if paper.poster_url %} <a class="tag tag-slides" href="{{ paper.poster_url | escape }}">poster</a>{% endif %}
     {% if paper.video_url %} <a class="tag tag-slides" href="{{ paper.video_url | escape }}">video{% if paper.video_duration %} ({{ paper.video_duration | escape }}){% endif %}</a>{% endif %}
     {% if paper.research_guide %} <a class="tag tag-paper" href="{{ paper.research_guide | escape }}">research guide</a>{% endif %}
     {% if paper.reading_list %} <a class="tag tag-paper" href="{{paper.reading_list | escape}}">reading list</a>{% endif %}
