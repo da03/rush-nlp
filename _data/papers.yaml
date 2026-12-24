@@ -71,6 +71,8 @@ notable:
       html_url: https://arxiv.org/html/2510.02297v1
       code: https://github.com/yuntian-group/interactive-training/tree/v1.0.0
       show_code: true
+      video_url: https://aclanthology.org/2025.emnlp-demos.65.mp4
+      video_duration: "2:27"
       image: /images/interactive_training.png
       conference: EMNLP 2025 Demo
     - title: "WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild"
