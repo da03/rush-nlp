@@ -62,7 +62,7 @@ featured:
       poster_url: https://iclr.cc/media/PosterPDFs/ICLR%202024/19206.png
       image: /images/wildchat.gif
       conference: ICLR 2024 (<strong>Spotlight</strong>)
-      notes: <strong>Featured in the <a href="https://wapo.st/3A6e4me">Washington Post</a></strong><br>Used in <strong>OpenAI's o1</strong> for safety evaluation<br>Used in <strong>Anthropic's Claude 3</strong> for evaluating refusals
+      notes: <strong>Featured in the <a href="https://wapo.st/3A6e4me">Washington Post</a></strong><br>Used in <strong><a href="https://cdn.openai.com/o1-system-card-20241205.pdf#page=4">OpenAI's o1</a></strong> for safety evaluation<br>Used in <strong>Anthropic's Claude 3</strong> for evaluating refusals
 notable:
     - title: "Interactive Training: Feedback-Driven Neural Network Optimization"
       demo_url: https://interactivetraining.ai/live
