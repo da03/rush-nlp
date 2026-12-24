@@ -126,6 +126,8 @@ notable:
       show_code: true
       image: /images/cascaded-generation.gif
       slides: /slides/neurips20_cascaded_generation_10min.pdf
+      video_url: https://neurips.cc/virtual/2020/poster/17199
+      video_duration: "3:30"
       conference: NeurIPS 2020
     - title: "Residual Energy-Based Models for Text Generation"
       research_guide: /research/energy-based-text-generation/
