@@ -68,6 +68,7 @@ layout: page
         {% assign code_url = paper.code_url | default: paper.code %}
         {% if code_url %}<a class="tag" href="{{ code_url | escape }}">{{ entry.code_label | default: home.labels.code | escape }}</a>{% endif %}
         {% if entry.slides_label and paper.slides %}<a class="tag tag-slides" href="{{ paper.slides | escape }}">{{ entry.slides_label | escape }}</a>{% endif %}
+        {% if entry.poster_label and paper.poster_url %}<a class="tag tag-slides" href="{{ paper.poster_url | escape }}">{{ entry.poster_label | escape }}</a>{% endif %}
         {% if entry.reading_list_label and reading_list_url %}<a class="tag tag-paper" href="{{ reading_list_url | escape }}">{{ entry.reading_list_label | escape }}</a>{% endif %}
       </div>
     </div>

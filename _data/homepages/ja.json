@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "関数をコンパイル",
+      "poster_label": "ポスター",
       "reading_list_label": "関連論文",
       "description": "自然言語による関数の仕様をニューラルプログラムにコンパイルし、モデルの重みを通じて関数の計算を実行します。"
     },

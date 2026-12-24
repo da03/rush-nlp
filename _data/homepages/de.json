@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "Funktion kompilieren",
+      "poster_label": "Poster",
       "reading_list_label": "Leseliste",
       "description": "Kompiliert Funktionsbeschreibungen in natürlicher Sprache zu neuronalen Programmen. Die Modellgewichte führen die Berechnungen der Funktionen aus."
     },

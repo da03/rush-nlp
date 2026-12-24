@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "Compilar una función",
+      "poster_label": "Póster",
       "reading_list_label": "Lista de lectura",
       "description": "Compila especificaciones de funciones en lenguaje natural en programas neuronales y ejecuta los cálculos de las funciones mediante los pesos del modelo."
     },

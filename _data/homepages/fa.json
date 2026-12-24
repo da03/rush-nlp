@@ -119,6 +119,7 @@
     {
       "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
       "demo_label": "کامپایل تابع",
+      "poster_label": "پوستر",
       "reading_list_label": "فهرست مطالعه",
       "description": "توصیف توابع به زبان طبیعی را به برنامه‌های عصبی کامپایل می‌کنیم تا محاسبات تابع از طریق وزن‌های مدل انجام شوند."
     },
