@@ -26,13 +26,21 @@ class PaperLinksTest < Minitest::Test
   end
 
   def test_arxiv_paper_links_are_abstract_pages_with_matching_pdfs
-    papers.each do |paper|
+    sections = data('_data/papers.yaml')
+    tree_prompting = sections.fetch('notable').find { |paper| paper['paper_url'] == 'https://arxiv.org/abs/2310.14034' }
+    refute_nil tree_prompting
+
+    sections.values.flatten.each do |paper|
       refute paper.key?('pdf'), "Ambiguous legacy field: #{paper['title']}"
       next unless arxiv?(paper['paper_url'])
 
       id = identifier(paper['paper_url'], 'abs')
       refute_nil id, "Expected abstract URL: #{paper['paper_url']}"
-      assert_equal id, identifier(paper['pdf_url'], 'pdf'), paper['title']
+      if paper.equal?(tree_prompting)
+        assert_equal 'https://aclanthology.org/2023.emnlp-main.384.pdf', paper['pdf_url'], paper['title']
+      else
+        assert_equal id, identifier(paper['pdf_url'], 'pdf'), paper['title']
+      end
       next unless paper['html_url']
 
       html_id = identifier(paper['html_url'], 'html')
