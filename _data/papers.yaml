@@ -340,7 +340,7 @@ papers:
       year: 2025
     - title: "From Chat Logs to Collective Insights: Aggregative Question Answering"
       authors: Wentao Zhang, Woojeong Kim, <strong>Yuntian Deng</strong>
-      paper_url: https://arxiv.org/abs/2505.23765
+      paper_url: https://aclanthology.org/2025.emnlp-main.1667/
       pdf_url: https://arxiv.org/pdf/2505.23765
       image: /images/aggregation.png
       conference: EMNLP 2025 (<strong>Oral</strong>)
