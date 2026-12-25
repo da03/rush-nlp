@@ -316,8 +316,8 @@ papers:
       year: 2026
     - title: "TokDrift: When LLM Speaks in Subwords but Code Speaks in Grammar"
       authors: Yinxi Li, <strong>Yuntian Deng</strong>, Pengyu Nie
-      paper_url: https://arxiv.org/abs/2510.14972
-      pdf_url: https://arxiv.org/pdf/2510.14972
+      paper_url: https://aclanthology.org/2026.acl-long.2199/
+      pdf_url: https://aclanthology.org/2026.acl-long.2199.pdf
       image: /images/tokdrift.png
       conference: ACL 2026
       year: 2026
