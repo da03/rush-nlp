@@ -192,7 +192,7 @@
     "id": "news-2023-11-14",
     "date": "2023-11-14",
     "display_date": "Nov 14, 2023",
-    "content": "Our dataset, <a href=\"https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full\">WildChat</a>, is now publicly available! It is a corpus of 650K real-world user-ChatGPT interactions, characterized by over 60 languages and a diversity of user prompts.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1724503257601458575\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "Our dataset, <a href=\"https://yuntiandeng.com/wildchat/\">WildChat</a>, is now publicly available! It is a corpus of 650K real-world user-ChatGPT interactions, characterized by over 60 languages and a diversity of user prompts.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1724503257601458575\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Our dataset, WildChat, is now publicly available! It is a corpus of 650K real-world user-ChatGPT interactions, characterized by over 60 languages and a diversity of user prompts."
   },
   {
