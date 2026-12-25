@@ -199,7 +199,7 @@
     "id": "news-2024-06-19",
     "date": "2024-06-19",
     "display_date": "Jun 19, 2024",
-    "content": "I built a website, <a href=\"https://wildvisualizer.com\">wildvisualizer.com</a>, for interactive search of WildChat, allowing keyword, toxicity, IP, language, and country-based searches of 1M WildChat conversations.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1803496908259991963\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "I built a website, <a href=\"https://wildvisualizer.com\">wildvisualizer.com</a>, for interactive search of <a href=\"https://yuntiandeng.com/wildchat/\">WildChat</a>, allowing keyword, toxicity, IP, language, and country-based searches of 1M WildChat conversations.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1803496908259991963\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "I built a website, wildvisualizer.com, for interactive search of WildChat, allowing keyword, toxicity, IP, language, and country-based searches of 1M WildChat conversations."
   },
   {
