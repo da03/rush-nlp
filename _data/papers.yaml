@@ -354,7 +354,7 @@ papers:
       year: 2025
     - title: "The Leaderboard Illusion"
       authors: Shivalika Singh, Yiyang Nan, Alex Wang, Daniel D'Souza, Sayash Kapoor, Ahmet Üstün, Sanmi Koyejo, <strong>Yuntian Deng</strong>, Shayne Longpre, Noah A. Smith, Beyza Ermis, Marzieh Fadaee, Sara Hooker
-      paper_url: https://arxiv.org/abs/2504.20879
+      paper_url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/70a93f260a51123b3c0e33ecd1b4de97-Abstract-Datasets_and_Benchmarks_Track.html
       pdf_url: https://arxiv.org/pdf/2504.20879
       image: /images/leaderboard-illusion.png
       conference: NeurIPS 2025 Datasets &amp; Benchmarks Track
