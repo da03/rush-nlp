@@ -255,7 +255,7 @@
     "id": "news-2022-10-18",
     "date": "2022-10-18",
     "display_date": "Oct 18, 2022",
-    "content": "Our paper, <a href=\"https://aclanthology.org/2022.emnlp-main.815.pdf\">Model Criticism for Long-Form Text Generation</a>, is now publicly available! This paper uses model criticism in latent space to quantify various notions of high-level coherence in long-form text generation.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1582410985226108930\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "Our paper, <a href=\"https://aclanthology.org/2022.emnlp-main.815/\">Model Criticism for Long-Form Text Generation</a>, is now publicly available! This paper uses model criticism in latent space to quantify various notions of high-level coherence in long-form text generation.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1582410985226108930\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Our paper, Model Criticism for Long-Form Text Generation, is now publicly available! This paper uses model criticism in latent space to quantify various notions of high-level coherence in long-form text generation."
   },
   {
