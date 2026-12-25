@@ -129,7 +129,7 @@
     "id": "news-2024-11-20",
     "date": "2024-11-20",
     "display_date": "Nov 20, 2024",
-    "content": "Gave a talk at <a href=\"https://cims.nyu.edu/ai/seminars/cilvr-seminar-series/56/\">NYU CILVR</a> on <a href=\"https://huggingface.co/spaces/yuntian-deng/gpt2-multiplication\">implicit chain of thought reasoning</a>.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/NYUDataScience/status/1864402586427670752\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "Gave a talk at <a href=\"https://cims.nyu.edu/ai/seminars/cilvr-seminar-series/56/\">NYU CILVR</a> on <a href=\"https://latent-implicit-thinking.github.io/\">implicit chain of thought reasoning</a>.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/NYUDataScience/status/1864402586427670752\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Gave a talk at NYU CILVR on implicit chain of thought reasoning."
   },
   {
