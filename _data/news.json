@@ -276,7 +276,7 @@
     "id": "news-2020-04-26",
     "date": "2020-04-26",
     "display_date": "Apr 26, 2020",
-    "content": "Introducing <a href=\"https://openreview.net/pdf?id=B1l4SgHKDH\">Residual Energy-Based Models for Text Generation</a>, a globally-normalized approach to text generation! Our approach uses a global discriminator to guide the traditional locally-normalized language model to produce text that's more indistinguishable from human-written text.",
+    "content": "Introducing <a href=\"https://iclr.cc/virtual_2020/poster_B1l4SgHKDH.html\">Residual Energy-Based Models for Text Generation</a>, a globally-normalized approach to text generation! Our approach uses a global discriminator to guide the traditional locally-normalized language model to produce text that's more indistinguishable from human-written text.",
     "title": "Introducing Residual Energy-Based Models for Text Generation, a globally-normalized approach to text generation! Our approach uses a global discriminator to guide the traditional locally-normalized language model to produce text that's more indistinguishable from human-written text."
   },
   {

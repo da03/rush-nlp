@@ -145,7 +145,7 @@ notable:
       research_guide: /research/energy-based-text-generation/
       authors: <strong>Yuntian Deng</strong>, Anton Bakhtin, Myle Ott, Arthur Szlam, Marc'Aurelio Ranzato
       conference: ICLR 2020
-      paper_url: https://arxiv.org/abs/2004.11714
+      paper_url: https://iclr.cc/virtual_2020/poster_B1l4SgHKDH.html
       pdf_url: https://arxiv.org/pdf/2004.11714
       html_url: https://arxiv.org/html/2004.11714v1
       slides: /slides/openai_EBM.pdf
@@ -524,7 +524,7 @@ papers:
       research_guide: /research/energy-based-text-generation/
       authors: <strong>Yuntian Deng</strong>, Anton Bakhtin, Myle Ott, Arthur Szlam, Marc'Aurelio Ranzato
       conference: ICLR 2020
-      paper_url: https://arxiv.org/abs/2004.11714
+      paper_url: https://iclr.cc/virtual_2020/poster_B1l4SgHKDH.html
       pdf_url: https://arxiv.org/pdf/2004.11714
       html_url: https://arxiv.org/html/2004.11714v1
       code: https://github.com/da03/Residual-EBM
