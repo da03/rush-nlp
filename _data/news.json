@@ -269,7 +269,7 @@
     "id": "news-2020-06-02",
     "date": "2020-06-02",
     "display_date": "Jun 2, 2020",
-    "content": "Our paper, <a href=\"https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf\">Cascaded Text Generation with Markov Transformers</a>, is available! It allows parallel, fast, autoregressive, and accurate text generation using a high-order Markov model.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1267866675904417801\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "Our paper, <a href=\"https://proceedings.neurips.cc/paper_files/paper/2020/hash/01a0683665f38d8e5e567b3b15ca98bf-Abstract.html\">Cascaded Text Generation with Markov Transformers</a>, is available! It allows parallel, fast, autoregressive, and accurate text generation using a high-order Markov model.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1267866675904417801\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Our paper, Cascaded Text Generation with Markov Transformers, is available! It allows parallel, fast, autoregressive, and accurate text generation using a high-order Markov model."
   },
   {
