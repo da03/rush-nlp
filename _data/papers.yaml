@@ -409,7 +409,7 @@ papers:
       year: 2024
     - title: "WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild"
       authors: <strong>Yuntian Deng</strong>, Wenting Zhao, Jack Hessel, Xiang Ren, Claire Cardie, Yejin Choi
-      paper_url: https://arxiv.org/abs/2409.03753
+      paper_url: https://aclanthology.org/2024.emnlp-demo.50/
       pdf_url: https://arxiv.org/pdf/2409.03753
       code: https://github.com/da03/WildVisualizer
       image: /images/wildvis-demo.gif
