@@ -185,7 +185,7 @@
     "id": "news-2024-03-05",
     "date": "2024-03-05",
     "display_date": "Mar 5, 2024",
-    "content": "Our dataset, <a href=\"https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full\">WildChat</a>, is used in Anthropic's <a href=\"https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf\">Claude 3</a> for evaluating refusals.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1765127045246284084\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "Our dataset, <a href=\"https://yuntiandeng.com/wildchat/\">WildChat</a>, is used in Anthropic's <a href=\"https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf\">Claude 3</a> for evaluating refusals.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/yuntiandeng/status/1765127045246284084\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Our dataset, WildChat, is used in Anthropic's Claude 3 for evaluating refusals."
   },
   {
