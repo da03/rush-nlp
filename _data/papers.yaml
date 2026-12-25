@@ -154,7 +154,7 @@ notable:
       code: https://github.com/da03/Residual-EBM
       show_code: true
       image: /images/ICLR20_REBM.png
-      notes: <strong>Referenced by <a href="https://arxiv.org/pdf/2307.09288v2#page=13">Meta's Llama 2</a></strong><br><strong>Referenced by the <a href="https://proceedings.neurips.cc/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf">diffusion paper (DDPM)</a></strong>
+      notes: <strong>Referenced by <a href="https://arxiv.org/pdf/2307.09288v2#page=13">Meta's Llama 2</a></strong><br><strong>Referenced by the <a href="https://proceedings.neurips.cc/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf#page=10">diffusion paper (DDPM)</a></strong>
     - title: "Bottom-Up Abstractive Summarization"
       authors: Sebastian Gehrmann, <strong>Yuntian Deng</strong>, Alexander Rush
       conference: EMNLP 2018
