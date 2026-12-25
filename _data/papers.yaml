@@ -368,8 +368,8 @@ papers:
       year: 2025
     - title: "Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing"
       authors: Zhangchen Xu, Fengqing Jiang, Luyao Niu, <strong>Yuntian Deng</strong>, Radha Poovendran, Yejin Choi, Bill Yuchen Lin
-      paper_url: https://arxiv.org/abs/2406.08464
-      pdf_url: https://arxiv.org/pdf/2406.08464
+      paper_url: https://proceedings.iclr.cc/paper_files/paper/2025/hash/be06e3802e9411381feece79b4d960c1-Abstract-Conference.html
+      pdf_url: https://proceedings.iclr.cc/paper_files/paper/2025/file/be06e3802e9411381feece79b4d960c1-Paper-Conference.pdf
       code: https://magpie-align.github.io/
       image: /images/magpie.png
       conference: ICLR 2025
