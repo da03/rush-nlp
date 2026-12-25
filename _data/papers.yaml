@@ -573,7 +573,7 @@ papers:
       research_guide: /research/probabilistic-attention/
       authors: <strong>Yuntian Deng</strong>*, Yoon Kim*, Justin Chiu, Demi Guo, Alexander M. Rush
       conference: NeurIPS 2018
-      paper_url: https://arxiv.org/abs/1807.03756
+      paper_url: https://proceedings.neurips.cc/paper_files/paper/2018/hash/b691334ccf10d4ab144d672f7783c8a3-Abstract.html
       pdf_url: https://arxiv.org/pdf/1807.03756
       code: https://github.com/harvardnlp/var-attn/
       image: /images/VariationalAttention.png
