@@ -26,8 +26,13 @@ The slides for <a href="/talks/research-overview/">Recent Research Projects</a> 
     {% for talk in site.data.talks.talks %}
     <tr>
       <td>{{ talk.date }}</td>
-      <td>{% if talk.url %}<a href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}{% if talk.slides_url %} · <a href="{{ talk.slides_url }}">Slides</a>{% endif %}{% if talk.demos_url %} · <a href="{{ talk.demos_url }}">Demos</a>{% endif %}</td>
-      <td>{{ talk.venue }}</td>
+      <td>
+        {% if talk.url %}<a href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}
+        {% if talk.slides_url %} · <a href="{{ talk.slides_url }}">Slides</a>{% endif %}
+        {% if talk.demos_url %} · <a href="{{ talk.demos_url }}">Demos</a>{% endif %}
+        {% if talk.video_url %} · <a href="{{ talk.video_url }}">Video</a>{% endif %}
+      </td>
+      <td>{% if talk.venue_url %}<a href="{{ talk.venue_url }}">{{ talk.venue }}</a>{% else %}{{ talk.venue }}{% endif %}</td>
     </tr>
     {% endfor %}
   </tbody>

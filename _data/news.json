@@ -14,6 +14,13 @@
     "title": "Implicit chain-of-thought reading list: papers organized by approach, explanations, demos, and downloadable citations."
   },
   {
+    "id": "news-2026-10-14",
+    "date": "2026-10-14",
+    "display_date": "Oct 14, 2026",
+    "content": "Presented <a href=\"https://yuntiandeng.com/talks/surfaceprint/\">SurfacePrint: Typographic Fingerprints of LLMs</a> at the <a href=\"https://aisafety.ca/research_project/safeguarding-courts-from-synthetic-ai-content/\">CIFAR</a> workshop on safeguarding courts from synthetic AI content.",
+    "title": "Presented SurfacePrint: Typographic Fingerprints of LLMs at the CIFAR workshop on safeguarding courts from synthetic AI content."
+  },
+  {
     "id": "news-2026-09-24",
     "date": "2026-09-24",
     "display_date": "Sep 24, 2026",
@@ -54,6 +61,13 @@
     "display_date": "Aug 18, 2026",
     "content": "Our team launched <a href=\"https://www.ai-observatory.org/\">the AI Observatory</a>, an independent public resource for measuring real-world AI use, with a feature on <a href=\"https://www.washingtonpost.com/business/2026/08/18/ai-observatory-tries-reveal-how-people-really-use-technology/\">The Washington Post homepage</a> and a long-form article in <a href=\"https://www.technologyreview.com/2026/08/18/1142226/how-people-use-ai/\">MIT Technology Review</a>. The Technology Review article highlights <a href=\"https://yuntiandeng.com/wildchat/\">WildChat</a> as one of the Observatory's largest and most detailed datasets.",
     "title": "Our team launched the AI Observatory, an independent public resource for measuring real-world AI use, with a feature on The Washington Post homepage and a long-form article in MIT Technology Review. The Technology Review article highlights WildChat as one of the Observatory's largest and most detailed datasets."
+  },
+  {
+    "id": "news-2026-06-11",
+    "date": "2026-06-11",
+    "display_date": "Jun 11, 2026",
+    "content": "Gave a talk at the <a href=\"https://vectorinstitute.swoogo.com/ESS-ICLR-2026\">Vector Institute Endless Summer School</a> on <a href=\"https://neural-os.com/\">NeuralOS</a>. <a href=\"https://yuntiandeng.com/talks/neuralos/\">Slides</a>.",
+    "title": "Gave a talk at the Vector Institute Endless Summer School on NeuralOS. Slides."
   },
   {
     "id": "news-2026-06-05",
@@ -105,6 +119,20 @@
     "title": "Featured in a Canadian Press article about developing a tool to help courts spot AI-generated evidence."
   },
   {
+    "id": "news-2025-10-17",
+    "date": "2025-10-17",
+    "display_date": "Oct 17, 2025",
+    "content": "Gave a talk at the <a href=\"https://mcgill-nlp.github.io/reading-group/fall-2025/yuntian-deng/\">Mila/McGill NLP Reading Group</a> on <a href=\"https://latent-implicit-thinking.github.io/\">implicit chain of thought reasoning</a>. <a href=\"https://www.youtube.com/watch?v=F6e5MztlFhQ\">Recording</a>.",
+    "title": "Gave a talk at the Mila/McGill NLP Reading Group on implicit chain of thought reasoning. Recording."
+  },
+  {
+    "id": "news-2025-10-16",
+    "date": "2025-10-16",
+    "display_date": "Oct 16, 2025",
+    "content": "Gave a talk at the <a href=\"https://talks.cam.ac.uk/talk/index/237769/\">University of Cambridge Language Technology Lab</a> on <a href=\"https://latent-implicit-thinking.github.io/\">implicit chain of thought reasoning</a>.",
+    "title": "Gave a talk at the University of Cambridge Language Technology Lab on implicit chain of thought reasoning."
+  },
+  {
     "id": "news-2025-08-11",
     "date": "2025-08-11",
     "display_date": "Aug 11, 2025",
@@ -117,6 +145,13 @@
     "display_date": "Jul 14, 2025",
     "content": "We built a demo, <a href=\"https://neural-os.com\">NeuralOS</a>, an operating system entirely powered by neural networks. Check out our <a href=\"https://huggingface.co/papers/2507.08800\">paper</a> for more details!\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://x.com/yuntiandeng/status/1944802154314916331\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "We built a demo, NeuralOS, an operating system entirely powered by neural networks. Check out our paper for more details!"
+  },
+  {
+    "id": "news-2025-01-18",
+    "date": "2025-01-18",
+    "display_date": "Jan 18, 2025",
+    "content": "Gave a talk at <a href=\"https://cohere.com/events/cohere-for-ai-yuntian-deng-2025\">Cohere For AI</a> on <a href=\"https://latent-implicit-thinking.github.io/\">implicit chain of thought reasoning</a>. <a href=\"https://www.youtube.com/watch?v=_I2yEhxRJlc\">Recording</a>.",
+    "title": "Gave a talk at Cohere For AI on implicit chain of thought reasoning. Recording."
   },
   {
     "id": "news-2024-11-30",

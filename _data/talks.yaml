@@ -2,6 +2,7 @@ talks:
   - year: 2026
     title: "SurfacePrint: Typographic Fingerprints of LLMs"
     venue: "CIFAR meeting"
+    venue_url: "https://aisafety.ca/research_project/safeguarding-courts-from-synthetic-ai-content/"
     date: "Oct 14, 2026"
     url: "/talks/surfaceprint/"
   - year: 2026
@@ -22,6 +23,7 @@ talks:
   - year: 2026
     title: "NeuralOS"
     venue: "Vector Endless Summer School (Remote)"
+    venue_url: "https://vectorinstitute.swoogo.com/ESS-ICLR-2026"
     date: "Jun 2026"
     url: "/talks/neuralos/"
   - year: 2026
@@ -33,10 +35,13 @@ talks:
     title: "Implicit Reasoning in Language Models"
     venue: "Mila/McGill NLP Reading Group (Remote)"
     date: "Oct 2025"
+    url: "https://mcgill-nlp.github.io/reading-group/fall-2025/yuntian-deng/"
+    video_url: "https://www.youtube.com/watch?v=F6e5MztlFhQ"
   - year: 2025
     title: "Implicit Chain-of-Thought: Internalizing Reasoning in Language Models"
     venue: "University of Cambridge Language Technology Lab (Remote)"
     date: "Oct 2025"
+    url: "https://talks.cam.ac.uk/talk/index/237769/"
   - year: 2025
     title: "Implicit Reasoning in Language Models"
     venue: "Google DeepMind (Remote)"
@@ -45,6 +50,12 @@ talks:
     title: "Implicit Reasoning in Language Models"
     venue: "Colin Raffel Group (Toronto)"
     date: "Mar 2025"
+  - year: 2025
+    title: "Implicit Chain-of-Thought: Internalizing Reasoning in Language Models"
+    venue: "Cohere For AI (Remote)"
+    date: "Jan 18, 2025"
+    url: "https://cohere.com/events/cohere-for-ai-yuntian-deng-2025"
+    video_url: "https://www.youtube.com/watch?v=_I2yEhxRJlc"
   - year: 2025
     title: "Implicit Chain of Thought Reasoning"
     venue: "University of Oklahoma (Remote)"
@@ -66,3 +77,13 @@ talks:
     title: "Implicit Chain of Thought Reasoning"
     venue: "University of British Columbia (Vancouver, Canada)"
     date: "Jan 2024"
+  - year: 2023
+    title: "Structural Coherence in Text Generation"
+    venue: "University of Waterloo AI Seminar"
+    date: "Jan 19, 2023"
+    url: "https://uwaterloo.ca/computer-science/events/seminar-artificial-intelligence-structural-coherence-in-text-generation"
+  - year: 2022
+    title: "Model Criticism for Long-Form Text Generation"
+    venue: "University of Chicago Rising Stars in Data Science Workshop"
+    date: "Nov 2022"
+    url: "https://datascience.uchicago.edu/people/yuntian-deng/"
