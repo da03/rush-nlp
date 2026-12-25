@@ -453,7 +453,7 @@ papers:
       demo_url: https://huggingface.co/spaces/yuntian-deng/latex2im
       research_guide: /research/learned-rendering/
       authors: <strong>Yuntian Deng</strong>, Noriyuki Kojima, Alexander M. Rush
-      paper_url: https://arxiv.org/abs/2210.05147
+      paper_url: https://iclr.cc/virtual/2023/poster/11768
       pdf_url: https://arxiv.org/pdf/2210.05147
       image: /images/molecules_rendering_cropped.gif
       conference: ICLR 2023
