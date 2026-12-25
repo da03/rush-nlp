@@ -514,7 +514,7 @@ papers:
     - title: "Cascaded Text Generation with Markov Transformers"
       research_guide: /research/structured-decoding/
       authors: <strong>Yuntian Deng</strong>, Alexander M. Rush
-      paper_url: https://arxiv.org/abs/2006.01112
+      paper_url: https://proceedings.neurips.cc/paper_files/paper/2020/hash/01a0683665f38d8e5e567b3b15ca98bf-Abstract.html
       pdf_url: https://arxiv.org/pdf/2006.01112
       image: /images/cascaded-generation.gif
       conference: NeurIPS 2020
