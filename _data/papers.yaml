@@ -309,8 +309,8 @@ papers:
       year: 2026
     - title: "Long Grounded Thoughts: Synthesizing Visual Problems and Reasoning Chains at Scale"
       authors: David Acuna, Chao-Han Huck Yang, <strong>Yuntian Deng</strong>, Jaehun Jung, Ximing Lu, Prithviraj Ammanabrolu, Hyunwoo Kim, Yuan-Hong Liao, Yejin Choi
-      paper_url: https://arxiv.org/abs/2511.05705
-      pdf_url: https://arxiv.org/pdf/2511.05705
+      paper_url: https://proceedings.mlr.press/v306/acuna26a.html
+      pdf_url: https://raw.githubusercontent.com/mlresearch/v306/main/assets/acuna26a/acuna26a.pdf
       image: /images/long-grounded-thoughts-publications.png
       conference: ICML 2026
       year: 2026
