@@ -581,7 +581,7 @@ papers:
     - title: "Bottom-Up Abstractive Summarization"
       authors: Sebastian Gehrmann, <strong>Yuntian Deng</strong>, Alexander Rush
       conference: EMNLP 2018
-      paper_url: https://arxiv.org/abs/1808.10792
+      paper_url: https://aclanthology.org/D18-1443/
       pdf_url: https://arxiv.org/pdf/1808.10792
       image: /images/bottomup.png
       year: 2018
