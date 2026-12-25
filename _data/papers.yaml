@@ -497,7 +497,7 @@ papers:
       year: 2021
     - title: "Rationales for Sequential Predictions"
       authors: Keyon Vafa, <strong>Yuntian Deng</strong>, David Blei, Alexander Rush
-      paper_url: https://arxiv.org/abs/2109.06387
+      paper_url: https://aclanthology.org/2021.emnlp-main.807/
       pdf_url: https://arxiv.org/pdf/2109.06387
       image: /images/emnlp21_rationale.png
       slides: 
