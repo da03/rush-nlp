@@ -262,7 +262,7 @@
     "id": "news-2022-10-12",
     "date": "2022-10-12",
     "display_date": "Oct 12, 2022",
-    "content": "<a href=\"https://huggingface.co/spaces/yuntian-deng/latex2im\">Markup-to-Image Diffusion Models demo</a> is now live! This project uses a diffusion model to learn how to render various types of markups, including LaTeX.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1580255172340879360\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "<a href=\"https://latex2im.com/#demo\">Markup-to-Image Diffusion Models demo</a> is now live! This project uses a diffusion model to learn how to render various types of markups, including LaTeX.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://twitter.com/srush_nlp/status/1580255172340879360\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "Markup-to-Image Diffusion Models demo is now live! This project uses a diffusion model to learn how to render various types of markups, including LaTeX."
   },
   {
