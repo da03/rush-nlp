@@ -72,7 +72,7 @@ notable:
       paper_url: https://aclanthology.org/2025.emnlp-demos.65/
       pdf_url: https://aclanthology.org/2025.emnlp-demos.65.pdf
       html_url: https://arxiv.org/html/2510.02297v1
-      code: https://github.com/yuntian-group/interactive-training/tree/v1.0.0
+      code: https://github.com/yuntian-group/interactive-training
       show_code: true
       video_url: https://aclanthology.org/2025.emnlp-demos.65.mp4
       video_duration: "2:27"
