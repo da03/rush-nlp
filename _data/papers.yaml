@@ -426,7 +426,7 @@ papers:
       year: 2024
     - title: "MixEval: Deriving Wisdom of the Crowd from LLM Benchmark Mixtures"
       authors: Jinjie Ni, Fuzhao Xue, Xiang Yue, <strong>Yuntian Deng</strong>, Mahir Shah, Kabir Jain, Graham Neubig, Yang You
-      paper_url: https://arxiv.org/abs/2406.06565
+      paper_url: https://proceedings.neurips.cc/paper_files/paper/2024/hash/b1f34d7b4a03a3d80be8e72eb430dd81-Abstract-Conference.html
       pdf_url: https://arxiv.org/pdf/2406.06565
       code: https://mixeval.github.io/
       image: /images/mixeval.jpg
