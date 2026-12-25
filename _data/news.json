@@ -143,7 +143,7 @@
     "id": "news-2024-08-04",
     "date": "2024-08-04",
     "display_date": "Aug 4, 2024",
-    "content": "<a href=\"https://huggingface.co/datasets/yuntian-deng/WildChat-1M-Full-with-parameters-internal\">WildChat</a> was featured in the <a href=\"https://wapo.st/3A6e4me\">Washington Post</a>! This work collected 1M real-world user-ChatGPT conversations. You can explore all data at <a href=\"https://wildvisualizer.com\">wildvisualizer.com</a>, or try our data-collecting chatbot at <a href=\"https://huggingface.co/spaces/yuntian-deng/ChatGPT4\">huggingface.co/spaces/yuntian-deng/ChatGPT4</a>.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://x.com/washingtonpost/status/1820111621101936692\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
+    "content": "<a href=\"https://yuntiandeng.com/wildchat/\">WildChat</a> was featured in the <a href=\"https://wapo.st/3A6e4me\">Washington Post</a>! This work collected 1M real-world user-ChatGPT conversations. You can explore all data at <a href=\"https://wildvisualizer.com\">wildvisualizer.com</a>, or try our data-collecting chatbot at <a href=\"https://huggingface.co/spaces/yuntian-deng/ChatGPT4\">huggingface.co/spaces/yuntian-deng/ChatGPT4</a>.\n        <a class=\"twitter-link\" aria-label=\"View tweet\" href=\"https://x.com/washingtonpost/status/1820111621101936692\">\n            <img src=\"images/twitter_logo.svg\" alt=\"\" aria-hidden=\"true\">\n        </a>",
     "title": "WildChat was featured in the Washington Post! This work collected 1M real-world user-ChatGPT conversations. You can explore all data at wildvisualizer.com, or try our data-collecting chatbot at huggingface.co/spaces/yuntian-deng/ChatGPT4."
   },
   {
