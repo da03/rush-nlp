@@ -323,8 +323,8 @@ papers:
       year: 2026
     - title: "Learn to Reason Efficiently with Adaptive Length-based Reward Shaping"
       authors: Wei Liu, Ruochen Zhou, Yiyun Deng, Yuzhen Huang, Junteng Liu, <strong>Yuntian Deng</strong>, Yizhe Zhang, Junxian He
-      paper_url: https://arxiv.org/abs/2505.15612
-      pdf_url: https://arxiv.org/pdf/2505.15612
+      paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/47795c4ae2f7d07ea2fb0d11fa2c3c90-Abstract-Conference.html
+      pdf_url: https://proceedings.iclr.cc/paper_files/paper/2026/file/47795c4ae2f7d07ea2fb0d11fa2c3c90-Paper-Conference.pdf
       image: /images/adaptive-length-reward-publications.png
       conference: ICLR 2026
       year: 2026
