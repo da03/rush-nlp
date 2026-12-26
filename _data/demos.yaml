@@ -63,6 +63,7 @@ demos:
       code: https://github.com/da03/WildVisualizer
       paper: https://aclanthology.org/2024.emnlp-demo.50/
       data: https://yuntiandeng.com/wildchat/
+      reading_list: /wildchat/research/?q=WildVis
     - link: https://huggingface.co/spaces/yuntian-deng/AKSelectionPredictor
       title: AK Hugging Face Paper Selection Predictor
       authors: Yuntian Deng
