@@ -226,6 +226,7 @@ def build_paper(p):
         body+='<a class="button secondary" href="'+e(p['pdf_url'],quote=True)+'">PDF ↗</a>'
     if p.get('code_url'):
         body+='<a class="button secondary" href="'+e(p['code_url'],quote=True)+'">Code ↗</a>'
+    body+='<a class="button secondary" href="#citation">Citation</a>'
     body+='</div></header><div class="prose"><section><h2>Method and contribution</h2><p>'+p['summary']+'</p><p>'+p.get('connection','')+'</p></section>'
     if p.get('abstract'):body+='<section id="abstract"><h2>Abstract</h2><p>'+e(p['abstract'])+'</p></section>'
     related=[g for g in GUIDES if p['id'] in g['reading_order']]
