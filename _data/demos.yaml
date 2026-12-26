@@ -21,6 +21,7 @@ demos:
       image: /images/neural-os.gif
       demo: https://neural-os.com
       code: https://github.com/yuntian-group/neural-os
+      paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/2174a6749c3f769358cd21ade1221b34-Abstract-Conference.html
     - link: https://interactivetraining.ai
       title: "Interactive Training: Feedback-Driven Neural Network Optimization"
       research_guide: /research/interactive-training/
