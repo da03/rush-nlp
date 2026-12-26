@@ -361,7 +361,7 @@ papers:
       year: 2025
     - title: "Mix-of-Language-Experts Architecture for Multilingual Programming"
       authors: Yifan Zong, <strong>Yuntian Deng</strong>, Pengyu Nie
-      paper_url: https://arxiv.org/abs/2506.18923
+      paper_url: https://conf.researchr.org/details/icse-2025/llm4code-2025-papers/25/Mix-of-Language-Experts-Architecture-for-Multilingual-Programming
       pdf_url: https://arxiv.org/pdf/2506.18923
       image: /images/mix-of-language-experts.png
       conference: LLM4Code 2025
