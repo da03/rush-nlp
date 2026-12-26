@@ -71,6 +71,8 @@
       "title": "Tree Prompting: Efficient Task Adaptation without Fine-Tuning",
       "record": "https://yuntiandeng.com/research/zh/papers/tree-prompting/",
       "source": "https://arxiv.org/html/2310.14034v1",
+      "pdf": "https://aclanthology.org/2023.emnlp-main.384.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/tree-prompting.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/tree-prompting.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/tree-prompting.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/tree-prompting.csl.json"
@@ -80,6 +82,8 @@
       "title": "Augmenting interpretable models with large language models during training",
       "record": "https://yuntiandeng.com/research/zh/papers/aug-tree/",
       "source": "https://www.nature.com/articles/s41467-023-43713-1",
+      "pdf": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/aug-tree.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/aug-tree.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/aug-tree.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/aug-tree.csl.json"
@@ -89,6 +93,8 @@
       "title": "GPTree: Towards Explainable Decision-Making via LLM-powered Decision Trees",
       "record": "https://yuntiandeng.com/research/zh/papers/gptree/",
       "source": "https://arxiv.org/html/2411.08257v1",
+      "pdf": "https://arxiv.org/pdf/2411.08257v1",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/gptree.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/gptree.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/gptree.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/gptree.csl.json"
@@ -98,6 +104,8 @@
       "title": "ACT: Agentic Classification Tree",
       "record": "https://yuntiandeng.com/research/zh/papers/act/",
       "source": "https://arxiv.org/html/2509.26433v4",
+      "pdf": "https://arxiv.org/pdf/2509.26433v4",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/act.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/act.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/act.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/act.csl.json"
@@ -107,6 +115,8 @@
       "title": "Residual Energy-Based Models for Text Generation",
       "record": "https://yuntiandeng.com/research/zh/papers/residual-ebm/",
       "source": "https://arxiv.org/html/2004.11714v1",
+      "pdf": "https://arxiv.org/pdf/2004.11714",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm.csl.json"
@@ -116,6 +126,8 @@
       "title": "Residual Energy-Based Models for Text",
       "record": "https://yuntiandeng.com/research/zh/papers/residual-ebm-jmlr/",
       "source": "https://www.jmlr.org/papers/v22/20-326.html",
+      "pdf": "https://www.jmlr.org/papers/volume22/20-326/20-326.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm-jmlr.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm-jmlr.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm-jmlr.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/residual-ebm-jmlr.csl.json"
@@ -125,6 +137,8 @@
       "title": "Energy-Based Diffusion Language Models for Text Generation",
       "record": "https://yuntiandeng.com/research/zh/papers/edlm/",
       "source": "https://arxiv.org/html/2410.21357v4",
+      "pdf": "https://arxiv.org/pdf/2410.21357v4",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/edlm.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/edlm.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/edlm.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/edlm.csl.json"
@@ -134,6 +148,8 @@
       "title": "Unified Energy for Invariant and Independent Decoding in Diffusion Language Models",
       "record": "https://yuntiandeng.com/research/zh/papers/unified-energy/",
       "source": "https://arxiv.org/html/2606.09159v1",
+      "pdf": "https://arxiv.org/pdf/2606.09159v1",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/unified-energy.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/unified-energy.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/unified-energy.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/unified-energy.csl.json"
@@ -143,6 +159,8 @@
       "title": "Learning Neural Trans-Dimensional Random Field Language Models with Noise-Contrastive Estimation",
       "record": "https://yuntiandeng.com/research/zh/papers/neural-trf-nce/",
       "source": "https://arxiv.org/abs/1710.10739",
+      "pdf": "https://arxiv.org/pdf/1710.10739",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/neural-trf-nce.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/neural-trf-nce.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/neural-trf-nce.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/neural-trf-nce.csl.json"
@@ -152,6 +170,8 @@
       "title": "Cascaded Text Generation with Markov Transformers",
       "record": "https://yuntiandeng.com/research/zh/papers/cascaded2020/",
       "source": "https://arxiv.org/abs/2006.01112",
+      "pdf": "https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/cascaded2020.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/cascaded2020.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/cascaded2020.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/cascaded2020.csl.json"
@@ -161,6 +181,8 @@
       "title": "Sequence-to-Lattice Models for Fast Translation",
       "record": "https://yuntiandeng.com/research/zh/papers/lattice2021/",
       "source": "https://aclanthology.org/2021.findings-emnlp.318/",
+      "pdf": "https://aclanthology.org/2021.findings-emnlp.318.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/lattice2021.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/lattice2021.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/lattice2021.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/lattice2021.csl.json"
@@ -170,6 +192,8 @@
       "title": "Fast Structured Decoding for Sequence Models",
       "record": "https://yuntiandeng.com/research/zh/papers/sun2019/",
       "source": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/74563ba21a90da13dacf2a73e3ddefa7-Abstract.html",
+      "pdf": "https://proceedings.neurips.cc/paper_files/paper/2019/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/sun2019.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/sun2019.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/sun2019.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/sun2019.csl.json"
@@ -179,6 +203,8 @@
       "title": "Breaking the Factorization Barrier in Diffusion Language Models",
       "record": "https://yuntiandeng.com/research/zh/papers/codd2026/",
       "source": "https://proceedings.mlr.press/v306/li26fd.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fd/li26fd.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/codd2026.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/codd2026.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/codd2026.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/codd2026.csl.json"
@@ -188,6 +214,8 @@
       "title": "DA-DLM: Explicitly Modeling Token Dependencies in Diffusion Language Models",
       "record": "https://yuntiandeng.com/research/zh/papers/dadlm2026/",
       "source": "https://aclanthology.org/2026.emnlp-main.2094/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.2094.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/dadlm2026.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/dadlm2026.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/dadlm2026.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/dadlm2026.csl.json"
@@ -197,6 +225,8 @@
       "title": "LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding",
       "record": "https://yuntiandeng.com/research/zh/papers/lilicorr2026/",
       "source": "https://arxiv.org/abs/2608.20530",
+      "pdf": "https://arxiv.org/pdf/2608.20530",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/lilicorr2026.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/lilicorr2026.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/lilicorr2026.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/lilicorr2026.csl.json"
@@ -206,6 +236,8 @@
       "title": "DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding",
       "record": "https://yuntiandeng.com/research/zh/papers/diffuspec2026/",
       "source": "https://aclanthology.org/2026.findings-acl.1048/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.1048.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/diffuspec2026.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/diffuspec2026.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/diffuspec2026.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/diffuspec2026.csl.json"
@@ -215,6 +247,8 @@
       "title": "Latent Alignment and Variational Attention",
       "record": "https://yuntiandeng.com/research/zh/papers/latentattention2018/",
       "source": "https://arxiv.org/abs/1807.03756",
+      "pdf": "https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/latentattention2018.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/latentattention2018.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/latentattention2018.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/latentattention2018.csl.json"
@@ -224,6 +258,8 @@
       "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
       "record": "https://yuntiandeng.com/research/zh/papers/showattendtell2015/",
       "source": "https://proceedings.mlr.press/v37/xuc15.html",
+      "pdf": "https://proceedings.mlr.press/v37/xuc15.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/showattendtell2015.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/showattendtell2015.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/showattendtell2015.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/showattendtell2015.csl.json"
@@ -233,6 +269,8 @@
       "title": "Structured Attention Networks",
       "record": "https://yuntiandeng.com/research/zh/papers/structuredattention2017/",
       "source": "https://arxiv.org/abs/1702.00887",
+      "pdf": "https://arxiv.org/pdf/1702.00887",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/structuredattention2017.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/structuredattention2017.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/structuredattention2017.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/structuredattention2017.csl.json"
@@ -242,6 +280,8 @@
       "title": "Variational Attention for Sequence-to-Sequence Models",
       "record": "https://yuntiandeng.com/research/zh/papers/bahuleyan2018/",
       "source": "https://aclanthology.org/C18-1142/",
+      "pdf": "https://aclanthology.org/C18-1142.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/bahuleyan2018.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/bahuleyan2018.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/bahuleyan2018.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/bahuleyan2018.csl.json"
@@ -251,6 +291,8 @@
       "title": "Bayesian Attention Modules",
       "record": "https://yuntiandeng.com/research/zh/papers/bayesianattention2020/",
       "source": "https://arxiv.org/abs/2010.10604",
+      "pdf": "https://proceedings.neurips.cc/paper_files/paper/2020/file/bcff3f632fd16ff099a49c2f0932b47a-Paper.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/bayesianattention2020.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/bayesianattention2020.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/bayesianattention2020.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/bayesianattention2020.csl.json"
@@ -260,6 +302,8 @@
       "title": "Model Criticism for Long-Form Text Generation",
       "record": "https://yuntiandeng.com/research/zh/papers/model-criticism/",
       "source": "https://aclanthology.org/2022.emnlp-main.815/",
+      "pdf": "https://aclanthology.org/2022.emnlp-main.815.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/model-criticism.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/model-criticism.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/model-criticism.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/model-criticism.csl.json"
@@ -269,6 +313,8 @@
       "title": "OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics",
       "record": "https://yuntiandeng.com/research/zh/papers/openmeva/",
       "source": "https://aclanthology.org/2021.acl-long.500/",
+      "pdf": "https://aclanthology.org/2021.acl-long.500.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/openmeva.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/openmeva.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/openmeva.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/openmeva.csl.json"
@@ -278,6 +324,8 @@
       "title": "What Makes a Good Story and How Can We Measure It? A Comprehensive Survey of Story Evaluation",
       "record": "https://yuntiandeng.com/research/zh/papers/story-evaluation-survey/",
       "source": "https://arxiv.org/abs/2408.14622",
+      "pdf": "https://arxiv.org/pdf/2408.14622",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/story-evaluation-survey.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/story-evaluation-survey.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/story-evaluation-survey.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/story-evaluation-survey.csl.json"
@@ -287,6 +335,8 @@
       "title": "Markup-to-Image Diffusion Models with Scheduled Sampling",
       "record": "https://yuntiandeng.com/research/zh/papers/markup-diffusion/",
       "source": "https://arxiv.org/abs/2210.05147",
+      "pdf": "https://arxiv.org/pdf/2210.05147",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/markup-diffusion.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/markup-diffusion.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/markup-diffusion.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/markup-diffusion.csl.json"
@@ -296,6 +346,8 @@
       "title": "Contrast-augmented Diffusion Model with Fine-grained Sequence Alignment for Markup-to-Image Generation",
       "record": "https://yuntiandeng.com/research/zh/papers/fsa-cdm/",
       "source": "https://arxiv.org/abs/2308.01147",
+      "pdf": "https://arxiv.org/pdf/2308.01147",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/fsa-cdm.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/fsa-cdm.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/fsa-cdm.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/fsa-cdm.csl.json"
@@ -305,6 +357,8 @@
       "title": "Input Perturbation Reduces Exposure Bias in Diffusion Models",
       "record": "https://yuntiandeng.com/research/zh/papers/diffusion-input-perturbation/",
       "source": "https://proceedings.mlr.press/v202/ning23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/ning23a/ning23a.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/diffusion-input-perturbation.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/diffusion-input-perturbation.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/diffusion-input-perturbation.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/diffusion-input-perturbation.csl.json"
@@ -314,6 +368,8 @@
       "title": "Interactive Training: Feedback-Driven Neural Network Optimization",
       "record": "https://yuntiandeng.com/research/zh/papers/interactive-training-2025/",
       "source": "https://aclanthology.org/2025.emnlp-demos.65/",
+      "pdf": "https://aclanthology.org/2025.emnlp-demos.65.pdf",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2025.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2025.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2025.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2025.csl.json"
@@ -323,6 +379,8 @@
       "title": "Interactive Training 2: Auditable Control Plane for Live Model Training",
       "record": "https://yuntiandeng.com/research/zh/papers/interactive-training-2026/",
       "source": "https://arxiv.org/abs/2607.18314",
+      "pdf": "https://arxiv.org/pdf/2607.18314",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2026.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2026.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2026.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/interactive-training-2026.csl.json"
@@ -332,6 +390,8 @@
       "title": "LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization",
       "record": "https://yuntiandeng.com/research/zh/papers/livetune/",
       "source": "https://arxiv.org/abs/2311.17279",
+      "pdf": "https://arxiv.org/pdf/2311.17279",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/livetune.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/livetune.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/livetune.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/livetune.csl.json"
@@ -341,6 +401,8 @@
       "title": "AI Training Manager: Bounded Closed-Loop Control of Adaptive Training Recipes",
       "record": "https://yuntiandeng.com/research/zh/papers/ai-training-manager/",
       "source": "https://arxiv.org/abs/2606.29871",
+      "pdf": "https://arxiv.org/pdf/2606.29871",
+      "markdown": "https://yuntiandeng.com/research/zh/data/papers/ai-training-manager.md",
       "json": "https://yuntiandeng.com/research/zh/data/papers/ai-training-manager.json",
       "bibtex": "https://yuntiandeng.com/research/zh/data/papers/ai-training-manager.bib",
       "csl": "https://yuntiandeng.com/research/zh/data/papers/ai-training-manager.csl.json"
