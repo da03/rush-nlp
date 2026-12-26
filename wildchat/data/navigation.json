@@ -40,6 +40,8 @@ permalink: /wildchat/data/navigation.json
       "url": {{ paper.record_url | jsonify }},
       "source_url": {{ paper.paper_url | jsonify }},
       {% if paper.pdf_url %}"pdf_url": {{ paper.pdf_url | jsonify }},
+      {% endif %}{% if paper.code_url %}"code_url": {{ paper.code_url | jsonify }},
+      {% endif %}{% if paper.project_url %}"project_url": {{ paper.project_url | jsonify }},
       {% endif %}"exports": [
         {"format": "application/json", "url": {{ paper.record_url | append: 'record.json' | jsonify }}},
         {"format": "application/x-bibtex", "url": {{ paper.record_url | append: 'citation.bib' | jsonify }}},
