@@ -5,6 +5,14 @@
   HTML
 {%- elsif include.url contains 'https://arxiv.org/abs/' -%}
   arXiv
+{%- elsif include.url contains 'https://aclanthology.org/' -%}
+  ACL Anthology
+{%- elsif include.url contains 'https://proceedings.iclr.cc/' -%}
+  ICLR
+{%- elsif include.url contains 'https://proceedings.neurips.cc/' -%}
+  NeurIPS
+{%- elsif include.url contains 'https://proceedings.mlr.press/' -%}
+  PMLR
 {%- else -%}
   Paper
 {%- endif -%}
