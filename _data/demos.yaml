@@ -81,7 +81,7 @@ demos:
       image: /images/molecules_rendering_cropped.gif
       demo: https://huggingface.co/spaces/yuntian-deng/latex2im
       code: https://github.com/da03/markup2im
-      paper: https://arxiv.org/abs/2210.05147
+      paper: https://iclr.cc/virtual/2023/poster/11768
       models: https://huggingface.co/yuntian-deng/latex2im_ss_finetunegptneo
     - link: https://steganography.live/
       title: Neural Linguistic Steganography
