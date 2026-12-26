@@ -53,6 +53,7 @@ demos:
       abstract: A visualization of real-time user interactions with WildChat chatbots.
       image: /images/wildchat.gif
       demo: https://vizchatgpt.com/
+      data: https://yuntiandeng.com/wildchat/
     - link: https://wildvisualizer.com/
       title: "WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild"
       authors: Yuntian Deng, Wenting Zhao, Jack Hessel, Xiang Ren, Claire Cardie, Yejin Choi
