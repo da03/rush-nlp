@@ -39,7 +39,8 @@ permalink: /wildchat/data/navigation.json
       "title": {{ paper.title | jsonify }},
       "url": {{ paper.record_url | jsonify }},
       "source_url": {{ paper.paper_url | jsonify }},
-      "exports": [
+      {% if paper.pdf_url %}"pdf_url": {{ paper.pdf_url | jsonify }},
+      {% endif %}"exports": [
         {"format": "application/json", "url": {{ paper.record_url | append: 'record.json' | jsonify }}},
         {"format": "application/x-bibtex", "url": {{ paper.record_url | append: 'citation.bib' | jsonify }}},
         {"format": "application/vnd.citationstyles.csl+json", "url": {{ paper.record_url | append: 'citation.csl.json' | jsonify }}}
