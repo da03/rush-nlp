@@ -28,8 +28,9 @@ Each entry lists its preprint or publication date and citation details.
 - Data used: {{ paper.dataset_version }}
 {% if paper.dataset_releases %}- Current release: {{ paper.dataset_release_summary }} {% for release in paper.dataset_releases %}{{ release.action }} [{{ release.name }}]({{ release.url }}){% unless forloop.last %}, or {% endunless %}{% endfor %}.
 {% endif %}- Research record: {{ paper.record_url }}
-- Paper: {{ paper.paper_url }}
-{% if paper.arxiv %}- arXiv: https://arxiv.org/abs/{{ paper.arxiv }}
+- {% include wildchat/paper-label.html url=paper.paper_url %}: {{ paper.paper_url }}
+{% assign pdf_url = site.data.wildchat.pdfs[paper.id] %}{% if pdf_url %}- PDF: {{ pdf_url }}
+{% endif %}{% assign arxiv_url = 'https://arxiv.org/abs/' | append: paper.arxiv %}{% if paper.arxiv and paper.paper_url != arxiv_url %}- arXiv: {{ arxiv_url }}
 {% endif %}{% if paper.code_url %}- Code and resources: {{ paper.code_url }}
 {% endif %}{% if paper.project_url %}- Project: {{ paper.project_url }}
 {% endif %}- Cited version: {{ paper.citation_note }}
