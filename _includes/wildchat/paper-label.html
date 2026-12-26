@@ -1,0 +1,10 @@
+{%- assign paper_suffix = include.url | slice: -4, 4 | downcase -%}
+{%- if paper_suffix == '.pdf' -%}
+  PDF
+{%- elsif include.url contains 'https://arxiv.org/html/' -%}
+  HTML
+{%- elsif include.url contains 'https://arxiv.org/abs/' -%}
+  arXiv
+{%- else -%}
+  Paper
+{%- endif -%}
