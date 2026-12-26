@@ -12,7 +12,7 @@ demos:
       abstract: Compile natural-language specifications into small, reusable neural programs that run locally; explore <a href="https://programasweights.com/hub">6,401 community-built programs</a>.
       image: /images/paw-publications.png
       demo: https://programasweights.com
-      code: https://github.com/programasweights
+      code: https://github.com/programasweights/programasweights-python
       paper: https://arxiv.org/abs/2607.02512
     - link: https://neural-os.com
       title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
