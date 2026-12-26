@@ -230,7 +230,7 @@ def build_bibliography():
     for p in sorted(PAPERS,key=lambda x:(x['year'],x.get('first_public',''),x['title'])):
         topics=' '.join(g['id'] for g in GUIDES if p['id'] in g['reading_order'])
         searchable=' '.join([p['title'],authors(p),plain(p['summary']),plain(p.get('connection','')),topics])
-        body+='<article class="paper-row" data-topics="'+topics+'" data-search="'+e(searchable,quote=True)+'"><div class="paper-year">'+str(p['year'])+'</div><div><h2><a href="'+paper_url(p)+'">'+name(p)+'</a></h2><p class="authors">'+e(authors(p))+' · '+e(p['venue'])+'</p><p>'+p['summary']+'</p><div class="paper-links"><a href="'+paper_url(p)+'">Notes & citation</a><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'</div></div></article>'
+        body+='<article class="paper-row" data-topics="'+topics+'" data-search="'+e(searchable,quote=True)+'"><div class="paper-year">'+str(p['year'])+'</div><div><h2><a href="'+paper_url(p)+'">'+name(p)+'</a></h2><p class="authors">'+e(authors(p))+' · '+e(p['venue'])+'</p><p>'+p['summary']+'</p><div class="paper-links"><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'<a href="'+paper_url(p)+'">Notes & citation</a></div></div></article>'
     emit('papers/index.html',layout('Papers on language models and structured learning','An annotated bibliography with original methods, current connections, full authors, and reusable citations.','papers/',body,'papers'))
 
 def build_exports():
