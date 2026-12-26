@@ -29,5 +29,7 @@
   "dataset-signatures": "https://arxiv.org/pdf/2610.05534",
   "ai-altered-linkedin": "https://arxiv.org/pdf/2611.06660",
   "kv-cache-token-recovery": "https://arxiv.org/pdf/2611.24276",
-  "user-scrutiny": "https://arxiv.org/pdf/2611.08232"
+  "user-scrutiny": "https://arxiv.org/pdf/2611.08232",
+  "wildclaims": "https://arxiv.org/pdf/2509.17442v2",
+  "cultural-heritage": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362130&type=printable"
 }
