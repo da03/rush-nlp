@@ -29,7 +29,7 @@ demos:
       image: /images/interactive_training.png
       demo: https://interactivetraining.ai
       code: https://github.com/yuntian-group/interactive-training
-      paper: https://arxiv.org/abs/2510.02297
+      paper: https://aclanthology.org/2025.emnlp-demos.65/
     - link: https://huggingface.co/spaces/yuntian-deng/gpt2-multiplication
       title: Predicting Multiplication without Intermediate Reasoning Steps
       authors: Yuntian Deng, Yejin Choi, Stuart Shieber
