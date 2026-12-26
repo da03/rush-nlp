@@ -265,7 +265,8 @@ papers:
       year: 2026
     - title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
       authors: Luke Rivard, Sun Sun, Hongyu Guo, Wenhu Chen, <strong>Yuntian Deng</strong>
-      paper_url: https://neural-os.com
+      paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/2174a6749c3f769358cd21ade1221b34-Abstract-Conference.html
+      demo_url: https://neural-os.com/
       pdf_url: https://proceedings.iclr.cc/paper_files/paper/2026/file/2174a6749c3f769358cd21ade1221b34-Paper-Conference.pdf
       code: https://github.com/yuntian-group/neural-os
       slides: /talks/neuralos/
