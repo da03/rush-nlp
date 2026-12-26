@@ -192,7 +192,7 @@ def build_guide(g):
     content+='<section id="reading-list"><h2>Papers & implementations</h2>'
     for pid in g['reading_order']:
         p=PP[pid]
-        content+='<article class="reading"><p class="kicker">'+e(p['venue'])+'</p><h3><a href="'+paper_url(p)+'">'+name(p)+'</a></h3><p class="authors">'+e(authors(p))+'</p><p>'+p['summary']+'</p><p>'+p.get('connection','')+'</p><div class="paper-links"><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a><a href="'+paper_url(p)+'#citation">Citation</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'</div></article>'
+        content+='<article class="reading"><p class="kicker">'+e(p['venue'])+'</p><h3><a href="'+paper_url(p)+'">'+name(p)+'</a></h3><p class="authors">'+e(authors(p))+'</p><p>'+p['summary']+'</p><p>'+p.get('connection','')+'</p><div class="paper-links"><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'<a href="'+paper_url(p)+'#citation">Citation</a></div></article>'
     content+='</section><div class="related">'+''.join('<a href="'+guide_url(GP[i])+'">'+e(GP[i]['title'])+' →</a>' for i in g.get('related_guides',[]) if i in GP)+'</div>'
     emit(g['id']+'/index.html',layout(g['title'],g['description'],g['id']+'/',hero+'<div class="article-grid"><div class="prose">'+content+'</div>'+toc+'</div>'))
     emit('data/guides/'+g['id']+'.md',markdown_guide(g))
