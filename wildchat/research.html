@@ -25,7 +25,7 @@ explorer: true
   <div id="paper-list">
   {% assign papers = site.data.wildchat.papers | sort: 'first_public' %}{% for paper in papers %}
   {% assign category = site.data.wildchat.meta.categories | where: 'id', paper.category | first %}
-  {% capture searchable %}{{ paper.title }} {% for author in paper.authors %}{{ author.given }} {{ author.family }} {% endfor %}{{ paper.summary }} {{ paper.finding }} {{ paper.dataset_version }} {{ category.name }}{% endcapture %}
+  {% capture searchable %}{{ paper.title }} {% for author in paper.authors %}{{ author.given }} {{ author.family }} {% endfor %}{{ paper.summary }} {{ paper.finding }} {{ paper.dataset_version }} {{ category.name }}{% if paper.arxiv %} arXiv:{{ paper.arxiv }} https://arxiv.org/abs/{{ paper.arxiv }}{% endif %}{% if paper.doi %} doi:{{ paper.doi }} https://doi.org/{{ paper.doi }}{% endif %}{% endcapture %}
   <article id="{{ paper.id }}" class="lit-paper-row" data-paper-id="{{ paper.id }}" data-date="{{ paper.first_public }}" data-title="{{ paper.title | escape }}" data-search="{{ searchable | normalize_whitespace | escape }}" data-topic="{{ paper.category }}">
     <div><span class="wc-year">{{ paper.first_public | slice: 0, 4 }}</span><span class="wc-category">{{ category.name }}</span></div>
     <div>
