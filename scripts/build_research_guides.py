@@ -5,6 +5,7 @@ from datetime import date
 import html
 import json
 import re
+from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -198,6 +199,20 @@ def build_guide(g):
     emit('data/guides/'+g['id']+'.md',markdown_guide(g))
     json_emit('data/guides/'+g['id']+'.json',{**g,'url':BASE+guide_url(g),'original_references':original_references(g),'papers':[PP[i] for i in g['reading_order']]})
 
+def paper_button_label(p):
+    dest = urlsplit(p['paper_url'])
+    host = dest.hostname.removeprefix('www.')
+    if host == 'arxiv.org':
+        return 'HTML' if dest.path.startswith('/html/') else 'arXiv'
+    if host == 'nature.com' and p['venue'].startswith('Nature Communications'):
+        return 'Nature Communications'
+    return {
+        'aclanthology.org': 'ACL Anthology',
+        'proceedings.mlr.press': 'PMLR',
+        'proceedings.neurips.cc': 'NeurIPS',
+        'jmlr.org': 'JMLR',
+    }.get(host, host)
+
 def build_paper(p):
     body='<div class="back"><a href="/research/papers/">← Bibliography</a></div><header class="hero"><p class="kicker">'+e(p['venue'])+'</p><h1>'+name(p)+'</h1><p class="lead">'+e(authors(p))+'</p>'
     if p.get('equal_contribution'):body+='<p class="meta">'+e(' and '.join(p['equal_contribution']))+' contributed equally.</p>'
@@ -206,7 +221,7 @@ def build_paper(p):
     body+='<div class="actions">'
     if p.get('demo_url'):
         body+='<a class="button secondary" href="'+e(p['demo_url'],quote=True)+'">'+e(p.get('demo_label','Demo'))+' ↗</a>'
-    body+='<a class="button" href="'+e(p['paper_url'],quote=True)+'">Read the paper ↗</a>'
+    body+='<a class="button" href="'+e(p['paper_url'],quote=True)+'">'+e(paper_button_label(p))+' ↗</a>'
     if p.get('pdf_url'):
         body+='<a class="button secondary" href="'+e(p['pdf_url'],quote=True)+'">PDF ↗</a>'
     if p.get('code_url'):
