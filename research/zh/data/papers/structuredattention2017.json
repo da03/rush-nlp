@@ -22,6 +22,7 @@
   "year": 2017,
   "venue": "ICLR 2017",
   "paper_url": "https://arxiv.org/abs/1702.00887",
+  "pdf_url": "https://arxiv.org/pdf/1702.00887",
   "summary": "使用可微图模型推断，对子序列和句法树进行注意力计算。",
   "connection": "建模结构化选择并计算期望表示；对完整预测进行边缘化是不同的操作。",
   "bibtex_type": "inproceedings",

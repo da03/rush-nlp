@@ -30,6 +30,7 @@
   "year": 2026,
   "venue": "ICML 2026",
   "paper_url": "https://proceedings.mlr.press/v306/li26fd.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fd/li26fd.pdf",
   "summary": "CoDD composes factorized diffusion predictions with a tractable probabilistic-circuit prior to model joint token dependencies.",
   "connection": "Shares structured generation’s separation of parallel neural scoring from joint probabilistic inference.",
   "bibtex_type": "inproceedings",

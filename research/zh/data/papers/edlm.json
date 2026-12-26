@@ -38,6 +38,7 @@
   "year": 2025,
   "venue": "ICLR 2025",
   "paper_url": "https://arxiv.org/html/2410.21357v4",
+  "pdf_url": "https://arxiv.org/pdf/2410.21357v4",
   "summary": "在每一步扩散去噪分布中加入完整序列的残差能量，采用自回归模型或 NCE 参数化，并通过并行重要性采样生成文本。",
   "connection": "直接引用 Deng 等人（2020），将残差修正与配分函数估计用于扩散语言建模。",
   "bibtex_type": "inproceedings",

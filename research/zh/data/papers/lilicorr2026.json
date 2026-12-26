@@ -38,6 +38,7 @@
   "year": 2026,
   "venue": "arXiv 2026",
   "paper_url": "https://arxiv.org/abs/2608.20530",
+  "pdf_url": "https://arxiv.org/pdf/2608.20530",
   "summary": "对并行草稿的 top-K 候选计算相邻兼容性，再通过低开销的贪心路径选择得到草稿。",
   "connection": "采用“候选—边—路径”结构，并使用针对投机解码前缀接受目标的局部训练与推断。",
   "bibtex_type": "article",

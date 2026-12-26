@@ -22,6 +22,7 @@
   "year": 2026,
   "venue": "arXiv:2606.09159",
   "paper_url": "https://arxiv.org/html/2606.09159v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.09159v1",
   "summary": "结合针对扩散解码中依赖关系与不变性的能量修正。",
   "connection": "通过统一处理解码误差，扩展当前采用能量修正的扩散研究方向。",
   "bibtex_type": "article",

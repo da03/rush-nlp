@@ -14,6 +14,7 @@
   "year": 2018,
   "venue": "ICASSP 2018",
   "paper_url": "https://arxiv.org/abs/1710.10739",
+  "pdf_url": "https://arxiv.org/pdf/1710.10739",
   "summary": "Uses an exponentially tilted reference distribution and noise-contrastive estimation for neural random-field language models.",
   "connection": "Earlier residual formulation and NCE training explicitly discussed in the 2020 paper; its evaluation centers on speech-recognition rescoring.",
   "bibtex_type": "inproceedings",

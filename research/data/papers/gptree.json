@@ -22,6 +22,7 @@
   "year": 2024,
   "venue": "arXiv:2411.08257",
   "paper_url": "https://arxiv.org/html/2411.08257v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.08257v1",
   "summary": "Builds decision trees with LLM-assisted splits and incorporates expert feedback to revise decision paths.",
   "connection": "A later LLM decision-tree system with expert interaction and several split types.",
   "bibtex_type": "article",

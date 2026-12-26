@@ -30,6 +30,7 @@
   "year": 2026,
   "venue": "ICML 2026",
   "paper_url": "https://proceedings.mlr.press/v306/li26fd.html",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fd/li26fd.pdf",
   "summary": "CoDD 将因子化扩散预测与可进行高效推断的概率电路先验组合，建模 token 之间的联合依赖。",
   "connection": "与结构化生成一样，将并行神经网络打分和联合概率推断分开处理。",
   "bibtex_type": "inproceedings",

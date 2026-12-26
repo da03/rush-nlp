@@ -38,6 +38,7 @@
   "year": 2025,
   "venue": "ICLR 2025",
   "paper_url": "https://arxiv.org/html/2410.21357v4",
+  "pdf_url": "https://arxiv.org/pdf/2410.21357v4",
   "summary": "Adds a full-sequence residual energy to each diffusion denoising distribution, with autoregressive or NCE parameterizations and parallel importance sampling.",
   "connection": "Directly cites Deng et al. (2020), carrying residual correction and partition estimation into diffusion language modeling.",
   "bibtex_type": "inproceedings",

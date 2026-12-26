@@ -14,6 +14,7 @@
   "year": 2018,
   "venue": "ICASSP 2018",
   "paper_url": "https://arxiv.org/abs/1710.10739",
+  "pdf_url": "https://arxiv.org/pdf/1710.10739",
   "summary": "对参考分布进行指数倾斜，并用噪声对比估计训练神经随机场语言模型。",
   "connection": "2020 年论文明确讨论的更早残差形式与 NCE 训练方法，其评估以语音识别重评分为中心。",
   "bibtex_type": "inproceedings",

@@ -38,6 +38,7 @@
   "year": 2026,
   "venue": "arXiv 2026",
   "paper_url": "https://arxiv.org/abs/2608.20530",
+  "pdf_url": "https://arxiv.org/pdf/2608.20530",
   "summary": "Scores adjacent compatibility among top-K parallel draft candidates and selects a draft through a cheap greedy walk.",
   "connection": "Uses the candidate–edge–path pattern with local training and inference tailored to speculative prefix acceptance.",
   "bibtex_type": "article",

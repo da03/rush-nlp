@@ -22,6 +22,7 @@
   "year": 2023,
   "venue": "Nature Communications 14, 7913",
   "paper_url": "https://www.nature.com/articles/s41467-023-43713-1",
+  "pdf_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf",
   "summary": "Aug-Tree uses language-model-generated expansions to construct interpretable text features for tree splits.",
   "connection": "Contrasts training-time feature expansion with Tree Prompting’s language-model calls while traversing a tree.",
   "bibtex_type": "article",
