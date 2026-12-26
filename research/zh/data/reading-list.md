@@ -18,7 +18,7 @@ Tree Prompting（EMNLP 2023）学习由提示词组成的决策树，在不微�
 
 基于提示的决策树原始工作：通过修改树结构和提示词适配任务，同时保持语言模型参数不变。
 
-[HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/tree-prompting/)
+[HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf) · [代码](https://github.com/csinva/tree-prompt) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/tree-prompting/)
 
 ### Augmenting interpretable models with large language models during training
 
@@ -58,7 +58,7 @@ Yuntian Deng, Anton Bakhtin, Myle Ott, Arthur Szlam, Marc’Aurelio Ranzato. ICL
 
 原始文本生成与评估框架，将序列级残差能量与采用能量修正的扩散解码联系起来。
 
-[HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/residual-ebm/)
+[HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [代码](https://github.com/da03/Residual-EBM) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/residual-ebm/)
 
 ### Residual Energy-Based Models for Text
 
@@ -108,7 +108,7 @@ Yuntian Deng, Alexander M. Rush. NeurIPS 2020.
 
 在保持结构化推断可计算的同时增强输出依赖，与扩散解码内部的联合建模相连接。
 
-[arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/cascaded2020/)
+[arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [代码](https://github.com/harvardnlp/cascaded-generation) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/cascaded2020/)
 
 ### Sequence-to-Lattice Models for Fast Translation
 
@@ -118,7 +118,7 @@ Yuntian Deng, Alexander M. Rush. Findings of EMNLP 2021.
 
 其“候选—边—路径”架构连接了连贯的并行草稿生成；其目标与推断方式不同于投机解码中的前缀选择。
 
-[ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/lattice2021/)
+[ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [代码](https://github.com/harvardnlp/cascaded-generation) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/lattice2021/)
 
 ### Fast Structured Decoding for Sequence Models
 
@@ -178,7 +178,7 @@ Yuntian Deng, Yoon Kim, Justin Chiu, Demi Guo, Alexander M. Rush. NeurIPS 2018.
 
 对注意力建立概率分布的一般框架，超越单个确定性注意力向量。
 
-[arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/latentattention2018/)
+[arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [代码](https://github.com/harvardnlp/var-attn/) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/latentattention2018/)
 
 ### Show, Attend and Tell: Neural Image Caption Generation with Visual Attention
 
@@ -228,7 +228,7 @@ Yuntian Deng, Volodymyr Kuleshov, Alexander M. Rush. EMNLP 2022.
 
 诊断生成文本结构分布的原始框架，将结构评估与词元层面的流畅度分开。
 
-[ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/model-criticism/)
+[ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf) · [代码](https://github.com/da03/criticize_text_generation) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/model-criticism/)
 
 ### OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics
 
@@ -258,7 +258,7 @@ Yuntian Deng, Noriyuki Kojima, Alexander M. Rush. ICLR 2023.
 
 原始扩散式标记语言到图像方法，以及覆盖四个领域的渲染基准。
 
-[arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/markup-diffusion/)
+[arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [代码](https://github.com/da03/markup2im) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/markup-diffusion/)
 
 ### Contrast-augmented Diffusion Model with Fine-grained Sequence Alignment for Markup-to-Image Generation
 
@@ -288,7 +288,7 @@ Wentao Zhang, Yang Young Lu, Yuntian Deng. EMNLP 2025 System Demonstrations.
 
 原始 Interactive Training 系统将实时监控与对运行中训练过程的反馈控制连接起来。
 
-[ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2025/)
+[ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [代码](https://github.com/yuntian-group/interactive-training) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2025/)
 
 ### Interactive Training 2: Auditable Control Plane for Live Model Training
 
@@ -298,7 +298,7 @@ Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. EACL 2027 System Demo
 
 将 2025 年框架从依赖特定 Trainer 的命令接口，扩展为不同训练流程共用的控制协议。
 
-[arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2026/)
+[arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [代码](https://github.com/yuntian-group/interactive-training) · [论文记录与引用](https://yuntiandeng.com/research/zh/papers/interactive-training-2026/)
 
 ### LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization
 

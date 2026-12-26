@@ -75,7 +75,7 @@ AI Training Manager 研究一个受约束的 LLM 监督控制器，异步读取�
 
 ## 参考文献
 
-- Wentao Zhang, Yang Young Lu, Yuntian Deng. Interactive Training: Feedback-Driven Neural Network Optimization. EMNLP 2025 System Demonstrations. [ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf)
-- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. Interactive Training 2: Auditable Control Plane for Live Model Training. EACL 2027 System Demonstrations. [arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314)
+- Wentao Zhang, Yang Young Lu, Yuntian Deng. Interactive Training: Feedback-Driven Neural Network Optimization. EMNLP 2025 System Demonstrations. [ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [代码](https://github.com/yuntian-group/interactive-training)
+- Wentao Zhang, Xuanhe Pan, Han Zhou, Yang Lu, Yuntian Deng. Interactive Training 2: Auditable Control Plane for Live Model Training. EACL 2027 System Demonstrations. [arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [代码](https://github.com/yuntian-group/interactive-training)
 - Soheil Zibakhsh Shabgahi, Nojan Sheybani, Aiden Tabrizi, Farinaz Koushanfar. LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization. arXiv. [arXiv](https://arxiv.org/abs/2311.17279) · [PDF](https://arxiv.org/pdf/2311.17279)
 - Anjali Rao, Nikhil Kamalkumar Advani. AI Training Manager: Bounded Closed-Loop Control of Adaptive Training Recipes. arXiv. [arXiv](https://arxiv.org/abs/2606.29871) · [PDF](https://arxiv.org/pdf/2606.29871)

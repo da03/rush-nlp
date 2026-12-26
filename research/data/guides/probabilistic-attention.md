@@ -92,7 +92,7 @@ The code runs with Python 3.9+ and its standard library, without model weights, 
 
 ## References
 
-- Yuntian Deng, Yoon Kim, Justin Chiu, Demi Guo, Alexander M. Rush. Latent Alignment and Variational Attention. NeurIPS 2018. [arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf)
+- Yuntian Deng, Yoon Kim, Justin Chiu, Demi Guo, Alexander M. Rush. Latent Alignment and Variational Attention. NeurIPS 2018. [arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [Code](https://github.com/harvardnlp/var-attn/)
 - Kelvin Xu, Jimmy Lei Ba, Ryan Kiros, Kyunghyun Cho, Aaron Courville, Ruslan Salakhutdinov, Richard S. Zemel, Yoshua Bengio. Show, Attend and Tell: Neural Image Caption Generation with Visual Attention. ICML 2015. [PMLR](https://proceedings.mlr.press/v37/xuc15.html) · [PDF](https://proceedings.mlr.press/v37/xuc15.pdf)
 - Yoon Kim, Carl Denton, Luong Hoang, Alexander M. Rush. Structured Attention Networks. ICLR 2017. [arXiv](https://arxiv.org/abs/1702.00887) · [PDF](https://arxiv.org/pdf/1702.00887)
 - Hareesh Bahuleyan, Lili Mou, Olga Vechtomova, Pascal Poupart. Variational Attention for Sequence-to-Sequence Models. COLING 2018. [ACL Anthology](https://aclanthology.org/C18-1142/) · [PDF](https://aclanthology.org/C18-1142.pdf)

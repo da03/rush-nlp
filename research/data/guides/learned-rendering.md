@@ -76,6 +76,6 @@ For a new learned-rendering task, define paired source and target data, identify
 
 ## References
 
-- Yuntian Deng, Noriyuki Kojima, Alexander M. Rush. Markup-to-Image Diffusion Models with Scheduled Sampling. ICLR 2023. [arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147)
+- Yuntian Deng, Noriyuki Kojima, Alexander M. Rush. Markup-to-Image Diffusion Models with Scheduled Sampling. ICLR 2023. [arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [Code](https://github.com/da03/markup2im)
 - Guojin Zhong, Jin Yuan, Pan Wang, Kailun Yang, Weili Guan, Zhiyong Li. Contrast-augmented Diffusion Model with Fine-grained Sequence Alignment for Markup-to-Image Generation. ACM Multimedia 2023. [arXiv](https://arxiv.org/abs/2308.01147) · [PDF](https://arxiv.org/pdf/2308.01147)
 - Mang Ning, Enver Sangineto, Angelo Porrello, Simone Calderara, Rita Cucchiara. Input Perturbation Reduces Exposure Bias in Diffusion Models. ICML 2023. [PMLR](https://proceedings.mlr.press/v202/ning23a.html) · [PDF](https://proceedings.mlr.press/v202/ning23a/ning23a.pdf)

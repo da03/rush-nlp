@@ -109,8 +109,8 @@ DiffuSpec 使用扩散模型并行生成草稿，并在 token 候选格上引入
 
 ## 参考文献
 
-- Yuntian Deng, Alexander M. Rush. Cascaded Text Generation with Markov Transformers. NeurIPS 2020. [arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf)
-- Yuntian Deng, Alexander M. Rush. Sequence-to-Lattice Models for Fast Translation. Findings of EMNLP 2021. [ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf)
+- Yuntian Deng, Alexander M. Rush. Cascaded Text Generation with Markov Transformers. NeurIPS 2020. [arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [代码](https://github.com/harvardnlp/cascaded-generation)
+- Yuntian Deng, Alexander M. Rush. Sequence-to-Lattice Models for Fast Translation. Findings of EMNLP 2021. [ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [代码](https://github.com/harvardnlp/cascaded-generation)
 - Zhiqing Sun, Zhuohan Li, Haoqing Wang, Di He, Zi Lin, Zhi-Hong Deng. Fast Structured Decoding for Sequence Models. NeurIPS 2019. [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2019/hash/74563ba21a90da13dacf2a73e3ddefa7-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2019/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf)
 - Ian Li, Zilei Shao, Benjie Wang, Rose Yu, Guy Van den Broeck, Anji Liu. Breaking the Factorization Barrier in Diffusion Language Models. ICML 2026. [PMLR](https://proceedings.mlr.press/v306/li26fd.html) · [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fd/li26fd.pdf)
 - Pengyu Ji, Zichen Zhang, Xiang Hu, Kewei Tu. DA-DLM: Explicitly Modeling Token Dependencies in Diffusion Language Models. EMNLP 2026. [ACL Anthology](https://aclanthology.org/2026.emnlp-main.2094/) · [PDF](https://aclanthology.org/2026.emnlp-main.2094.pdf)

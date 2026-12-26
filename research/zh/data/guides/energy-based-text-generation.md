@@ -99,7 +99,7 @@ Wang 和 Ou 的 neural TRF 论文给出了更早的残差形式与 NCE 方法，
 
 ## 参考文献
 
-- Yuntian Deng, Anton Bakhtin, Myle Ott, Arthur Szlam, Marc’Aurelio Ranzato. Residual Energy-Based Models for Text Generation. ICLR 2020. [HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714)
+- Yuntian Deng, Anton Bakhtin, Myle Ott, Arthur Szlam, Marc’Aurelio Ranzato. Residual Energy-Based Models for Text Generation. ICLR 2020. [HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [代码](https://github.com/da03/Residual-EBM)
 - Anton Bakhtin, Yuntian Deng, Sam Gross, Myle Ott, Marc’Aurelio Ranzato, Arthur Szlam. Residual Energy-Based Models for Text. JMLR 22(40):1–41. [JMLR](https://www.jmlr.org/papers/v22/20-326.html) · [PDF](https://www.jmlr.org/papers/volume22/20-326/20-326.pdf)
 - Minkai Xu, Tomas Geffner, Karsten Kreis, Weili Nie, Yilun Xu, Jure Leskovec, Stefano Ermon, Arash Vahdat. Energy-Based Diffusion Language Models for Text Generation. ICLR 2025. [HTML](https://arxiv.org/html/2410.21357v4) · [PDF](https://arxiv.org/pdf/2410.21357v4)
 - Yuchen Yan, Minkai Xu, Zaiquan Yang, Yatao Bian. Unified Energy for Invariant and Independent Decoding in Diffusion Language Models. arXiv:2606.09159. [HTML](https://arxiv.org/html/2606.09159v1) · [PDF](https://arxiv.org/pdf/2606.09159v1)

@@ -217,6 +217,8 @@ def markdown_paper_links(p):
     links = [f"[{paper_button_label(p)}]({p['paper_url']})"]
     if p.get('pdf_url'):
         links.append(f"[PDF]({p['pdf_url']})")
+    if p.get('code_url'):
+        links.append(f"[Code]({p['code_url']})")
     return ' · '.join(links)
 
 def bibliography_buttons(p):

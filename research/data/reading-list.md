@@ -18,7 +18,7 @@ Tree Prompting (EMNLP 2023) learns a decision tree of prompts for text classific
 
 Original prompt-based decision-tree method: task adaptation changes the tree and prompts while keeping the language model fixed.
 
-[HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/tree-prompting/)
+[HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf) · [Code](https://github.com/csinva/tree-prompt) · [Record and citation](https://yuntiandeng.com/research/papers/tree-prompting/)
 
 ### Augmenting interpretable models with large language models during training
 
@@ -58,7 +58,7 @@ Combines a fixed autoregressive language model with a learned sequence-level ene
 
 Original text-generation and evaluation framework connecting sequence-level residual energies to modern energy-corrected diffusion decoding.
 
-[HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm/)
+[HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [Code](https://github.com/da03/Residual-EBM) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm/)
 
 ### Residual Energy-Based Models for Text
 
@@ -108,7 +108,7 @@ Higher-order CRF cascades for parallel text generation, parameterized by one Mar
 
 Increasing output dependence with tractable structured inference connects to joint modeling inside diffusion decoding.
 
-[arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/cascaded2020/)
+[arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [Code](https://github.com/harvardnlp/cascaded-generation) · [Record and citation](https://yuntiandeng.com/research/papers/cascaded2020/)
 
 ### Sequence-to-Lattice Models for Fast Translation
 
@@ -118,7 +118,7 @@ Candidate lookup, parallel conditional edge scoring, and exact Viterbi decoding 
 
 Its candidate–edge–path architecture connects to coherent parallel drafting; its objective and inference differ from speculative prefix selection.
 
-[ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/lattice2021/)
+[ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [Code](https://github.com/harvardnlp/cascaded-generation) · [Record and citation](https://yuntiandeng.com/research/papers/lattice2021/)
 
 ### Fast Structured Decoding for Sequence Models
 
@@ -178,7 +178,7 @@ Models alignment as a latent variable and learns approximate posterior inference
 
 A general framework for distributions over attention, beyond a deterministic attention vector.
 
-[arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/latentattention2018/)
+[arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [Code](https://github.com/harvardnlp/var-attn/) · [Record and citation](https://yuntiandeng.com/research/papers/latentattention2018/)
 
 ### Show, Attend and Tell: Neural Image Caption Generation with Visual Attention
 
@@ -228,7 +228,7 @@ A framework for evaluating high-level text structure by comparing real and gener
 
 The original framework for diagnosing structural distributions in generated text, separate from word-level fluency.
 
-[ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/model-criticism/)
+[ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf) · [Code](https://github.com/da03/criticize_text_generation) · [Record and citation](https://yuntiandeng.com/research/papers/model-criticism/)
 
 ### OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics
 
@@ -258,7 +258,7 @@ Learns to render LaTeX, HTML table layouts, LilyPond music notation, and SMILES 
 
 The original diffusion-based markup-to-image method and four-domain rendering benchmark.
 
-[arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [Record and citation](https://yuntiandeng.com/research/papers/markup-diffusion/)
+[arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [Code](https://github.com/da03/markup2im) · [Record and citation](https://yuntiandeng.com/research/papers/markup-diffusion/)
 
 ### Contrast-augmented Diffusion Model with Fine-grained Sequence Alignment for Markup-to-Image Generation
 
@@ -288,7 +288,7 @@ An open-source framework in which humans and AI agents intervene in ongoing neur
 
 The original Interactive Training system connects live monitoring with feedback-driven control of a running training process.
 
-[ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2025/)
+[ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [Code](https://github.com/yuntian-group/interactive-training) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2025/)
 
 ### Interactive Training 2: Auditable Control Plane for Live Model Training
 
@@ -298,7 +298,7 @@ A reusable protocol with typed settings, structured actions, application-selecte
 
 Extends the 2025 framework from a Trainer-specific command interface to a common control protocol across training workflows.
 
-[arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2026/)
+[arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [Code](https://github.com/yuntian-group/interactive-training) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2026/)
 
 ### LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization
 
