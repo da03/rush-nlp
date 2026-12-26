@@ -13,6 +13,12 @@
   NeurIPS
 {%- elsif include.url contains 'https://proceedings.mlr.press/' -%}
   PMLR
+{%- elsif include.url contains 'https://journals.plos.org/plosone/' -%}
+  PLOS One
+{%- elsif include.url contains 'https://pmc.ncbi.nlm.nih.gov/articles/' -%}
+  PubMed Central
+{%- elsif include.url contains 'https://openai.com/' -%}
+  OpenAI
 {%- else -%}
   Paper
 {%- endif -%}
