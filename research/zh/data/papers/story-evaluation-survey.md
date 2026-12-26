@@ -6,7 +6,7 @@ Dingyi Yang, Qin Jin. arXiv (2024).
 
 将结构诊断放在连贯性、人物发展与叙事质量的更广泛评估背景中。
 
-[论文原文](https://arxiv.org/abs/2408.14622)
+[arXiv](https://arxiv.org/abs/2408.14622) · [PDF](https://arxiv.org/pdf/2408.14622)
 
 ## 引用
 

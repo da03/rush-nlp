@@ -6,7 +6,7 @@ Combines energy corrections for dependency and invariance in diffusion decoding.
 
 Extends the contemporary energy-corrected diffusion direction with a unified treatment of decoding errors.
 
-[Original paper](https://arxiv.org/html/2606.09159v1)
+[HTML](https://arxiv.org/html/2606.09159v1) · [PDF](https://arxiv.org/pdf/2606.09159v1)
 
 ## Citation
 

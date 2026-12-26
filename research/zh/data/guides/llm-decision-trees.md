@@ -74,7 +74,7 @@ Aug-Tree 在训练时使用大语言模型扩展文本特征，部署后通过�
 
 ## 参考文献
 
-- John X. Morris, Chandan Singh, Alexander M. Rush, Jianfeng Gao, Yuntian Deng. Tree Prompting: Efficient Task Adaptation without Fine-Tuning. EMNLP 2023. https://arxiv.org/html/2310.14034v1
-- Chandan Singh, Armin Askari, Rich Caruana, Jianfeng Gao. Augmenting interpretable models with large language models during training. Nature Communications 14, 7913. https://www.nature.com/articles/s41467-023-43713-1
-- Sichao Xiong, Yigit Ihlamur, Fuat Alican, Aaron Ontoyin Yin. GPTree: Towards Explainable Decision-Making via LLM-powered Decision Trees. arXiv:2411.08257. https://arxiv.org/html/2411.08257v1
-- Vincent Grari, Tim Arni, Thibault Laugel, Sylvain Lamprier, James Zou, Marcin Detyniecki. ACT: Agentic Classification Tree. arXiv:2509.26433. https://arxiv.org/html/2509.26433v4
+- John X. Morris, Chandan Singh, Alexander M. Rush, Jianfeng Gao, Yuntian Deng. Tree Prompting: Efficient Task Adaptation without Fine-Tuning. EMNLP 2023. [HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf)
+- Chandan Singh, Armin Askari, Rich Caruana, Jianfeng Gao. Augmenting interpretable models with large language models during training. Nature Communications 14, 7913. [Nature Communications](https://www.nature.com/articles/s41467-023-43713-1) · [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf)
+- Sichao Xiong, Yigit Ihlamur, Fuat Alican, Aaron Ontoyin Yin. GPTree: Towards Explainable Decision-Making via LLM-powered Decision Trees. arXiv:2411.08257. [HTML](https://arxiv.org/html/2411.08257v1) · [PDF](https://arxiv.org/pdf/2411.08257v1)
+- Vincent Grari, Tim Arni, Thibault Laugel, Sylvain Lamprier, James Zou, Marcin Detyniecki. ACT: Agentic Classification Tree. arXiv:2509.26433. [HTML](https://arxiv.org/html/2509.26433v4) · [PDF](https://arxiv.org/pdf/2509.26433v4)

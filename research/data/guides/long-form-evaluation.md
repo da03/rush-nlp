@@ -59,6 +59,6 @@ Report word-level and structural measurements separately. The original paper and
 
 ## References
 
-- Yuntian Deng, Volodymyr Kuleshov, Alexander M. Rush. Model Criticism for Long-Form Text Generation. EMNLP 2022. https://aclanthology.org/2022.emnlp-main.815/
-- Jian Guan, Zhexin Zhang, Zhuoer Feng, Zitao Liu, Wenbiao Ding, Xiaoxi Mao, Changjie Fan, Minlie Huang. OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics. ACL-IJCNLP 2021. https://aclanthology.org/2021.acl-long.500/
-- Dingyi Yang, Qin Jin. What Makes a Good Story and How Can We Measure It? A Comprehensive Survey of Story Evaluation. arXiv. https://arxiv.org/abs/2408.14622
+- Yuntian Deng, Volodymyr Kuleshov, Alexander M. Rush. Model Criticism for Long-Form Text Generation. EMNLP 2022. [ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf)
+- Jian Guan, Zhexin Zhang, Zhuoer Feng, Zitao Liu, Wenbiao Ding, Xiaoxi Mao, Changjie Fan, Minlie Huang. OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics. ACL-IJCNLP 2021. [ACL Anthology](https://aclanthology.org/2021.acl-long.500/) · [PDF](https://aclanthology.org/2021.acl-long.500.pdf)
+- Dingyi Yang, Qin Jin. What Makes a Good Story and How Can We Measure It? A Comprehensive Survey of Story Evaluation. arXiv. [arXiv](https://arxiv.org/abs/2408.14622) · [PDF](https://arxiv.org/pdf/2408.14622)

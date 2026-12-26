@@ -6,7 +6,7 @@ Aug-Tree 使用语言模型生成的扩展内容，为树的划分构造可解�
 
 与 Tree Prompting 遍历树时调用语言模型的方式不同，它在训练阶段完成特征扩展。
 
-[论文原文](https://www.nature.com/articles/s41467-023-43713-1)
+[Nature Communications](https://www.nature.com/articles/s41467-023-43713-1) · [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf)
 
 ## 引用
 

@@ -18,7 +18,7 @@ Tree Prompting (EMNLP 2023) learns a decision tree of prompts for text classific
 
 Original prompt-based decision-tree method: task adaptation changes the tree and prompts while keeping the language model fixed.
 
-[Paper](https://arxiv.org/html/2310.14034v1) · [Record and citation](https://yuntiandeng.com/research/papers/tree-prompting/)
+[HTML](https://arxiv.org/html/2310.14034v1) · [PDF](https://aclanthology.org/2023.emnlp-main.384.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/tree-prompting/)
 
 ### Augmenting interpretable models with large language models during training
 
@@ -28,7 +28,7 @@ Aug-Tree uses language-model-generated expansions to construct interpretable tex
 
 Contrasts training-time feature expansion with Tree Prompting’s language-model calls while traversing a tree.
 
-[Paper](https://www.nature.com/articles/s41467-023-43713-1) · [Record and citation](https://yuntiandeng.com/research/papers/aug-tree/)
+[Nature Communications](https://www.nature.com/articles/s41467-023-43713-1) · [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/aug-tree/)
 
 ### GPTree: Towards Explainable Decision-Making via LLM-powered Decision Trees
 
@@ -38,7 +38,7 @@ Builds decision trees with LLM-assisted splits and incorporates expert feedback 
 
 A later LLM decision-tree system with expert interaction and several split types.
 
-[Paper](https://arxiv.org/html/2411.08257v1) · [Record and citation](https://yuntiandeng.com/research/papers/gptree/)
+[HTML](https://arxiv.org/html/2411.08257v1) · [PDF](https://arxiv.org/pdf/2411.08257v1) · [Record and citation](https://yuntiandeng.com/research/papers/gptree/)
 
 ### ACT: Agentic Classification Tree
 
@@ -48,7 +48,7 @@ Learns classification trees of natural-language binary questions through impurit
 
 A later agentic formulation of learning question-based decision trees, combining question optimization with tree construction.
 
-[Paper](https://arxiv.org/html/2509.26433v4) · [Record and citation](https://yuntiandeng.com/research/papers/act/)
+[HTML](https://arxiv.org/html/2509.26433v4) · [PDF](https://arxiv.org/pdf/2509.26433v4) · [Record and citation](https://yuntiandeng.com/research/papers/act/)
 
 ### Residual Energy-Based Models for Text Generation
 
@@ -58,7 +58,7 @@ Combines a fixed autoregressive language model with a learned sequence-level ene
 
 Original text-generation and evaluation framework connecting sequence-level residual energies to modern energy-corrected diffusion decoding.
 
-[Paper](https://arxiv.org/html/2004.11714v1) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm/)
+[HTML](https://arxiv.org/html/2004.11714v1) · [PDF](https://arxiv.org/pdf/2004.11714) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm/)
 
 ### Residual Energy-Based Models for Text
 
@@ -68,7 +68,7 @@ Studies statistical discrimination of human and model text and incorporates lear
 
 Extended treatment of the discriminator-to-generator connection and residual energy modeling.
 
-[Paper](https://www.jmlr.org/papers/v22/20-326.html) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm-jmlr/)
+[JMLR](https://www.jmlr.org/papers/v22/20-326.html) · [PDF](https://www.jmlr.org/papers/volume22/20-326/20-326.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/residual-ebm-jmlr/)
 
 ### Energy-Based Diffusion Language Models for Text Generation
 
@@ -78,7 +78,7 @@ Adds a full-sequence residual energy to each diffusion denoising distribution, w
 
 Directly cites Deng et al. (2020), carrying residual correction and partition estimation into diffusion language modeling.
 
-[Paper](https://arxiv.org/html/2410.21357v4) · [Record and citation](https://yuntiandeng.com/research/papers/edlm/)
+[HTML](https://arxiv.org/html/2410.21357v4) · [PDF](https://arxiv.org/pdf/2410.21357v4) · [Record and citation](https://yuntiandeng.com/research/papers/edlm/)
 
 ### Unified Energy for Invariant and Independent Decoding in Diffusion Language Models
 
@@ -88,7 +88,7 @@ Combines energy corrections for dependency and invariance in diffusion decoding.
 
 Extends the contemporary energy-corrected diffusion direction with a unified treatment of decoding errors.
 
-[Paper](https://arxiv.org/html/2606.09159v1) · [Record and citation](https://yuntiandeng.com/research/papers/unified-energy/)
+[HTML](https://arxiv.org/html/2606.09159v1) · [PDF](https://arxiv.org/pdf/2606.09159v1) · [Record and citation](https://yuntiandeng.com/research/papers/unified-energy/)
 
 ### Learning Neural Trans-Dimensional Random Field Language Models with Noise-Contrastive Estimation
 
@@ -98,7 +98,7 @@ Uses an exponentially tilted reference distribution and noise-contrastive estima
 
 Earlier residual formulation and NCE training explicitly discussed in the 2020 paper; its evaluation centers on speech-recognition rescoring.
 
-[Paper](https://arxiv.org/abs/1710.10739) · [Record and citation](https://yuntiandeng.com/research/papers/neural-trf-nce/)
+[arXiv](https://arxiv.org/abs/1710.10739) · [PDF](https://arxiv.org/pdf/1710.10739) · [Record and citation](https://yuntiandeng.com/research/papers/neural-trf-nce/)
 
 ### Cascaded Text Generation with Markov Transformers
 
@@ -108,7 +108,7 @@ Higher-order CRF cascades for parallel text generation, parameterized by one Mar
 
 Increasing output dependence with tractable structured inference connects to joint modeling inside diffusion decoding.
 
-[Paper](https://arxiv.org/abs/2006.01112) · [Record and citation](https://yuntiandeng.com/research/papers/cascaded2020/)
+[arXiv](https://arxiv.org/abs/2006.01112) · [PDF](https://papers.nips.cc/paper/2020/file/01a0683665f38d8e5e567b3b15ca98bf-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/cascaded2020/)
 
 ### Sequence-to-Lattice Models for Fast Translation
 
@@ -118,7 +118,7 @@ Candidate lookup, parallel conditional edge scoring, and exact Viterbi decoding 
 
 Its candidate–edge–path architecture connects to coherent parallel drafting; its objective and inference differ from speculative prefix selection.
 
-[Paper](https://aclanthology.org/2021.findings-emnlp.318/) · [Record and citation](https://yuntiandeng.com/research/papers/lattice2021/)
+[ACL Anthology](https://aclanthology.org/2021.findings-emnlp.318/) · [PDF](https://aclanthology.org/2021.findings-emnlp.318.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/lattice2021/)
 
 ### Fast Structured Decoding for Sequence Models
 
@@ -128,7 +128,7 @@ Adds approximate first-order CRF inference and dynamic transitions to non-autore
 
 A first-order structured-decoding reference; Cascaded Text Generation develops higher-order cascades and shared Markov Transformer potentials.
 
-[Paper](https://proceedings.neurips.cc/paper_files/paper/2019/hash/74563ba21a90da13dacf2a73e3ddefa7-Abstract.html) · [Record and citation](https://yuntiandeng.com/research/papers/sun2019/)
+[NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2019/hash/74563ba21a90da13dacf2a73e3ddefa7-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2019/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/sun2019/)
 
 ### Breaking the Factorization Barrier in Diffusion Language Models
 
@@ -138,7 +138,7 @@ CoDD composes factorized diffusion predictions with a tractable probabilistic-ci
 
 Shares structured generation’s separation of parallel neural scoring from joint probabilistic inference.
 
-[Paper](https://proceedings.mlr.press/v306/li26fd.html) · [Record and citation](https://yuntiandeng.com/research/papers/codd2026/)
+[PMLR](https://proceedings.mlr.press/v306/li26fd.html) · [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26fd/li26fd.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/codd2026/)
 
 ### DA-DLM: Explicitly Modeling Token Dependencies in Diffusion Language Models
 
@@ -148,7 +148,7 @@ Adapts directed-acyclic dependency modeling to iterative diffusion using positio
 
 A direct transfer of structured output modeling from non-autoregressive translation to diffusion denoising.
 
-[Paper](https://aclanthology.org/2026.emnlp-main.2094/) · [Record and citation](https://yuntiandeng.com/research/papers/dadlm2026/)
+[ACL Anthology](https://aclanthology.org/2026.emnlp-main.2094/) · [PDF](https://aclanthology.org/2026.emnlp-main.2094.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/dadlm2026/)
 
 ### LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding
 
@@ -158,7 +158,7 @@ Scores adjacent compatibility among top-K parallel draft candidates and selects 
 
 Uses the candidate–edge–path pattern with local training and inference tailored to speculative prefix acceptance.
 
-[Paper](https://arxiv.org/abs/2608.20530) · [Record and citation](https://yuntiandeng.com/research/papers/lilicorr2026/)
+[arXiv](https://arxiv.org/abs/2608.20530) · [PDF](https://arxiv.org/pdf/2608.20530) · [Record and citation](https://yuntiandeng.com/research/papers/lilicorr2026/)
 
 ### DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding
 
@@ -168,7 +168,7 @@ Uses diffusion drafting, Causal-consistency Path Search over token lattices, and
 
 Connects candidate-lattice path selection to autoregressive verification of parallel diffusion proposals.
 
-[Paper](https://aclanthology.org/2026.findings-acl.1048/) · [Record and citation](https://yuntiandeng.com/research/papers/diffuspec2026/)
+[ACL Anthology](https://aclanthology.org/2026.findings-acl.1048/) · [PDF](https://aclanthology.org/2026.findings-acl.1048.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/diffuspec2026/)
 
 ### Latent Alignment and Variational Attention
 
@@ -178,7 +178,7 @@ Models alignment as a latent variable and learns approximate posterior inference
 
 A general framework for distributions over attention, beyond a deterministic attention vector.
 
-[Paper](https://arxiv.org/abs/1807.03756) · [Record and citation](https://yuntiandeng.com/research/papers/latentattention2018/)
+[arXiv](https://arxiv.org/abs/1807.03756) · [PDF](https://proceedings.neurips.cc/paper/2018/file/b691334ccf10d4ab144d672f7783c8a3-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/latentattention2018/)
 
 ### Show, Attend and Tell: Neural Image Caption Generation with Visual Attention
 
@@ -188,7 +188,7 @@ Introduces deterministic soft and stochastic hard visual attention for image cap
 
 An early stochastic-attention reference for the distinction between expected features and sampled selection.
 
-[Paper](https://proceedings.mlr.press/v37/xuc15.html) · [Record and citation](https://yuntiandeng.com/research/papers/showattendtell2015/)
+[PMLR](https://proceedings.mlr.press/v37/xuc15.html) · [PDF](https://proceedings.mlr.press/v37/xuc15.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/showattendtell2015/)
 
 ### Structured Attention Networks
 
@@ -198,7 +198,7 @@ Uses differentiable graphical-model inference to attend over subsequences and sy
 
 Models structured selections and computes expected annotations; full prediction marginalization is a separate operation.
 
-[Paper](https://arxiv.org/abs/1702.00887) · [Record and citation](https://yuntiandeng.com/research/papers/structuredattention2017/)
+[arXiv](https://arxiv.org/abs/1702.00887) · [PDF](https://arxiv.org/pdf/1702.00887) · [Record and citation](https://yuntiandeng.com/research/papers/structuredattention2017/)
 
 ### Variational Attention for Sequence-to-Sequence Models
 
@@ -208,7 +208,7 @@ Treats attention context vectors as Gaussian latent variables in a variational e
 
 Clarifies that the term variational attention also names a different random object: the context vector.
 
-[Paper](https://aclanthology.org/C18-1142/) · [Record and citation](https://yuntiandeng.com/research/papers/bahuleyan2018/)
+[ACL Anthology](https://aclanthology.org/C18-1142/) · [PDF](https://aclanthology.org/C18-1142.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/bahuleyan2018/)
 
 ### Bayesian Attention Modules
 
@@ -218,7 +218,7 @@ Builds distributions over attention weights from normalized reparameterizable va
 
 Extends probabilistic attention to modular stochastic weights with data-dependent priors.
 
-[Paper](https://arxiv.org/abs/2010.10604) · [Record and citation](https://yuntiandeng.com/research/papers/bayesianattention2020/)
+[arXiv](https://arxiv.org/abs/2010.10604) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2020/file/bcff3f632fd16ff099a49c2f0932b47a-Paper.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/bayesianattention2020/)
 
 ### Model Criticism for Long-Form Text Generation
 
@@ -228,7 +228,7 @@ A framework for evaluating high-level text structure by comparing real and gener
 
 The original framework for diagnosing structural distributions in generated text, separate from word-level fluency.
 
-[Paper](https://aclanthology.org/2022.emnlp-main.815/) · [Record and citation](https://yuntiandeng.com/research/papers/model-criticism/)
+[ACL Anthology](https://aclanthology.org/2022.emnlp-main.815/) · [PDF](https://aclanthology.org/2022.emnlp-main.815.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/model-criticism/)
 
 ### OpenMEVA: A Benchmark for Evaluating Open-ended Story Generation Metrics
 
@@ -238,7 +238,7 @@ A benchmark for testing automatic story metrics, including human correlation, ge
 
 Tests whether an evaluator detects known story defects; complements latent-space criticism of a generator’s output distribution.
 
-[Paper](https://aclanthology.org/2021.acl-long.500/) · [Record and citation](https://yuntiandeng.com/research/papers/openmeva/)
+[ACL Anthology](https://aclanthology.org/2021.acl-long.500/) · [PDF](https://aclanthology.org/2021.acl-long.500.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/openmeva/)
 
 ### What Makes a Good Story and How Can We Measure It? A Comprehensive Survey of Story Evaluation
 
@@ -248,7 +248,7 @@ A survey of story-quality criteria, human evaluation, automatic metrics, and eva
 
 Places structural criticism within the broader evaluation of coherence, character development, and narrative quality.
 
-[Paper](https://arxiv.org/abs/2408.14622) · [Record and citation](https://yuntiandeng.com/research/papers/story-evaluation-survey/)
+[arXiv](https://arxiv.org/abs/2408.14622) · [PDF](https://arxiv.org/pdf/2408.14622) · [Record and citation](https://yuntiandeng.com/research/papers/story-evaluation-survey/)
 
 ### Markup-to-Image Diffusion Models with Scheduled Sampling
 
@@ -258,7 +258,7 @@ Learns to render LaTeX, HTML table layouts, LilyPond music notation, and SMILES 
 
 The original diffusion-based markup-to-image method and four-domain rendering benchmark.
 
-[Paper](https://arxiv.org/abs/2210.05147) · [Record and citation](https://yuntiandeng.com/research/papers/markup-diffusion/)
+[arXiv](https://arxiv.org/abs/2210.05147) · [PDF](https://arxiv.org/pdf/2210.05147) · [Record and citation](https://yuntiandeng.com/research/papers/markup-diffusion/)
 
 ### Contrast-augmented Diffusion Model with Fine-grained Sequence Alignment for Markup-to-Image Generation
 
@@ -268,7 +268,7 @@ FSA-CDM combines fine-grained cross-modal sequence alignment, contextual modelin
 
 A subsequent markup-to-image method that builds on the task and four datasets introduced by Deng, Kojima, and Rush, addressing alignment and contrastive feedback.
 
-[Paper](https://arxiv.org/abs/2308.01147) · [Record and citation](https://yuntiandeng.com/research/papers/fsa-cdm/)
+[arXiv](https://arxiv.org/abs/2308.01147) · [PDF](https://arxiv.org/pdf/2308.01147) · [Record and citation](https://yuntiandeng.com/research/papers/fsa-cdm/)
 
 ### Input Perturbation Reduces Exposure Bias in Diffusion Models
 
@@ -278,7 +278,7 @@ Studies accumulated sampling errors in diffusion models and trains with perturbe
 
 Addresses the same training–sampling mismatch with synthetic input perturbations; scheduled sampling trains on model-generated states.
 
-[Paper](https://proceedings.mlr.press/v202/ning23a.html) · [Record and citation](https://yuntiandeng.com/research/papers/diffusion-input-perturbation/)
+[PMLR](https://proceedings.mlr.press/v202/ning23a.html) · [PDF](https://proceedings.mlr.press/v202/ning23a/ning23a.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/diffusion-input-perturbation/)
 
 ### Interactive Training: Feedback-Driven Neural Network Optimization
 
@@ -288,7 +288,7 @@ An open-source framework in which humans and AI agents intervene in ongoing neur
 
 The original Interactive Training system connects live monitoring with feedback-driven control of a running training process.
 
-[Paper](https://aclanthology.org/2025.emnlp-demos.65/) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2025/)
+[ACL Anthology](https://aclanthology.org/2025.emnlp-demos.65/) · [PDF](https://aclanthology.org/2025.emnlp-demos.65.pdf) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2025/)
 
 ### Interactive Training 2: Auditable Control Plane for Live Model Training
 
@@ -298,7 +298,7 @@ A reusable protocol with typed settings, structured actions, application-selecte
 
 Extends the 2025 framework from a Trainer-specific command interface to a common control protocol across training workflows.
 
-[Paper](https://arxiv.org/abs/2607.18314) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2026/)
+[arXiv](https://arxiv.org/abs/2607.18314) · [PDF](https://arxiv.org/pdf/2607.18314) · [Record and citation](https://yuntiandeng.com/research/papers/interactive-training-2026/)
 
 ### LiveTune: Dynamic Parameter Tuning for Feedback-Driven Optimization
 
@@ -308,7 +308,7 @@ LiveVariables expose optimization parameters through designated system ports for
 
 An earlier system for live optimization-parameter adjustment; Interactive Training connects human and agent commands to training, and v2 supplies a shared control protocol.
 
-[Paper](https://arxiv.org/abs/2311.17279) · [Record and citation](https://yuntiandeng.com/research/papers/livetune/)
+[arXiv](https://arxiv.org/abs/2311.17279) · [PDF](https://arxiv.org/pdf/2311.17279) · [Record and citation](https://yuntiandeng.com/research/papers/livetune/)
 
 ### AI Training Manager: Bounded Closed-Loop Control of Adaptive Training Recipes
 
@@ -318,4 +318,4 @@ An asynchronous LLM supervisor observes training telemetry and proposes constrai
 
 Studies an automated controller over active training, complementing Interactive Training’s reusable infrastructure for human and automated controllers.
 
-[Paper](https://arxiv.org/abs/2606.29871) · [Record and citation](https://yuntiandeng.com/research/papers/ai-training-manager/)
+[arXiv](https://arxiv.org/abs/2606.29871) · [PDF](https://arxiv.org/pdf/2606.29871) · [Record and citation](https://yuntiandeng.com/research/papers/ai-training-manager/)

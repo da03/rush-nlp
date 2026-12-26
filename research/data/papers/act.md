@@ -6,7 +6,7 @@ Learns classification trees of natural-language binary questions through impurit
 
 A later agentic formulation of learning question-based decision trees, combining question optimization with tree construction.
 
-[Original paper](https://arxiv.org/html/2509.26433v4)
+[HTML](https://arxiv.org/html/2509.26433v4) · [PDF](https://arxiv.org/pdf/2509.26433v4)
 
 ## Citation
 

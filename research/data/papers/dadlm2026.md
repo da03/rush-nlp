@@ -6,7 +6,7 @@ Adapts directed-acyclic dependency modeling to iterative diffusion using positio
 
 A direct transfer of structured output modeling from non-autoregressive translation to diffusion denoising.
 
-[Original paper](https://aclanthology.org/2026.emnlp-main.2094/)
+[ACL Anthology](https://aclanthology.org/2026.emnlp-main.2094/) · [PDF](https://aclanthology.org/2026.emnlp-main.2094.pdf)
 
 ## Citation
 

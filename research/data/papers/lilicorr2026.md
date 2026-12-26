@@ -6,7 +6,7 @@ Scores adjacent compatibility among top-K parallel draft candidates and selects 
 
 Uses the candidate–edge–path pattern with local training and inference tailored to speculative prefix acceptance.
 
-[Original paper](https://arxiv.org/abs/2608.20530)
+[arXiv](https://arxiv.org/abs/2608.20530) · [PDF](https://arxiv.org/pdf/2608.20530)
 
 ## Citation
 

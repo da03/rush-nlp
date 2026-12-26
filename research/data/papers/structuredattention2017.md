@@ -6,7 +6,7 @@ Uses differentiable graphical-model inference to attend over subsequences and sy
 
 Models structured selections and computes expected annotations; full prediction marginalization is a separate operation.
 
-[Original paper](https://arxiv.org/abs/1702.00887)
+[arXiv](https://arxiv.org/abs/1702.00887) · [PDF](https://arxiv.org/pdf/1702.00887)
 
 ## Citation
 

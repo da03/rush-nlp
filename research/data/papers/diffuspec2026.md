@@ -6,7 +6,7 @@ Uses diffusion drafting, Causal-consistency Path Search over token lattices, and
 
 Connects candidate-lattice path selection to autoregressive verification of parallel diffusion proposals.
 
-[Original paper](https://aclanthology.org/2026.findings-acl.1048/)
+[ACL Anthology](https://aclanthology.org/2026.findings-acl.1048/) · [PDF](https://aclanthology.org/2026.findings-acl.1048.pdf)
 
 ## Citation
 

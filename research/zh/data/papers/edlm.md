@@ -6,7 +6,7 @@ Minkai Xu, Tomas Geffner, Karsten Kreis, Weili Nie, Yilun Xu, Jure Leskovec, Ste
 
 直接引用 Deng 等人（2020），将残差修正与配分函数估计用于扩散语言建模。
 
-[论文原文](https://arxiv.org/html/2410.21357v4)
+[HTML](https://arxiv.org/html/2410.21357v4) · [PDF](https://arxiv.org/pdf/2410.21357v4)
 
 ## 引用
 

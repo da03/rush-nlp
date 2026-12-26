@@ -6,7 +6,7 @@ FSA-CDM combines fine-grained cross-modal sequence alignment, contextual modelin
 
 A subsequent markup-to-image method that builds on the task and four datasets introduced by Deng, Kojima, and Rush, addressing alignment and contrastive feedback.
 
-[Original paper](https://arxiv.org/abs/2308.01147)
+[arXiv](https://arxiv.org/abs/2308.01147) · [PDF](https://arxiv.org/pdf/2308.01147)
 
 ## Citation
 

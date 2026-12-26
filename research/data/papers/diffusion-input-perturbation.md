@@ -6,7 +6,7 @@ Studies accumulated sampling errors in diffusion models and trains with perturbe
 
 Addresses the same training–sampling mismatch with synthetic input perturbations; scheduled sampling trains on model-generated states.
 
-[Original paper](https://proceedings.mlr.press/v202/ning23a.html)
+[PMLR](https://proceedings.mlr.press/v202/ning23a.html) · [PDF](https://proceedings.mlr.press/v202/ning23a/ning23a.pdf)
 
 ## Citation
 

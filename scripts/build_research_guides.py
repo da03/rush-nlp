@@ -182,7 +182,7 @@ def markdown_guide(g):
         text+='\n'
     text+='## References\n\n'
     for pid in g['reading_order']:
-        p=PP[pid];text+='- '+authors(p)+'. '+p['title']+'. '+p['venue']+'. '+p['paper_url']+'\n'
+        p=PP[pid];text+='- '+authors(p)+'. '+p['title']+'. '+p['venue']+'. '+markdown_paper_links(p)+'\n'
     return text
 
 def build_guide(g):
@@ -212,6 +212,12 @@ def paper_button_label(p):
         'proceedings.neurips.cc': 'NeurIPS',
         'jmlr.org': 'JMLR',
     }.get(host, host)
+
+def markdown_paper_links(p):
+    links = [f"[{paper_button_label(p)}]({p['paper_url']})"]
+    if p.get('pdf_url'):
+        links.append(f"[PDF]({p['pdf_url']})")
+    return ' · '.join(links)
 
 def bibliography_buttons(p):
     links = [(p['paper_url'], paper_button_label(p) + ' ↗')]
@@ -247,7 +253,7 @@ def build_paper(p):
     emit('data/papers/'+p['id']+'.bib',bibtex(p))
     paper_md='# '+p['title']+'\n\n'+authors(p)+'. '+p['venue']+' ('+str(p['year'])+').\n\n'+plain(p['summary'])+'\n\n'+plain(p.get('connection',''))+'\n\n'
     if p.get('abstract'):paper_md+='## Abstract\n\n'+p['abstract']+'\n\n'
-    paper_md+='[Original paper]('+p['paper_url']+')\n\n## Citation\n\n```bibtex\n'+bibtex(p)+'```\n'
+    paper_md+=markdown_paper_links(p)+'\n\n## Citation\n\n```bibtex\n'+bibtex(p)+'```\n'
     emit('data/papers/'+p['id']+'.md',paper_md)
 
 def build_index():
@@ -274,7 +280,7 @@ def build_exports():
     md='# Research notes: language models and structured learning\n\n'
     for g in GUIDES:md+='- ['+g['title']+']('+BASE+guide_url(g)+') — '+g['description']+'\n'
     md+='\n## Papers\n\n'
-    for p in PAPERS:md+='### '+p['title']+'\n\n'+authors(p)+'. '+p['venue']+'.\n\n'+plain(p['summary'])+'\n\n'+plain(p.get('connection',''))+'\n\n[Paper]('+p['paper_url']+') · [Record and citation]('+BASE+paper_url(p)+')\n\n'
+    for p in PAPERS:md+='### '+p['title']+'\n\n'+authors(p)+'. '+p['venue']+'.\n\n'+plain(p['summary'])+'\n\n'+plain(p.get('connection',''))+'\n\n'+markdown_paper_links(p)+' · [Record and citation]('+BASE+paper_url(p)+')\n\n'
     emit('data/reading-list.md',md)
     emit('llms.txt','# Research notes: language models and structured learning\n\n> Methods, original papers, current connections, and citations.\n\n'+''.join('- ['+g['title']+']('+BASE+guide_url(g)+'): '+g['description']+'\n' for g in GUIDES)+'\n- [Annotated bibliography]('+url('data/reading-list.md')+')\n- [Bibliography JSON]('+url('data/papers.json')+')\n- [URL directory]('+url('data/navigation.json')+')\n')
     navigation={'title':'Research notes','updated':PAGE_DATES['data/'],'home':url(''),'bibliography':url('papers/'),'downloads':url('data/'),'guides':[{'title':g['title'],'url':BASE+guide_url(g),'markdown':url('data/guides/'+g['id']+'.md'),'original_papers':g['original_papers']} for g in GUIDES],'papers':[{'id':p['id'],'title':p['title'],'record':BASE+paper_url(p),'source':p['paper_url'],'json':url('data/papers/'+p['id']+'.json'),'bibtex':url('data/papers/'+p['id']+'.bib'),'csl':url('data/papers/'+p['id']+'.csl.json')} for p in PAPERS]}

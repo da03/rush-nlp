@@ -6,7 +6,7 @@ Anjali Rao, Nikhil Kamalkumar Advani. arXiv (2026).
 
 研究对正在进行的训练实施自动控制，与 Interactive Training 为人和自动化控制器提供的可复用基础设施互补。
 
-[论文原文](https://arxiv.org/abs/2606.29871)
+[arXiv](https://arxiv.org/abs/2606.29871) · [PDF](https://arxiv.org/pdf/2606.29871)
 
 ## 引用
 

@@ -6,7 +6,7 @@ Jian Guan, Zhexin Zhang, Zhuoer Feng, Zitao Liu, Wenbiao Ding, Xiaoxi Mao, Chang
 
 检验评估器能否发现已知的故事缺陷，与在潜在空间中诊断生成器输出分布的方法互补。
 
-[论文原文](https://aclanthology.org/2021.acl-long.500/)
+[ACL Anthology](https://aclanthology.org/2021.acl-long.500/) · [PDF](https://aclanthology.org/2021.acl-long.500.pdf)
 
 ## 引用
 

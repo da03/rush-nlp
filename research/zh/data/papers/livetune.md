@@ -6,7 +6,7 @@ LiveVariables 通过指定的系统端口开放优化参数，支持在不重启
 
 更早的实时优化参数调节系统；Interactive Training 将人和智能体的命令接入训练，第二版提供共用的控制协议。
 
-[论文原文](https://arxiv.org/abs/2311.17279)
+[arXiv](https://arxiv.org/abs/2311.17279) · [PDF](https://arxiv.org/pdf/2311.17279)
 
 ## 引用
 

@@ -6,7 +6,7 @@ Vincent Grari, Tim Arni, Thibault Laugel, Sylvain Lamprier, James Zou, Marcin De
 
 后续以智能体方式学习问题决策树的工作，将问题优化与树结构学习结合。
 
-[论文原文](https://arxiv.org/html/2509.26433v4)
+[HTML](https://arxiv.org/html/2509.26433v4) · [PDF](https://arxiv.org/pdf/2509.26433v4)
 
 ## 引用
 

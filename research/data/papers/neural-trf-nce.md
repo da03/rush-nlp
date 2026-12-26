@@ -6,7 +6,7 @@ Uses an exponentially tilted reference distribution and noise-contrastive estima
 
 Earlier residual formulation and NCE training explicitly discussed in the 2020 paper; its evaluation centers on speech-recognition rescoring.
 
-[Original paper](https://arxiv.org/abs/1710.10739)
+[arXiv](https://arxiv.org/abs/1710.10739) · [PDF](https://arxiv.org/pdf/1710.10739)
 
 ## Citation
 

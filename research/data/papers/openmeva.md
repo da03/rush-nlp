@@ -6,7 +6,7 @@ A benchmark for testing automatic story metrics, including human correlation, ge
 
 Tests whether an evaluator detects known story defects; complements latent-space criticism of a generator’s output distribution.
 
-[Original paper](https://aclanthology.org/2021.acl-long.500/)
+[ACL Anthology](https://aclanthology.org/2021.acl-long.500/) · [PDF](https://aclanthology.org/2021.acl-long.500.pdf)
 
 ## Citation
 

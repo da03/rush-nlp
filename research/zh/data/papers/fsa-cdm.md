@@ -6,7 +6,7 @@ FSA-CDM 将细粒度跨模态序列对齐、上下文建模和对比增强的扩
 
 这项后续工作沿用 Deng、Kojima 和 Rush 提出的任务与四个数据集，研究对齐与对比反馈。
 
-[论文原文](https://arxiv.org/abs/2308.01147)
+[arXiv](https://arxiv.org/abs/2308.01147) · [PDF](https://arxiv.org/pdf/2308.01147)
 
 ## 引用
 

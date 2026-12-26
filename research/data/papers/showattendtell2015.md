@@ -6,7 +6,7 @@ Introduces deterministic soft and stochastic hard visual attention for image cap
 
 An early stochastic-attention reference for the distinction between expected features and sampled selection.
 
-[Original paper](https://proceedings.mlr.press/v37/xuc15.html)
+[PMLR](https://proceedings.mlr.press/v37/xuc15.html) · [PDF](https://proceedings.mlr.press/v37/xuc15.pdf)
 
 ## Citation
 

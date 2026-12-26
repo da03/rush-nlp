@@ -6,7 +6,7 @@ A survey of story-quality criteria, human evaluation, automatic metrics, and eva
 
 Places structural criticism within the broader evaluation of coherence, character development, and narrative quality.
 
-[Original paper](https://arxiv.org/abs/2408.14622)
+[arXiv](https://arxiv.org/abs/2408.14622) · [PDF](https://arxiv.org/pdf/2408.14622)
 
 ## Citation
 

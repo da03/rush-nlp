@@ -6,7 +6,7 @@ Aug-Tree uses language-model-generated expansions to construct interpretable tex
 
 Contrasts training-time feature expansion with Tree Prompting’s language-model calls while traversing a tree.
 
-[Original paper](https://www.nature.com/articles/s41467-023-43713-1)
+[Nature Communications](https://www.nature.com/articles/s41467-023-43713-1) · [PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10689442.1/PMC10689442.1.pdf)
 
 ## Citation
 

@@ -6,7 +6,7 @@ Sichao Xiong, Yigit Ihlamur, Fuat Alican, Aaron Ontoyin Yin. arXiv:2411.08257 (2
 
 后续的大语言模型决策树系统，支持专家交互及多种划分类型。
 
-[论文原文](https://arxiv.org/html/2411.08257v1)
+[HTML](https://arxiv.org/html/2411.08257v1) · [PDF](https://arxiv.org/pdf/2411.08257v1)
 
 ## 引用
 

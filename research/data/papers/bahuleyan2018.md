@@ -6,7 +6,7 @@ Treats attention context vectors as Gaussian latent variables in a variational e
 
 Clarifies that the term variational attention also names a different random object: the context vector.
 
-[Original paper](https://aclanthology.org/C18-1142/)
+[ACL Anthology](https://aclanthology.org/C18-1142/) · [PDF](https://aclanthology.org/C18-1142.pdf)
 
 ## Citation
 

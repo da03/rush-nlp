@@ -6,7 +6,7 @@ Guanghao Li, Zhihui Fu, Min Fang, Qibin Zhao, Ming Tang, Chun Yuan, Jun Wang. Fi
 
 把候选格路径选择与对并行扩散提议的自回归验证相连接。
 
-[论文原文](https://aclanthology.org/2026.findings-acl.1048/)
+[ACL Anthology](https://aclanthology.org/2026.findings-acl.1048/) · [PDF](https://aclanthology.org/2026.findings-acl.1048.pdf)
 
 ## 引用
 

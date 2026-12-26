@@ -6,7 +6,7 @@ Matan Rusanovsky, Yoav Miron, Roy Uziel, Omer Belhasin, Hao Guo, Ran Zilberstein
 
 采用“候选—边—路径”结构，并使用针对投机解码前缀接受目标的局部训练与推断。
 
-[论文原文](https://arxiv.org/abs/2608.20530)
+[arXiv](https://arxiv.org/abs/2608.20530) · [PDF](https://arxiv.org/pdf/2608.20530)
 
 ## 引用
 

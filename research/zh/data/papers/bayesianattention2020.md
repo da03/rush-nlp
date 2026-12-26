@@ -6,7 +6,7 @@ Xinjie Fan, Shujian Zhang, Bo Chen, Mingyuan Zhou. NeurIPS 2020 (2020).
 
 把概率注意力发展为带有数据依赖先验的模块化随机权重。
 
-[论文原文](https://arxiv.org/abs/2010.10604)
+[arXiv](https://arxiv.org/abs/2010.10604) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2020/file/bcff3f632fd16ff099a49c2f0932b47a-Paper.pdf)
 
 ## 引用
 

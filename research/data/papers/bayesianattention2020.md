@@ -6,7 +6,7 @@ Builds distributions over attention weights from normalized reparameterizable va
 
 Extends probabilistic attention to modular stochastic weights with data-dependent priors.
 
-[Original paper](https://arxiv.org/abs/2010.10604)
+[arXiv](https://arxiv.org/abs/2010.10604) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2020/file/bcff3f632fd16ff099a49c2f0932b47a-Paper.pdf)
 
 ## Citation
 

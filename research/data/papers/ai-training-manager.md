@@ -6,7 +6,7 @@ An asynchronous LLM supervisor observes training telemetry and proposes constrai
 
 Studies an automated controller over active training, complementing Interactive Training’s reusable infrastructure for human and automated controllers.
 
-[Original paper](https://arxiv.org/abs/2606.29871)
+[arXiv](https://arxiv.org/abs/2606.29871) · [PDF](https://arxiv.org/pdf/2606.29871)
 
 ## Citation
 

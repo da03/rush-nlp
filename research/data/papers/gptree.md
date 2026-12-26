@@ -6,7 +6,7 @@ Builds decision trees with LLM-assisted splits and incorporates expert feedback 
 
 A later LLM decision-tree system with expert interaction and several split types.
 
-[Original paper](https://arxiv.org/html/2411.08257v1)
+[HTML](https://arxiv.org/html/2411.08257v1) · [PDF](https://arxiv.org/pdf/2411.08257v1)
 
 ## Citation
 

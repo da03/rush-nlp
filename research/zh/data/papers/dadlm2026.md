@@ -6,7 +6,7 @@ Pengyu Ji, Zichen Zhang, Xiang Hu, Kewei Tu. EMNLP 2026 (2026).
 
 把非自回归翻译中的结构化输出建模直接迁移到扩散去噪。
 
-[论文原文](https://aclanthology.org/2026.emnlp-main.2094/)
+[ACL Anthology](https://aclanthology.org/2026.emnlp-main.2094/) · [PDF](https://aclanthology.org/2026.emnlp-main.2094.pdf)
 
 ## 引用
 

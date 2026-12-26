@@ -6,7 +6,7 @@ Adds a full-sequence residual energy to each diffusion denoising distribution, w
 
 Directly cites Deng et al. (2020), carrying residual correction and partition estimation into diffusion language modeling.
 
-[Original paper](https://arxiv.org/html/2410.21357v4)
+[HTML](https://arxiv.org/html/2410.21357v4) · [PDF](https://arxiv.org/pdf/2410.21357v4)
 
 ## Citation
 

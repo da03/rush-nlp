@@ -6,7 +6,7 @@ Hareesh Bahuleyan, Lili Mou, Olga Vechtomova, Pascal Poupart. COLING 2018 (2018)
 
 说明“变分注意力”这一名称也用于另一个随机对象：上下文向量。
 
-[论文原文](https://aclanthology.org/C18-1142/)
+[ACL Anthology](https://aclanthology.org/C18-1142/) · [PDF](https://aclanthology.org/C18-1142.pdf)
 
 ## 引用
 

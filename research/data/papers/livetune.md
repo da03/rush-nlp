@@ -6,7 +6,7 @@ LiveVariables expose optimization parameters through designated system ports for
 
 An earlier system for live optimization-parameter adjustment; Interactive Training connects human and agent commands to training, and v2 supplies a shared control protocol.
 
-[Original paper](https://arxiv.org/abs/2311.17279)
+[arXiv](https://arxiv.org/abs/2311.17279) · [PDF](https://arxiv.org/pdf/2311.17279)
 
 ## Citation
 

@@ -6,7 +6,7 @@ Yuchen Yan, Minkai Xu, Zaiquan Yang, Yatao Bian. arXiv:2606.09159 (2026).
 
 通过统一处理解码误差，扩展当前采用能量修正的扩散研究方向。
 
-[论文原文](https://arxiv.org/html/2606.09159v1)
+[HTML](https://arxiv.org/html/2606.09159v1) · [PDF](https://arxiv.org/pdf/2606.09159v1)
 
 ## 引用
 

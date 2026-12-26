@@ -6,7 +6,7 @@ Kelvin Xu, Jimmy Lei Ba, Ryan Kiros, Kyunghyun Cho, Aaron Courville, Ruslan Sala
 
 随机注意力的早期参考工作，用于理解期望特征与采样选择之间的区别。
 
-[论文原文](https://proceedings.mlr.press/v37/xuc15.html)
+[PMLR](https://proceedings.mlr.press/v37/xuc15.html) · [PDF](https://proceedings.mlr.press/v37/xuc15.pdf)
 
 ## 引用
 
