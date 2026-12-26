@@ -33,7 +33,7 @@ explorer: true
       <p class="wc-authors">{% include wildchat/authors.html authors=paper.authors %}</p>
       <p>{{ paper.summary | escape }}</p>
       <p class="wc-muted">{{ paper.finding | escape }}</p>
-      <div class="wc-paper-links"><a href="{{ paper.paper_url }}">Paper ↗</a>{% if paper.code_url %}<a href="{{ paper.code_url }}">Code ↗</a>{% endif %}{% if paper.project_url %}<a href="{{ paper.project_url }}">Project ↗</a>{% endif %}<a href="/wildchat/papers/{{ paper.id }}/">Notes &amp; citation</a></div>
+      <div class="wc-paper-links"><a href="{{ paper.paper_url }}">Paper ↗</a>{% if paper.code_url %}<a href="{{ paper.code_url }}">Code ↗</a>{% endif %}{% if paper.project_url %}<a href="{{ paper.project_url }}">Project ↗</a>{% endif %}<a href="/wildchat/papers/{{ paper.id }}/#citation">Citation</a></div>
     </div>
   </article>{% endfor %}
   </div>
