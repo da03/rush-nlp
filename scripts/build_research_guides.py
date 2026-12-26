@@ -193,7 +193,7 @@ def build_guide(g):
     content+='<section id="reading-list"><h2>Papers & implementations</h2>'
     for pid in g['reading_order']:
         p=PP[pid]
-        content+='<article class="reading"><p class="kicker">'+e(p['venue'])+'</p><h3><a href="'+paper_url(p)+'">'+name(p)+'</a></h3><p class="authors">'+e(authors(p))+'</p><p>'+p['summary']+'</p><p>'+p.get('connection','')+'</p><div class="paper-links"><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'<a href="'+paper_url(p)+'#citation">Citation</a></div></article>'
+        content+='<article class="reading"><p class="kicker">'+e(p['venue'])+'</p><h3><a href="'+paper_url(p)+'">'+name(p)+'</a></h3><p class="authors">'+e(authors(p))+'</p><p>'+p['summary']+'</p><p>'+p.get('connection','')+'</p>'+bibliography_buttons(p)+'</article>'
     content+='</section><div class="related">'+''.join('<a href="'+guide_url(GP[i])+'">'+e(GP[i]['title'])+' →</a>' for i in g.get('related_guides',[]) if i in GP)+'</div>'
     emit(g['id']+'/index.html',layout(g['title'],g['description'],g['id']+'/',hero+'<div class="article-grid"><div class="prose">'+content+'</div>'+toc+'</div>'))
     emit('data/guides/'+g['id']+'.md',markdown_guide(g))
@@ -212,6 +212,16 @@ def paper_button_label(p):
         'proceedings.neurips.cc': 'NeurIPS',
         'jmlr.org': 'JMLR',
     }.get(host, host)
+
+def bibliography_buttons(p):
+    links = [(p['paper_url'], paper_button_label(p) + ' ↗')]
+    if p.get('pdf_url'):
+        links.append((p['pdf_url'], 'PDF ↗'))
+    if p.get('code_url'):
+        links.append((p['code_url'], 'Code ↗'))
+    links.append((paper_url(p) + '#citation', 'Citation'))
+    buttons = ''.join(f'<a href="{e(href, quote=True)}">{e(label)}</a>' for href, label in links)
+    return f'<div class="paper-links">{buttons}</div>'
 
 def build_paper(p):
     body='<div class="back"><a href="/research/papers/">← Bibliography</a></div><header class="hero"><p class="kicker">'+e(p['venue'])+'</p><h1>'+name(p)+'</h1><p class="lead">'+e(authors(p))+'</p>'
@@ -253,7 +263,7 @@ def build_bibliography():
     for p in sorted(PAPERS,key=lambda x:(x['year'],x.get('first_public',''),x['title'])):
         topics=' '.join(g['id'] for g in GUIDES if p['id'] in g['reading_order'])
         searchable=' '.join([p['title'],authors(p),plain(p['summary']),plain(p.get('connection','')),topics])
-        body+='<article class="paper-row" data-topics="'+topics+'" data-search="'+e(searchable,quote=True)+'"><div class="paper-year">'+str(p['year'])+'</div><div><h2><a href="'+paper_url(p)+'">'+name(p)+'</a></h2><p class="authors">'+e(authors(p))+' · '+e(p['venue'])+'</p><p>'+p['summary']+'</p><div class="paper-links"><a href="'+e(p['paper_url'],quote=True)+'">Paper ↗</a>'+('<a href="'+e(p['code_url'],quote=True)+'">Code ↗</a>' if p.get('code_url') else '')+'<a href="'+paper_url(p)+'#citation">Citation</a></div></div></article>'
+        body+='<article class="paper-row" data-topics="'+topics+'" data-search="'+e(searchable,quote=True)+'"><div class="paper-year">'+str(p['year'])+'</div><div><h2><a href="'+paper_url(p)+'">'+name(p)+'</a></h2><p class="authors">'+e(authors(p))+' · '+e(p['venue'])+'</p><p>'+p['summary']+'</p>'+bibliography_buttons(p)+'</div></article>'
     emit('papers/index.html',layout('Papers on language models and structured learning','An annotated bibliography with original methods, current connections, full authors, and reusable citations.','papers/',body,'papers'))
 
 def build_exports():
