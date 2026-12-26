@@ -38,6 +38,7 @@ demos:
       image: /images/implicit_cot_multiplication_demo.gif
       demo: https://huggingface.co/spaces/yuntian-deng/gpt2-multiplication
       code: https://github.com/da03/Internalize_CoT_Step_by_Step
+      paper: https://arxiv.org/abs/2405.14838
     - link: https://huggingface.co/spaces/yuntian-deng/implicit-cot-math
       title: Solving Grade School Math Problems without Intermediate Reasoning Steps
       authors: Yuntian Deng, Yejin Choi, Stuart Shieber
@@ -45,6 +46,7 @@ demos:
       image: /images/implicit_cot_grade_school_math_demo.gif
       demo: https://huggingface.co/spaces/yuntian-deng/implicit-cot-math
       code: https://github.com/da03/Internalize_CoT_Step_by_Step
+      paper: https://arxiv.org/abs/2405.14838
     - link: https://vizchatgpt.com/
       title: Real-Time Visualization of WildChat Usage
       authors: Yuntian Deng
