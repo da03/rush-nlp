@@ -14,6 +14,7 @@ demos:
       demo: https://programasweights.com/playground
       code: https://github.com/programasweights/programasweights-python
       paper: https://arxiv.org/abs/2607.02512
+      reading_list: https://programasweights.com/reading-list/weight-space-programming/#reading-path
     - link: https://neural-os.com
       title: "NeuralOS: Towards Simulating Operating Systems via Neural Generative Models"
       authors: Luke Rivard, Sun Sun, Hongyu Guo, Wenhu Chen, Yuntian Deng
