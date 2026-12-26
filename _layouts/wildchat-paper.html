@@ -13,7 +13,8 @@ layout: wildchat
     <p class="wc-date">{{ paper.venue | escape }} · {{ paper.date_label | default: 'First arXiv submission' | escape }} <time datetime="{{ paper.first_public }}">{{ paper.first_public }}</time></p>
     <p class="wc-lead">{{ paper.summary | escape }}</p>
     {%- assign paper_suffix = paper.paper_url | slice: -4, 4 | downcase %}
-    <div class="wc-links"><a href="{{ paper.paper_url }}">{% if paper_suffix == '.pdf' %}PDF{% else %}Paper{% endif %} ↗</a>{% if paper.code_url %}<a href="{{ paper.code_url }}">Code ↗</a>{% endif %}{% if paper.project_url %}<a href="{{ paper.project_url }}">Project ↗</a>{% endif %}<a href="#citation">Citation</a></div>
+    {%- assign pdf_url = site.data.wildchat.pdfs[paper.id] %}
+    <div class="wc-links"><a href="{{ paper.paper_url }}">{% if paper_suffix == '.pdf' %}PDF{% else %}Paper{% endif %} ↗</a>{% if pdf_url %}<a href="{{ pdf_url | escape }}">PDF ↗</a>{% endif %}{% if paper.code_url %}<a href="{{ paper.code_url }}">Code ↗</a>{% endif %}{% if paper.project_url %}<a href="{{ paper.project_url }}">Project ↗</a>{% endif %}<a href="#citation">Citation</a></div>
   </header>
   <section class="wc-section">
     <h2>{% if paper.dataset_releases %}Dataset and current release{% else %}Data used{% endif %}</h2>

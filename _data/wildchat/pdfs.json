@@ -1,0 +1,20 @@
+{
+  "wildchat": "https://proceedings.iclr.cc/paper_files/paper/2024/file/9421261e06f1a63a352b068f1ac90609-Paper-Conference.pdf",
+  "wildvis": "https://aclanthology.org/2024.emnlp-demo.50.pdf",
+  "wildchat-50m": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/feuer25a/feuer25a.pdf",
+  "adopt-adapt": "https://aclanthology.org/2026.emnlp-main.2699.pdf",
+  "speak-easy": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chan25b/chan25b.pdf",
+  "rewardbench-2": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ea4fe0a56d02c93401902b5b4c6b12da-Paper-Conference.pdf",
+  "wildchat-aqa": "https://aclanthology.org/2025.emnlp-main.1667.pdf",
+  "paths-writing": "https://aclanthology.org/2025.emnlp-main.852.pdf",
+  "rifts": "https://aclanthology.org/2025.acl-long.1016.pdf",
+  "wildfeedback": "https://aclanthology.org/2026.acl-long.1701.pdf",
+  "implicit-user-feedback": "https://aclanthology.org/2025.emnlp-main.133.pdf",
+  "show-or-tell": "https://aclanthology.org/2026.findings-eacl.265.pdf",
+  "wildreward": "https://aclanthology.org/2026.acl-long.864.pdf",
+  "wildteaming": "https://proceedings.neurips.cc/paper_files/paper/2024/file/54024fca0cef9911be36319e622cde38-Paper-Conference.pdf",
+  "wildguard": "https://proceedings.neurips.cc/paper_files/paper/2024/file/0f69b4b96a46f284b726fbd70f74fb3b-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "trust-me-im-wrong": "https://aclanthology.org/2025.findings-emnlp.792.pdf",
+  "seaexam-seabench": "https://aclanthology.org/2025.findings-naacl.341.pdf",
+  "quilt": "https://aclanthology.org/2026.aacl-long.138.pdf"
+}
