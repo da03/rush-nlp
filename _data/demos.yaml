@@ -57,6 +57,7 @@ demos:
       abstract: An interactive tool for searching and visualizing million-scale chat datasets such as WildChat and LMSYS-Chat.
       image: /images/wildvis-demo.gif
       demo: https://wildvisualizer.com/
+      code: https://github.com/da03/WildVisualizer
       paper: https://aclanthology.org/2024.emnlp-demo.50/
       data: https://huggingface.co/datasets/yuntian-deng/WildChat-4.8M-Full
     - link: https://huggingface.co/spaces/yuntian-deng/AKSelectionPredictor
