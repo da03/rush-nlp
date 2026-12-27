@@ -155,7 +155,7 @@
         matchesSearch = (paper.dataset.bibtexKey || "").toLowerCase() === key;
       }
       if (!matchesSearch && link) {
-        matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
+        matchesSearch = Array.prototype.some.call(paper.querySelectorAll("h2 a, .wc-paper-links a"), function (a) {
           return a.href === link;
         });
       }
