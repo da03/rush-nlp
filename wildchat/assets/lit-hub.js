@@ -91,8 +91,15 @@
   function applyFilters() {
     var input = search.value.trim();
     var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
+    var queryStart = link.indexOf("?");
+    if (queryStart !== -1) {
+      var keptParams = link.slice(queryStart + 1).split("&").filter(function (part) {
+        return !/^(?:utm_[^=]+|fbclid|gclid|msclkid)=/i.test(part);
+      });
+      link = link.slice(0, queryStart) + (keptParams.length ? "?" + keptParams.join("&") : "");
+    }
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
-    var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
+    var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : link || input);
     var cite = !link && input.match(/^\\cite[pt]?\{([^{}]+)\}$/i);
     var key = (cite ? cite[1].trim() : input).toLowerCase();
     var venue = "";
