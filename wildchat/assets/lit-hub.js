@@ -138,6 +138,7 @@
       return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
     }
 
+    var reference = !link && query.match(/\b(20\d{2})\. (.+)$/);
     var pastedTitle = query.replace(/^"(.+)"[.,]?$|^“(.+)”[.,]?$/, "$1$2").replace(/[.,]$/, "");
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
@@ -157,6 +158,10 @@
       }
       if (!matchesSearch && !link && pastedTitle !== query) {
         matchesSearch = normalizeSearch(paper.dataset.title) === pastedTitle;
+      }
+      if (!matchesSearch && reference && reference[1] === paper.dataset.citationYear) {
+        var title = normalizeSearch(paper.dataset.title);
+        matchesSearch = reference[2] === title || reference[2].startsWith(title + ".");
       }
       if (!matchesSearch && !link && key) {
         matchesSearch = (paper.dataset.bibtexKey || "").toLowerCase() === key;
