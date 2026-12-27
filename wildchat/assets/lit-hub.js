@@ -96,10 +96,14 @@
     if (pair && conferences.has(pair[1].toLowerCase())) {
       venue = normalizeSearch(pair[0]);
       query = normalizeSearch(input.replace(pair[0], " "));
-    }
-    if (conferences.has(input.toLowerCase())) {
-      venue = query;
-      query = "";
+    } else if (!link) {
+      var terms = input.split(/\s+/);
+      if (conferences.has(terms[0].toLowerCase())) {
+        venue = normalizeSearch(terms.shift());
+      } else if (conferences.has(terms[terms.length - 1].toLowerCase())) {
+        venue = normalizeSearch(terms.pop());
+      }
+      if (venue) query = normalizeSearch(terms.join(" "));
     }
     function matchesVenue(paper) {
       return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
