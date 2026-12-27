@@ -85,10 +85,19 @@
     var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
     var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
+    var words = [];
+    if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
+      return normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
+    })) {
+      words = query.split(" ");
+    }
     var visible = 0;
 
     papers.forEach(function (paper) {
-      var matchesSearch = !query || normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
+      var text = normalizeSearch(paper.dataset.search);
+      var matchesSearch = words.length ? words.every(function (word) {
+        return text.indexOf(word) !== -1;
+      }) : !query || text.indexOf(query) !== -1;
       if (!matchesSearch && link) {
         matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
           return a.href === link;
