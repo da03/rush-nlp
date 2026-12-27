@@ -1,6 +1,6 @@
 /* Reused from the Implicit Chain-of-Thought Research Map:
  * https://github.com/latent-implicit-thinking/latent-implicit-thinking.github.io/blob/main/assets/js/lit-hub.js
- * MIT license; see LICENSE.txt. The implementation below is unchanged.
+ * MIT license; see LICENSE.txt. Adapted to match links pasted into the WildChat search box.
  */
 (function () {
   "use strict";
@@ -81,11 +81,19 @@
   }
 
   function applyFilters() {
-    var query = normalizeSearch(search.value);
+    var input = search.value.trim();
+    var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
+    var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
+    var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
     var visible = 0;
 
     papers.forEach(function (paper) {
       var matchesSearch = !query || normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
+      if (!matchesSearch && link) {
+        matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
+          return a.href === link;
+        });
+      }
       var matchesFilters = Object.keys(state).every(function (name) {
         return tokenMatch(paper.dataset[name], state[name]);
       });
