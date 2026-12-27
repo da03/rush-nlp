@@ -81,9 +81,11 @@
   }
 
   var conferences = new Set();
+  var citationNames = new Set();
   papers.forEach(function (paper) {
     var match = (paper.dataset.venue || "").match(/\b([a-z-]+) 20\d{2}\b/i);
     if (match) conferences.add(match[1].toLowerCase());
+    if (paper.dataset.citationName) citationNames.add(normalizeSearch(paper.dataset.citationName));
   });
 
   function applyFilters() {
@@ -95,8 +97,11 @@
     var year = "";
     var pair = !link && input.match(/\b([a-z-]+)\s+20\d{2}\b/i);
     var citation = !link && query.match(/^\(?([^(),]+?) et al\.?,? \(?(20\d{2})\)?\.?$/);
-    if (citation) {
-      year = citation[2];
+    var shortCitation = !link && !citation && (/[(),]/.test(query) || / (?:and|&) /.test(query)) &&
+      query.replace(" & ", " and ").match(/^\(?([^(),]+?),? \(?(20\d{2})\)?\.?$/);
+    if (shortCitation && !citationNames.has(shortCitation[1])) shortCitation = null;
+    if (citation || shortCitation) {
+      year = (citation || shortCitation)[2];
       query = "";
     } else if (pair && conferences.has(pair[1].toLowerCase())) {
       venue = normalizeSearch(pair[0]);
@@ -116,6 +121,7 @@
     }
     function matchesVenue(paper) {
       if (citation && normalizeSearch(paper.dataset.firstAuthor) !== citation[1]) return false;
+      if (shortCitation && normalizeSearch(paper.dataset.citationName) !== shortCitation[1]) return false;
       if (year) {
         return paper.dataset.date.slice(0, 4) === year || paper.dataset.citationYear === year ||
           paper.dataset.venue.split(/\s+/).includes(year);
