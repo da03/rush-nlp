@@ -93,6 +93,8 @@
     var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
     var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
+    var cite = !link && input.match(/^\\cite[pt]?\{([^{}]+)\}$/i);
+    var key = (cite ? cite[1].trim() : input).toLowerCase();
     var venue = "";
     var year = "";
     var pair = !link && input.match(/\b([a-z-]+)\s+20\d{2}\b/i);
@@ -148,6 +150,9 @@
       }
       if (!matchesSearch && !link && pastedTitle !== query) {
         matchesSearch = normalizeSearch(paper.dataset.title) === pastedTitle;
+      }
+      if (!matchesSearch && !link && key) {
+        matchesSearch = (paper.dataset.bibtexKey || "").toLowerCase() === key;
       }
       if (!matchesSearch && link) {
         matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
