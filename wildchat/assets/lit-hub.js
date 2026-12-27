@@ -80,14 +80,30 @@
     papers.forEach(function (paper) { list.appendChild(paper); });
   }
 
+  var conferences = new Set();
+  papers.forEach(function (paper) {
+    var match = (paper.dataset.venue || "").match(/\b([a-z-]+) 20\d{2}\b/i);
+    if (match) conferences.add(match[1].toLowerCase());
+  });
+
   function applyFilters() {
     var input = search.value.trim();
     var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
     var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
+    var venue = "";
+    var pair = !link && input.match(/\b([a-z-]+)\s+20\d{2}\b/i);
+    if (pair && conferences.has(pair[1].toLowerCase())) {
+      venue = normalizeSearch(pair[0]);
+      query = normalizeSearch(input.replace(pair[0], " "));
+    }
+    function matchesVenue(paper) {
+      return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
+    }
+
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
-      return normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
+      return matchesVenue(paper) && normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
     })) {
       words = query.split(" ");
     }
@@ -106,7 +122,7 @@
       var matchesFilters = Object.keys(state).every(function (name) {
         return tokenMatch(paper.dataset[name], state[name]);
       });
-      var show = matchesSearch && matchesFilters;
+      var show = matchesVenue(paper) && matchesSearch && matchesFilters;
       paper.hidden = !show;
       if (show) visible += 1;
     });
