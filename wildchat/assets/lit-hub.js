@@ -94,7 +94,11 @@
     var venue = "";
     var year = "";
     var pair = !link && input.match(/\b([a-z-]+)\s+20\d{2}\b/i);
-    if (pair && conferences.has(pair[1].toLowerCase())) {
+    var citation = !link && query.match(/^\(?([^(),]+?) et al\.?,? \(?(20\d{2})\)?\.?$/);
+    if (citation) {
+      year = citation[2];
+      query = "";
+    } else if (pair && conferences.has(pair[1].toLowerCase())) {
       venue = normalizeSearch(pair[0]);
       query = normalizeSearch(input.replace(pair[0], " "));
     } else if (!link) {
@@ -111,6 +115,7 @@
       if (venue || year) query = normalizeSearch(terms.join(" "));
     }
     function matchesVenue(paper) {
+      if (citation && normalizeSearch(paper.dataset.firstAuthor) !== citation[1]) return false;
       if (year) {
         return paper.dataset.date.slice(0, 4) === year || paper.dataset.citationYear === year ||
           paper.dataset.venue.split(/\s+/).includes(year);
