@@ -118,6 +118,7 @@
       return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
     }
 
+    var pastedTitle = query.replace(/^"(.+)"[.,]?$|^“(.+)”[.,]?$/, "$1$2").replace(/[.,]$/, "");
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
       return matchesVenue(paper) && normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
@@ -133,6 +134,9 @@
       }) : !query || text.indexOf(query) !== -1;
       if (!matchesSearch && !link && query.indexOf(" ") !== -1) {
         matchesSearch = normalizeSearch(paper.dataset.title).replace(/:\s+/g, " ").indexOf(query) !== -1;
+      }
+      if (!matchesSearch && !link && pastedTitle !== query) {
+        matchesSearch = normalizeSearch(paper.dataset.title) === pastedTitle;
       }
       if (!matchesSearch && link) {
         matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
