@@ -97,6 +97,10 @@
       venue = normalizeSearch(pair[0]);
       query = normalizeSearch(input.replace(pair[0], " "));
     }
+    if (conferences.has(input.toLowerCase())) {
+      venue = query;
+      query = "";
+    }
     function matchesVenue(paper) {
       return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
     }
