@@ -92,6 +92,7 @@
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
     var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : input);
     var venue = "";
+    var year = "";
     var pair = !link && input.match(/\b([a-z-]+)\s+20\d{2}\b/i);
     if (pair && conferences.has(pair[1].toLowerCase())) {
       venue = normalizeSearch(pair[0]);
@@ -102,10 +103,18 @@
         venue = normalizeSearch(terms.shift());
       } else if (conferences.has(terms[terms.length - 1].toLowerCase())) {
         venue = normalizeSearch(terms.pop());
+      } else if (/^20\d{2}$/.test(terms[0])) {
+        year = terms.shift();
+      } else if (/^20\d{2}$/.test(terms[terms.length - 1])) {
+        year = terms.pop();
       }
-      if (venue) query = normalizeSearch(terms.join(" "));
+      if (venue || year) query = normalizeSearch(terms.join(" "));
     }
     function matchesVenue(paper) {
+      if (year) {
+        return paper.dataset.date.slice(0, 4) === year || paper.dataset.citationYear === year ||
+          paper.dataset.venue.split(/\s+/).includes(year);
+      }
       return !venue || (" " + normalizeSearch(paper.dataset.venue) + " ").indexOf(" " + venue + " ") !== -1;
     }
 
