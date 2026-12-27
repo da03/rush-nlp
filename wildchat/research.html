@@ -31,6 +31,11 @@ explorer: true
     <div>
       <h2><a href="/wildchat/papers/{{ paper.id }}/">{{ paper.title | escape }}</a></h2>
       <p class="wc-authors">{% include wildchat/authors.html authors=paper.authors %}</p>
+      {% if paper.venue contains ' 20' %}
+      {% assign first_year = paper.first_public | slice: 0, 4 %}
+      {% assign date_label = paper.date_label | default: 'arXiv' | replace: 'Proceedings published', 'Proceedings' %}
+      <p class="wc-date">{{ paper.venue | escape }}{% unless paper.venue contains first_year %} · {{ date_label | escape }} <time datetime="{{ paper.first_public }}">{{ first_year }}</time>{% endunless %}</p>
+      {% endif %}
       <p>{{ paper.summary | escape }}</p>
       <p class="wc-muted">{{ paper.finding | escape }}</p>
       {%- assign pdf_url = paper.pdf_url %}
