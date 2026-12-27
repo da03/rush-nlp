@@ -131,6 +131,9 @@
       var matchesSearch = words.length ? words.every(function (word) {
         return text.indexOf(word) !== -1;
       }) : !query || text.indexOf(query) !== -1;
+      if (!matchesSearch && !link && query.indexOf(" ") !== -1) {
+        matchesSearch = normalizeSearch(paper.dataset.title).replace(/:\s+/g, " ").indexOf(query) !== -1;
+      }
       if (!matchesSearch && link) {
         matchesSearch = Array.prototype.some.call(paper.querySelectorAll(".wc-paper-links a"), function (a) {
           return a.href === link;
