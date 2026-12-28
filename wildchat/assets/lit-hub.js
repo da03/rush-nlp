@@ -90,7 +90,7 @@
 
   function applyFilters() {
     var input = search.value.trim();
-    input = input.replace(/^((?:https?:\/\/doi\.org\/|doi:\s*)?10\.\d{4,9}\/\S+)[.,]$/i, "$1");
+    input = input.replace(/^(https?:\/\/\S+|(?:doi:\s*)?10\.\d{4,9}\/\S+)[.,]$/i, "$1");
     var link = /^https?:\/\//i.test(input) ? input.split("#")[0] : "";
     var queryStart = link.indexOf("?");
     if (queryStart !== -1) {
