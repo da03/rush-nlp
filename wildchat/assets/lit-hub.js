@@ -148,7 +148,8 @@
     var reference = !link && query.replace(/\((20\d{2})\)(?=\. )/, "$1").match(/\b(20\d{2})\. (.+)$/);
     var pastedTitle = query.replace(/^"(.+)"[.,]?$|^“(.+)”[.,]?$/, "$1$2").replace(/[.,]$/, "");
     var titleField = query.match(/^title\s*=\s*(?:\{(.+)\}|"([^"]+)")\s*,?$/);
-    if (titleField) pastedTitle = (titleField[1] || titleField[2]).replace(/[{}]/g, "");
+    if (titleField) pastedTitle = titleField[1] || titleField[2];
+    if (!bibtex && !link) pastedTitle = pastedTitle.replace(/[{}]/g, "");
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
       return matchesVenue(paper) && normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
