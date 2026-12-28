@@ -82,10 +82,19 @@
 
   var conferences = new Set();
   var citationNames = new Set();
+  var surnames = new Set();
+  var initialNames = new Set();
   papers.forEach(function (paper) {
     var match = (paper.dataset.venue || "").match(/\b([a-z-]+) 20\d{2}\b/i);
     if (match) conferences.add(match[1].toLowerCase());
     if (paper.dataset.citationName) citationNames.add(normalizeSearch(paper.dataset.citationName));
+    var authors = paper.querySelector(".wc-authors");
+    if (authors && authors.dataset.initials) {
+      normalizeSearch(authors.dataset.initials).split("|").forEach(function (name) {
+        initialNames.add(name);
+        surnames.add(name.slice(3));
+      });
+    }
   });
 
   function applyFilters() {
@@ -155,7 +164,13 @@
     var titleField = query.match(/^title\s*=\s*(?:\{(.+)\}|"([^"]+)")\s*,?$/);
     if (titleField) pastedTitle = titleField[1] || titleField[2];
     if (!bibtex && !link) pastedTitle = pastedTitle.replace(/[{}]/g, "");
-    var initialName = !link && query.replace(/^([a-z ]+), ([a-z])\.$/, "$2. $1");
+    var initialName = !link && query.replace(/^([a-z ]+), ([a-z])\.?$/, "$2. $1");
+    if (initialName && /^[a-z] /.test(initialName) && surnames.has(initialName.slice(2))) {
+      var dotted = initialName[0] + "." + initialName.slice(1);
+      // Keep phrases such as "a more" in keyword search.
+      var phrase = /^[ai] /.test(initialName) && !/^[AI]\s+\p{Lu}/u.test(input);
+      if (!phrase || initialNames.has(dotted)) initialName = dotted;
+    }
     var byInitial = initialName && /^[a-z]\. [a-z ]+$/.test(initialName);
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
