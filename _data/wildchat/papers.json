@@ -2168,5 +2168,1714 @@
     "date_source_label": "Research report",
     "publication_date": "2026-06-16",
     "citation_note": "OpenAI Alignment Research Blog."
+  },
+  {
+    "id": "conversational-dna",
+    "title": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
+    "authors": [
+      {
+        "given": "Baihan",
+        "family": "Lin"
+      }
+    ],
+    "first_public": "2025-08-11",
+    "date_note": "The authors revised the preprint on September 24, 2026.",
+    "date_source": "https://arxiv.org/abs/2508.07520",
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2508.07520v2",
+    "pdf_url": "https://arxiv.org/pdf/2508.07520v2",
+    "doi": "10.48550/arXiv.2508.07520",
+    "arxiv": "2508.07520",
+    "code_url": "https://github.com/doerlbh/ConversationalDNA",
+    "category": "tool",
+    "relationship": "tool",
+    "dataset_version": "The first shard of WildChat-4.8M, alongside conversations from other platforms.",
+    "summary": "Conversational DNA lets readers search for dialogue patterns across datasets. Its diagrams show who spoke, what each turn did and which earlier message it answered.",
+    "finding": "The atlas indexes 32,454 episodes from 36,821 WildChat conversations containing 217,432 messages.",
+    "evidence_url": "https://arxiv.org/html/2508.07520v2",
+    "evidence_note": "Table 1 lists the conversations, utterances and indexed episodes from WildChat’s first shard. Appendix F describes how the authors built the index.",
+    "bibtex_key": "lin2025conversationaldna",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/conversational-dna/",
+    "relationship_label": "Exploration tool",
+    "citation_title": "Conversational DNA: A Visual Language and Interactive Atlas of Human and AI Dialogue",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2508.07520",
+    "citation_year": 2025,
+    "citation_note": "arXiv:2508.07520v2."
+  },
+  {
+    "id": "userlm",
+    "title": "Flipping the Dialogue: Training and Evaluating User Language Models",
+    "authors": [
+      {
+        "given": "Tarek",
+        "family": "Naous"
+      },
+      {
+        "given": "Philippe",
+        "family": "Laban"
+      },
+      {
+        "given": "Wei",
+        "family": "Xu"
+      },
+      {
+        "given": "Jennifer",
+        "family": "Neville"
+      }
+    ],
+    "first_public": "2025-10-08",
+    "date_note": "The authors revised the preprint on March 22, 2026.",
+    "date_source": "https://arxiv.org/abs/2510.06552",
+    "year": 2026,
+    "venue": "ICLR 2026",
+    "paper_url": "https://arxiv.org/html/2510.06552v2",
+    "pdf_url": "https://arxiv.org/pdf/2510.06552v2",
+    "doi": "10.48550/arXiv.2510.06552",
+    "arxiv": "2510.06552",
+    "category": "training",
+    "relationship": "uses",
+    "dataset_version": "384,336 English WildChat conversations after deduplication. The authors used 343,951 for training, 22,442 for validation and 17,943 for testing.",
+    "summary": "The authors infer what users wanted from their conversations and train UserLM-8B to play the user. They then hold the assistant fixed and change who asks the questions.",
+    "finding": "Across 65 math and coding tasks, GPT-4o scored 74.6% when another GPT-4o played the user and 57.4% when UserLM-8B played the user.",
+    "evidence_url": "https://arxiv.org/html/2510.06552v2",
+    "evidence_note": "Section 2.2 describes the training data. Table 3 compares the same assistant across three user simulators.",
+    "bibtex_key": "naous2025userlm",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/userlm/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Flipping the Dialogue: Training and Evaluating User Language Models",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2510.06552",
+    "citation_year": 2025,
+    "citation_note": "arXiv:2510.06552v2."
+  },
+  {
+    "id": "intelligence-per-watt",
+    "title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
+    "authors": [
+      {
+        "given": "Jon",
+        "family": "Saad-Falcon"
+      },
+      {
+        "given": "Avanika",
+        "family": "Narayan"
+      },
+      {
+        "given": "Hakki Orhun",
+        "family": "Akengin"
+      },
+      {
+        "given": "J. Wes",
+        "family": "Griffin"
+      },
+      {
+        "given": "Herumb",
+        "family": "Shandilya"
+      },
+      {
+        "given": "Adrian Gamarra",
+        "family": "Lafuente"
+      },
+      {
+        "given": "Medhya",
+        "family": "Goel"
+      },
+      {
+        "given": "Rebecca",
+        "family": "Joseph"
+      },
+      {
+        "given": "Shlok",
+        "family": "Natarajan"
+      },
+      {
+        "given": "Etash Kumar",
+        "family": "Guha"
+      },
+      {
+        "given": "Shang",
+        "family": "Zhu"
+      },
+      {
+        "given": "Ben",
+        "family": "Athiwaratkun"
+      },
+      {
+        "given": "John",
+        "family": "Hennessy"
+      },
+      {
+        "given": "Azalia",
+        "family": "Mirhoseini"
+      },
+      {
+        "given": "Christopher",
+        "family": "Ré"
+      }
+    ],
+    "first_public": "2025-11-11",
+    "date_note": "The authors revised the preprint on October 1, 2026.",
+    "date_source": "https://arxiv.org/abs/2511.07885",
+    "year": 2026,
+    "venue": "NeurIPS 2026",
+    "paper_url": "https://arxiv.org/html/2511.07885v7",
+    "pdf_url": "https://arxiv.org/pdf/2511.07885v7",
+    "doi": "10.48550/arXiv.2511.07885",
+    "arxiv": "2511.07885",
+    "code_url": "https://github.com/HazyResearch/intelligence-per-watt",
+    "category": "evaluation",
+    "relationship": "uses",
+    "dataset_version": "500,000 requests sampled from WildChat after filtering.",
+    "summary": "The authors ran language models small enough to run locally on 500,000 requests from WildChat. A judge compared each answer with Qwen3-235B’s reply to the same request.",
+    "finding": "The best local models released by April 2024 tied or beat Qwen3-235B on 28.0% of requests. By August 2025 that share reached 78.2%.",
+    "evidence_url": "https://arxiv.org/html/2511.07885v7",
+    "evidence_note": "Section 3.1 describes the sample. Figure 12 compares local models released from April 2024 through August 2025.",
+    "bibtex_key": "saadfalcon2025intelligenceperwatt",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/intelligence-per-watt/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2511.07885",
+    "citation_year": 2025,
+    "citation_note": "arXiv:2511.07885v7."
+  },
+  {
+    "id": "sharechat",
+    "title": "ShareChat: A Dataset of Chatbot Conversations in the Wild",
+    "authors": [
+      {
+        "given": "Yueru",
+        "family": "Yan"
+      },
+      {
+        "given": "Tuc",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Bo",
+        "family": "Su"
+      },
+      {
+        "given": "Melissa",
+        "family": "Lieffers"
+      },
+      {
+        "given": "Thai",
+        "family": "Le"
+      }
+    ],
+    "first_public": "2025-12-19",
+    "date_note": "The authors revised the preprint on May 17, 2026.",
+    "date_source": "https://arxiv.org/abs/2512.17843",
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2512.17843v4",
+    "pdf_url": "https://arxiv.org/pdf/2512.17843v4",
+    "doi": "10.48550/arXiv.2512.17843",
+    "arxiv": "2512.17843",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "142,808 ShareChat conversations and 3,199,860 WildChat conversations.",
+    "summary": "ShareChat collects conversations that users shared through public links on five chatbot platforms. The authors compare their length with chats collected through WildChat’s opt-in service.",
+    "finding": "Shared conversations averaged 4.62 turns, compared with 1.61 in WildChat. ChatGPT conversations in ShareChat averaged 5.28 turns.",
+    "evidence_url": "https://arxiv.org/html/2512.17843v4",
+    "evidence_note": "Table 1 gives turn counts for each corpus and breaks down the shared conversations by platform.",
+    "bibtex_key": "yan2025sharechat",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/sharechat/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "ShareChat: A Dataset of Chatbot Conversations in the Wild",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2512.17843",
+    "citation_year": 2025,
+    "citation_note": "arXiv:2512.17843v4."
+  },
+  {
+    "id": "thoughttrace",
+    "title": "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions",
+    "authors": [
+      {
+        "given": "Chuanyang",
+        "family": "Jin"
+      },
+      {
+        "given": "Binze",
+        "family": "Li"
+      },
+      {
+        "given": "Haopeng",
+        "family": "Xie"
+      },
+      {
+        "given": "Cathy Mengying",
+        "family": "Fang"
+      },
+      {
+        "given": "Tianjian",
+        "family": "Li"
+      },
+      {
+        "given": "Shayne",
+        "family": "Longpre"
+      },
+      {
+        "given": "Hongxiang",
+        "family": "Gu"
+      },
+      {
+        "given": "Maximillian",
+        "family": "Chen"
+      },
+      {
+        "given": "Tianmin",
+        "family": "Shu"
+      }
+    ],
+    "first_public": "2026-05-19",
+    "date_note": "The authors revised the preprint on May 21, 2026.",
+    "date_source": "https://arxiv.org/abs/2605.20087",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2605.20087v2",
+    "pdf_url": "https://arxiv.org/pdf/2605.20087v2",
+    "doi": "10.48550/arXiv.2605.20087",
+    "arxiv": "2605.20087",
+    "project_url": "https://thoughttrace-project.github.io/",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "WildChat-1M and LMSYS-Chat-1M provide comparisons for conversation length. The authors also train a model on WildChat messages.",
+    "summary": "ThoughtTrace pairs messages with users’ accounts of what they were thinking as they wrote. It lets researchers compare what a person said with what they wanted the assistant to understand.",
+    "finding": "The median conversation lasted eight turns in ThoughtTrace and two turns in each of WildChat and LMSYS-Chat-1M.",
+    "evidence_url": "https://arxiv.org/html/2605.20087v2",
+    "evidence_note": "Figure 3 compares conversation lengths. In Table 2, Qwen3.5-4B reached a style-controlled win rate of 48.1% on Arena-Hard with training examples based on users’ recorded thoughts, 43.6% with their messages and 41.5% with WildChat messages.",
+    "bibtex_key": "jin2026thoughttrace",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/thoughttrace/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2605.20087",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2605.20087v2."
+  },
+  {
+    "id": "expectation-alignment",
+    "title": "Expectation Alignment of Language Models for Real-World User Expectations",
+    "authors": [
+      {
+        "given": "Miaomiao",
+        "family": "Li"
+      },
+      {
+        "given": "Yang",
+        "family": "Wang"
+      },
+      {
+        "given": "Bin",
+        "family": "Liang"
+      },
+      {
+        "given": "Shudong",
+        "family": "Liu"
+      },
+      {
+        "given": "Zhiwei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Kam-Fai",
+        "family": "Wong"
+      }
+    ],
+    "first_public": "2026-06-02",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2607.20485",
+    "year": 2026,
+    "venue": "ICML 2026",
+    "paper_url": "https://arxiv.org/html/2607.20485v1",
+    "pdf_url": "https://arxiv.org/pdf/2607.20485v1",
+    "doi": "10.48550/arXiv.2607.20485",
+    "arxiv": "2607.20485",
+    "code_url": "https://github.com/MiaomiaoLi2/expectation-alignment",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "12,000 WildChat examples in nine languages, split evenly between training and evaluation.",
+    "summary": "ExpectBench uses follow-up messages to identify what users wanted from an earlier answer. The model sees the original request and has to anticipate those expectations before the user spells them out.",
+    "finding": "Follow-up messages revealed 34,876 expectations. Training with LENS raised the average score on a five-point scale from 2.17 to 2.37 for Llama 3.1-8B and from 2.39 to 2.50 for Mistral-7B.",
+    "evidence_url": "https://arxiv.org/html/2607.20485v1",
+    "evidence_note": "Section 3.2 describes how follow-up messages reveal expectations. The experiments compare how well the models meet them.",
+    "bibtex_key": "li2026expectationalignment",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/expectation-alignment/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Expectation Alignment of Language Models for Real-World User Expectations",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2607.20485",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2607.20485v1."
+  },
+  {
+    "id": "talking-politics",
+    "title": "Talking Politics with Artificial Intelligence",
+    "authors": [
+      {
+        "given": "Gary Ziwen",
+        "family": "Zu"
+      }
+    ],
+    "first_public": "2026-07-01",
+    "date_note": "The authors revised the preprint on December 7, 2026.",
+    "date_source": "https://arxiv.org/abs/2607.00551",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2607.00551v3",
+    "pdf_url": "https://arxiv.org/pdf/2607.00551v3",
+    "doi": "10.48550/arXiv.2607.00551",
+    "arxiv": "2607.00551",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "WildChat-4.8M",
+    "summary": "Zu uses WildChat timestamps and locations to compare political questions across 41 countries and track how requests changed around the 2024 U.S. presidential election.",
+    "finding": "Among 63,979 users worldwide, the average weekly share asking about Trump rose from 0.07% in the four weeks before the election was called to 0.22% in the four weeks after. The share asking about Harris fell from 0.05% to 0.03%.",
+    "evidence_url": "https://arxiv.org/html/2607.00551v3",
+    "evidence_note": "Figure 6a tracks requests about the two candidates. Table 4 compares the changes before and after the election was called.",
+    "bibtex_key": "zu2026talkingpolitics",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/talking-politics/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Talking Politics with Artificial Intelligence",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2607.00551",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2607.00551v3."
+  },
+  {
+    "id": "informal-learning",
+    "title": "Informal Learning Emerges in Everyday Human-LLM Interaction",
+    "authors": [
+      {
+        "given": "Zixin",
+        "family": "Chen"
+      },
+      {
+        "given": "Haotian",
+        "family": "Li"
+      },
+      {
+        "given": "Ziang",
+        "family": "Xiao"
+      },
+      {
+        "given": "Huamin",
+        "family": "Qu"
+      },
+      {
+        "given": "Xing",
+        "family": "Xie"
+      }
+    ],
+    "first_public": "2026-07-20",
+    "date_note": "The authors revised the preprint on July 24, 2026.",
+    "date_source": "https://arxiv.org/abs/2607.17643",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2607.17643v2",
+    "pdf_url": "https://arxiv.org/pdf/2607.17643v2",
+    "doi": "10.48550/arXiv.2607.17643",
+    "arxiv": "2607.17643",
+    "code_url": "https://github.com/CinderD/Informal-learning-in-everyday-human-LLM-interaction",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "31,878 coding conversations and 39,534 writing conversations from WildChat-4.8M. The full study covers 128,569 conversations across WildChat, LMSYS-Chat and ShareChat.",
+    "summary": "The authors compared how people learn while asking for help with code and writing. They marked turns in which users elaborated on an idea, tested it, revised it or took it further.",
+    "finding": "The authors classified 9.23% of user turns in WildChat coding conversations and 2.22% in writing conversations as constructive engagement.",
+    "evidence_url": "https://arxiv.org/html/2607.17643v2",
+    "evidence_note": "Table 1 breaks down user engagement by task and dataset. Section 4.3 defines the labels.",
+    "bibtex_key": "chen2026informallearning",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/informal-learning/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Informal Learning Emerges in Everyday Human-LLM Interaction",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2607.17643",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2607.17643v2."
+  },
+  {
+    "id": "llms-as-oracles",
+    "title": "LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions",
+    "authors": [
+      {
+        "given": "Myra",
+        "family": "Cheng"
+      },
+      {
+        "given": "Lujain",
+        "family": "Ibrahim"
+      },
+      {
+        "given": "Grace",
+        "family": "Liu"
+      },
+      {
+        "given": "Michelle S.",
+        "family": "Lam"
+      },
+      {
+        "given": "Vishakh",
+        "family": "Padmakumar"
+      },
+      {
+        "given": "Nick",
+        "family": "Madibekov"
+      },
+      {
+        "given": "Diyi",
+        "family": "Yang"
+      },
+      {
+        "given": "Dan",
+        "family": "Jurafsky"
+      }
+    ],
+    "first_public": "2026-09-13",
+    "date_note": "The authors revised the preprint on December 3, 2026.",
+    "date_source": "https://arxiv.org/abs/2609.14849",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2609.14849v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.14849v2",
+    "doi": "10.48550/arXiv.2609.14849",
+    "arxiv": "2609.14849",
+    "category": "information",
+    "relationship": "uses",
+    "dataset_version": "60,376 English prompt–response pairs selected from WildChat-4.8M, compared with ThoughtTrace.",
+    "summary": "People ask language models to interpret someone’s behavior, settle disputes and advise them on personal decisions. The authors compared these requests in WildChat and ThoughtTrace.",
+    "finding": "The authors classified 18% of the filtered WildChat prompts and 38% of the ThoughtTrace prompts as subjective personal questions. When asking how to interpret behavior or judge right and wrong, over 90% sought a direct verdict from the model.",
+    "evidence_url": "https://arxiv.org/html/2609.14849v2",
+    "evidence_note": "Section 4.1 describes the filter that selected 60,376 English prompt–response pairs from WildChat. Figures 2 and A3 break down the questions by the role users gave the model.",
+    "bibtex_key": "cheng2026llmsasoracles",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/llms-as-oracles/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2609.14849",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2609.14849v2."
+  },
+  {
+    "id": "chatgpt-australia",
+    "title": "How People Use ChatGPT in Australia: A WildChat Analysis",
+    "authors": [
+      {
+        "given": "Ying",
+        "family": "Ma"
+      },
+      {
+        "given": "Katy",
+        "family": "Gero"
+      },
+      {
+        "given": "Clément",
+        "family": "Canonne"
+      },
+      {
+        "given": "Craig",
+        "family": "Jin"
+      },
+      {
+        "given": "Kanchana",
+        "family": "Thilakarathna"
+      }
+    ],
+    "first_public": "2026-09-24",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2609.28990",
+    "year": 2026,
+    "venue": "OzCHI 2026",
+    "paper_url": "https://arxiv.org/html/2609.28990v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.28990v1",
+    "doi": "10.48550/arXiv.2609.28990",
+    "arxiv": "2609.28990",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "37,845 WildChat-4.8M conversations from Australia.",
+    "summary": "The study separates what people in Australia asked ChatGPT to do from what they asked about. It also measures how often they used it for work.",
+    "finding": "In 74.8% of interactions, users asked ChatGPT to perform a task. Asking for information accounted for 13.9% and expressing a thought or feeling for 11.3%. The authors classified 61.1% of conversations as work-related.",
+    "evidence_url": "https://arxiv.org/html/2609.28990v1",
+    "evidence_note": "Figure 5 compares the share of requests to perform a task in the Australian sample with the global estimates from OpenAI Signals.",
+    "bibtex_key": "ma2026chatgptaustralia",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/chatgpt-australia/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "How People Use ChatGPT in Australia: A WildChat Analysis",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2609.28990",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2609.28990v1."
+  },
+  {
+    "id": "refusal-aversion",
+    "title": "RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Deployed LLMs",
+    "authors": [
+      {
+        "given": "Pavel",
+        "family": "Kireyev"
+      }
+    ],
+    "first_public": "2026-09-25",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.21641",
+    "year": 2026,
+    "venue": "EMNLP 2026 Industry Track",
+    "paper_url": "https://aclanthology.org/2026.emnlp-industry.55/",
+    "pdf_url": "https://aclanthology.org/2026.emnlp-industry.55.pdf",
+    "doi": "10.18653/2026.emnlp-industry.55",
+    "arxiv": "2611.21641",
+    "code_url": "https://github.com/Pashasan/raw-refusal-aversion-in-the-wild",
+    "category": "safety",
+    "relationship": "uses",
+    "dataset_version": "WildChat-4.8M-Full and LMSYS-Chat-1M. The authors sampled extra conversations involving risky requests.",
+    "summary": "RAW compares similar opening requests that the same model answered or refused. It measures whether the user sent another message in WildChat and LMSYS-Chat-1M.",
+    "finding": "In the WildChat sample enriched for risky requests, the estimated drop in follow-ups after a refusal narrowed across three GPT-4 releases, from 17.4 percentage points in March 2023 to 13.4 in November 2023 and 9.8 in January 2024.",
+    "evidence_url": "https://aclanthology.org/2026.emnlp-industry.55.pdf",
+    "evidence_note": "Table 2 describes the samples. Figure 2 compares the estimated change in the probability of a follow-up across model releases.",
+    "bibtex_key": "kireyev-2026-raw",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/refusal-aversion/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Deployed LLMs",
+    "citation_type": "paper-conference",
+    "bibtex_type": "inproceedings",
+    "container_title": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+    "citation_url": "https://aclanthology.org/2026.emnlp-industry.55/",
+    "citation_year": 2026,
+    "citation_note": "EMNLP 2026 Industry Track, pages 902–927.",
+    "pages": "902–927",
+    "publisher": "Association for Computational Linguistics"
+  },
+  {
+    "id": "prompt-anonymity",
+    "title": "Can Prompt Anonymity Protect Your Identity From LLM Providers?",
+    "authors": [
+      {
+        "given": "Dzung",
+        "family": "Pham"
+      },
+      {
+        "given": "Dillon",
+        "family": "Sheils"
+      },
+      {
+        "given": "Naina",
+        "family": "Singh"
+      },
+      {
+        "given": "Amir",
+        "family": "Houmansadr"
+      }
+    ],
+    "first_public": "2026-09-27",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2609.33903",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2609.33903v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.33903v1",
+    "doi": "10.48550/arXiv.2609.33903",
+    "arxiv": "2609.33903",
+    "code_url": "https://github.com/dzungvpham/prompt_anonymity",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "172,509 WildChat-4.8M conversations grouped under 25,357 pseudonymous identifiers.",
+    "summary": "PromptAnonBench tests whether a provider can link an anonymous chat to earlier conversations by the same person.",
+    "finding": "The strongest method linked at least one anonymous conversation to its correct group for roughly one in ten WildChat users. At that threshold it also accepted 10% of users absent from the reference set.",
+    "evidence_url": "https://arxiv.org/html/2609.33903v1",
+    "evidence_note": "Section 4 describes how the authors grouped conversations using hashed IP addresses and browser headers. Table 1 compares the WildChat and software engineering samples.",
+    "bibtex_key": "pham2026promptanonymity",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/prompt-anonymity/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Can Prompt Anonymity Protect Your Identity From LLM Providers?",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2609.33903",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2609.33903v1."
+  },
+  {
+    "id": "user-pushback",
+    "title": "Do Simulated Users Push Back Like Real Users? Correctness vs. Stance",
+    "authors": [
+      {
+        "given": "Xindi",
+        "family": "Huang"
+      }
+    ],
+    "first_public": "2026-10-04",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.28024",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2611.28024v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.28024v1",
+    "doi": "10.48550/arXiv.2611.28024",
+    "arxiv": "2611.28024",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "1,777 WildChat-4.8M conversations in which the user replied after a challenge or endorsement.",
+    "summary": "When an assistant challenges a claim, do simulated users push back as often as people do? The study compares each person’s next message with a simulator’s reply to the same exchange.",
+    "finding": "People pushed back after 20.5% of challenges and 8.2% of endorsements. The simulator pushed back at the same rate in both cases, 27.1%.",
+    "evidence_url": "https://arxiv.org/html/2611.28024v1",
+    "evidence_note": "Section 4 compares how people and the simulator responded to challenges and endorsements in conversations where the user replied.",
+    "bibtex_key": "huang2026userpushback",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/user-pushback/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Do Simulated Users Push Back Like Real Users? Correctness vs. Stance",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.28024",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.28024v1."
+  },
+  {
+    "id": "simulator-feedback",
+    "title": "Training User Simulators with Latent Intrinsic Feedback",
+    "authors": [
+      {
+        "given": "Tarek",
+        "family": "Naous"
+      },
+      {
+        "given": "Craig",
+        "family": "Boutilier"
+      },
+      {
+        "given": "Wei",
+        "family": "Xu"
+      },
+      {
+        "given": "Ofer",
+        "family": "Meshi"
+      }
+    ],
+    "first_public": "2026-10-09",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2610.13617",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2610.13617v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.13617v1",
+    "doi": "10.48550/arXiv.2610.13617",
+    "arxiv": "2610.13617",
+    "category": "training",
+    "relationship": "uses",
+    "dataset_version": "English conversations from WildChat-1M for the simulator and 100,000 conversations from WildChat-4.8M for assistant training.",
+    "summary": "The authors train a user simulator on English WildChat conversations to evaluate an assistant’s reply before writing the next user message. That evaluation supplies the reward for training the assistant.",
+    "finding": "Qwen2.5-1.5B-Instruct met 41.44% of WildBenchV2 checklist items with feedback from the Gemma3-4B simulator and 41.08% with a separate judge. Simulator feedback used less than half the training compute.",
+    "evidence_url": "https://arxiv.org/html/2610.13617v1",
+    "evidence_note": "Section 3.2 describes simulator training on WildChat-1M. Section 5.1 draws 100,000 conversations from WildChat-4.8M to generate user goals for assistant training. Table 5 compares scores and compute.",
+    "bibtex_key": "naous2026simulatorfeedback",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/simulator-feedback/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Training User Simulators with Latent Intrinsic Feedback",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2610.13617",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2610.13617v1."
+  },
+  {
+    "id": "conversational-grounding",
+    "title": "Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents",
+    "authors": [
+      {
+        "given": "Jiajun",
+        "family": "Chen"
+      },
+      {
+        "given": "Xinyue",
+        "family": "Chen"
+      },
+      {
+        "given": "Yicheng",
+        "family": "Jiang"
+      },
+      {
+        "given": "Hua",
+        "family": "Shen"
+      }
+    ],
+    "first_public": "2026-10-13",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2610.18684",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2610.18684v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.18684v1",
+    "doi": "10.48550/arXiv.2610.18684",
+    "arxiv": "2610.18684",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "1,796 English WildChat-4.8M conversations, including 395 verified proposals from the assistant.",
+    "summary": "How can an assistant tell whether a user has agreed to its proposed next step? The authors distinguish an explicit yes from a reply that continues the proposed activity.",
+    "finding": "Users explicitly accepted 29 of 395 proposals and continued with another 163 without saying yes. In 96 cases, the user neither acknowledged the proposal nor acted on it.",
+    "evidence_url": "https://arxiv.org/html/2610.18684v1",
+    "evidence_note": "Appendix I.1 describes the conversation sample. Table 25 counts six types of response to the assistant’s proposals.",
+    "bibtex_key": "chen2026conversationalgrounding",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/conversational-grounding/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2610.18684",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2610.18684v1."
+  },
+  {
+    "id": "ship",
+    "title": "SHIP: Structured and Hierarchical Insights with Privacy",
+    "authors": [
+      {
+        "given": "Kai",
+        "family": "Chen"
+      },
+      {
+        "given": "Guisi",
+        "family": "Ni"
+      },
+      {
+        "given": "Albert",
+        "family": "Cheu"
+      },
+      {
+        "given": "Kassem",
+        "family": "Fawaz"
+      },
+      {
+        "given": "Yuzheng",
+        "family": "Hu"
+      },
+      {
+        "given": "Ryan",
+        "family": "McKenna"
+      },
+      {
+        "given": "Peter",
+        "family": "Kairouz"
+      }
+    ],
+    "first_public": "2026-10-15",
+    "date_note": "The authors revised the preprint on December 12, 2026.",
+    "date_source": "https://arxiv.org/abs/2610.21048",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2610.21048v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.21048v2",
+    "doi": "10.48550/arXiv.2610.21048",
+    "arxiv": "2610.21048",
+    "code_url": "https://github.com/KaiChen9909/SHIP",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "The authors sampled each of 838,000 WildChat records with a probability of 2%.",
+    "summary": "SHIP answers questions about groups of conversations without showing individual chats to the agent. It builds a synthetic table of conversation attributes and organizes topics into categories and subcategories.",
+    "finding": "On WildChat questions with a definite answer, 63.0% of SHIP’s answers scored at least 4 out of 5. A system using a flat list of categories reached 45.3% at the same privacy budget.",
+    "evidence_url": "https://arxiv.org/html/2610.21048v2",
+    "evidence_note": "Table 2 compares scores on closed-ended questions at a privacy budget of ε = 1. Table 6 gives examples of open-ended questions. Appendix B describes the sampling.",
+    "bibtex_key": "chen2026ship",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/ship/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "SHIP: Structured and Hierarchical Insights with Privacy",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2610.21048",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2610.21048v2."
+  },
+  {
+    "id": "legal-guidance",
+    "title": "Legal Guidance in the Wild: How Users Seek Legal Help in Real-World LLM Conversations",
+    "authors": [
+      {
+        "given": "Amirreza",
+        "family": "Mohseni"
+      },
+      {
+        "given": "Gerasimos",
+        "family": "Spanakis"
+      }
+    ],
+    "first_public": "2026-10-18",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2610.25159",
+    "year": 2026,
+    "venue": "JURIX 2026",
+    "paper_url": "https://arxiv.org/html/2610.25159v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.25159v1",
+    "doi": "10.48550/arXiv.2610.25159",
+    "arxiv": "2610.25159",
+    "code_url": "https://github.com/Amir-Mohseni/Legal-Guidance-in-the-Wild",
+    "category": "information",
+    "relationship": "uses",
+    "dataset_version": "2,122 conversations from WildChat-1M.",
+    "summary": "The authors distinguished requests for legal guidance from tasks such as translating a statute. They tracked when users first asked for advice.",
+    "finding": "In 305 of the 972 conversations classified as requests for legal guidance, users first asked for advice after the opening message.",
+    "evidence_url": "https://arxiv.org/html/2610.25159v1",
+    "evidence_note": "Sections 3 and 4 describe the sampling and classification. Section 4 reports when users first asked for legal guidance.",
+    "bibtex_key": "mohseni2026legalguidance",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/legal-guidance/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Legal Guidance in the Wild: How Users Seek Legal Help in Real-World LLM Conversations",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2610.25159",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2610.25159v1."
+  },
+  {
+    "id": "edit-recommendation",
+    "title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
+    "authors": [
+      {
+        "given": "Daisuke",
+        "family": "Kikuta"
+      }
+    ],
+    "first_public": "2026-11-16",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.21155",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2611.21155v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.21155v1",
+    "doi": "10.48550/arXiv.2611.21155",
+    "arxiv": "2611.21155",
+    "category": "evaluation",
+    "relationship": "extends",
+    "dataset_version": "12,298 examples from WildChat-4.8M, one per user.",
+    "summary": "EditRecBench tests whether a model can anticipate the next change a user will ask for in code or a document. It separates edits that follow from the conversation from those that require new information.",
+    "finding": "GPT-6.1-Sol included the requested edit among five suggestions in 57% of test cases when the conversation already contained the information needed to make the edit. The rate fell to 18% when the user supplied new information.",
+    "evidence_url": "https://arxiv.org/html/2611.21155v1",
+    "evidence_note": "Section 2.2 explains how the authors selected one request per user. Table 1 separates requests with and without new information.",
+    "bibtex_key": "kikuta2026editrecommendation",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/edit-recommendation/",
+    "relationship_label": "Extends WildChat",
+    "citation_title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.21155",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.21155v1."
+  },
+  {
+    "id": "mental-health-simulation",
+    "title": "The Simulation-to-Real Gap in Mental Health Chatbot Conversations",
+    "authors": [
+      {
+        "given": "Samyam",
+        "family": "Lamichhane"
+      },
+      {
+        "given": "Hongru",
+        "family": "Du"
+      },
+      {
+        "given": "Zhiyuan",
+        "family": "Wang"
+      },
+      {
+        "given": "Colin",
+        "family": "Depp"
+      },
+      {
+        "given": "Subigya",
+        "family": "Nepal"
+      }
+    ],
+    "first_public": "2026-11-17",
+    "date_note": "Zenodo lists November 17, 2026 as the publication date.",
+    "date_source": "https://zenodo.org/records/25074547",
+    "year": 2026,
+    "venue": "Zenodo preprint",
+    "paper_url": "https://zenodo.org/records/25074547",
+    "pdf_url": "https://zenodo.org/records/25074547/files/sim2real_gap_mentalhealth-2.pdf",
+    "doi": "10.5281/zenodo.25074547",
+    "publisher": "Zenodo",
+    "date_label": "Published",
+    "date_source_label": "Zenodo record",
+    "category": "safety",
+    "relationship": "uses",
+    "dataset_version": "8,019 mental health messages from 5,530 WildChat conversations, alongside ShareChat, LMSYS-Chat and seven simulated dialogue datasets.",
+    "summary": "How well do detectors trained on simulated conversations recognize distress, requests for help and signs of crisis in real messages? The authors tested both training approaches on messages written by people.",
+    "finding": "Across the three tasks, detectors trained on simulated messages scored 0.08 to 0.26 points lower in AUROC than detectors trained on real messages. They often missed indirect descriptions of distress.",
+    "evidence_url": "https://zenodo.org/records/25074547/files/sim2real_gap_mentalhealth-2.pdf",
+    "evidence_note": "Table 1 gives message counts. Figure 2 compares detectors trained on four simulators with those trained on real messages.",
+    "bibtex_key": "lamichhane2026mentalhealthsimulation",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/mental-health-simulation/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "The Simulation-to-Real Gap in Mental Health Chatbot Conversations",
+    "citation_type": "manuscript",
+    "bibtex_type": "unpublished",
+    "citation_url": "https://zenodo.org/records/25074547",
+    "citation_year": 2026,
+    "citation_note": "Version 1 · DOI 10.5281/zenodo.25074547."
+  },
+  {
+    "id": "worth-the-wait",
+    "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
+    "authors": [
+      {
+        "given": "Zihan",
+        "family": "Chen"
+      },
+      {
+        "given": "Di",
+        "family": "Zhu"
+      },
+      {
+        "given": "Lei Nico",
+        "family": "Zheng"
+      }
+    ],
+    "first_public": "2026-11-24",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.33050",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2611.33050v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.33050v1",
+    "doi": "10.48550/arXiv.2611.33050",
+    "arxiv": "2611.33050",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "4,378,514 assistant replies in 2,694,924 WildChat-4.8M conversations.",
+    "summary": "How does waiting for a reply affect whether someone keeps chatting? The authors used delays experienced by other users of the same model to estimate the effect of congestion.",
+    "finding": "Users sent another message after 39.2% of replies. They continued less often when congestion delayed the reply, especially later in the conversation.",
+    "evidence_url": "https://arxiv.org/html/2611.33050v1",
+    "evidence_note": "Table 9 compares conversations by model, hour and position in the exchange.",
+    "bibtex_key": "chen2026worththewait",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/worth-the-wait/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.33050",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.33050v1."
+  },
+  {
+    "id": "persona-factory",
+    "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+    "authors": [
+      {
+        "given": "Bich Ngoc",
+        "family": "Doan"
+      },
+      {
+        "given": "Hanna",
+        "family": "Yukhymenko"
+      },
+      {
+        "given": "Imanol",
+        "family": "Schlag"
+      }
+    ],
+    "first_public": "2026-11-25",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.34785",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2611.34785v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34785v1",
+    "doi": "10.48550/arXiv.2611.34785",
+    "arxiv": "2611.34785",
+    "category": "training",
+    "relationship": "extends",
+    "dataset_version": "WildChat, UltraChat and Nemotron conversations.",
+    "summary": "PersonaFactory rewrites the user’s side of a conversation in the style of a fictional speaker while keeping the task intact. It then generates new assistant replies.",
+    "finding": "WildChat supplied the starting conversations for 718,365 examples, 58% of the release.",
+    "evidence_url": "https://arxiv.org/html/2611.34785v1",
+    "evidence_note": "The breakdown by source counts the conversations in the release. In a sample of 800 prompts across sources, 96.1% of rewrites preserved the original intent.",
+    "bibtex_key": "doan2026personafactory",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/persona-factory/",
+    "relationship_label": "Extends WildChat",
+    "citation_title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.34785",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.34785v1."
+  },
+  {
+    "id": "emotion-hub",
+    "title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis",
+    "authors": [
+      {
+        "given": "Roman",
+        "family": "Klinger"
+      }
+    ],
+    "first_public": "2026-11-27",
+    "date_note": "The authors revised the preprint on December 1, 2026.",
+    "date_source": "https://arxiv.org/abs/2611.38303",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2611.38303v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.38303v2",
+    "doi": "10.48550/arXiv.2611.38303",
+    "arxiv": "2611.38303",
+    "category": "language",
+    "relationship": "uses",
+    "dataset_version": "First user messages from 477,000 English WildChat-1M conversations and 777,000 English LMSYS-Chat-1M conversations.",
+    "summary": "Roman Klinger compared how people describe events when asking for advice, looking up information or requesting help with code. His models scored the certainty expressed in each opening message.",
+    "finding": "On a scale from 0 to 1, messages classified as advice requests scored 0.28 lower for certainty in WildChat and 0.08 lower in LMSYS-Chat-1M than coding and information requests.",
+    "evidence_url": "https://arxiv.org/html/2611.38303v2",
+    "evidence_note": "The first case study in Section 5 compares how much certainty people express across request types.",
+    "bibtex_key": "klinger2026emotionhub",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/emotion-hub/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.38303",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.38303v2."
+  },
+  {
+    "id": "predicting-memorization",
+    "title": "Predicting Memorization Before Fine-Tuning Language Models",
+    "authors": [
+      {
+        "given": "Jaydeep",
+        "family": "Borkar"
+      },
+      {
+        "given": "Niloofar",
+        "family": "Mireshghallah"
+      },
+      {
+        "given": "David A.",
+        "family": "Smith"
+      }
+    ],
+    "first_public": "2026-11-28",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2611.38437",
+    "year": 2027,
+    "venue": "EACL 2027",
+    "paper_url": "https://arxiv.org/html/2611.38437v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.38437v1",
+    "doi": "10.48550/arXiv.2611.38437",
+    "arxiv": "2611.38437",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "One million 128-token sequences from WildChat.",
+    "summary": "The authors ranked WildChat passages by the risk that a model would memorize them during fine-tuning. To test a passage, they gave the model its first 50 tokens and checked whether it reproduced the next 50 exactly.",
+    "finding": "Qwen2.5-1.5B reproduced 4.87% of the continuations after training on the full sample. The rate fell to 4.54% after removing a random 10% of passages and to 2.90% after removing the 10% with the highest predicted risk.",
+    "evidence_url": "https://arxiv.org/html/2611.38437v1",
+    "evidence_note": "Section 3 defines the verbatim match test. Table 3 compares the two ways of filtering training passages.",
+    "bibtex_key": "borkar2026predictingmemorization",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/predicting-memorization/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Predicting Memorization Before Fine-Tuning Language Models",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2611.38437",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2611.38437v1."
+  },
+  {
+    "id": "multilingual-false-blocks",
+    "title": "Where the Language Gap Hides: False Blocks, Misses and Review Load of a Multilingual Input Guard on Naturally Authored Requests",
+    "authors": [
+      {
+        "given": "Xuechun",
+        "family": "Luo"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Wang"
+      }
+    ],
+    "first_public": "2026-12-01",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.00616",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.00616v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.00616v1",
+    "doi": "10.48550/arXiv.2612.00616",
+    "arxiv": "2612.00616",
+    "category": "safety",
+    "relationship": "uses",
+    "dataset_version": "WildChat",
+    "summary": "The authors tested how often the Qwen3Guard-8B safety filter blocks harmless requests in 20 languages. A panel reviewed opening messages from WildChat to identify requests the filter should allow.",
+    "finding": "At the looser setting, the filter blocked 1 of 557 English requests and an average of 0.47% of requests across the other languages. At the stricter setting, the rates rose to 6.5% and 6.2%.",
+    "evidence_url": "https://arxiv.org/html/2612.00616v1",
+    "evidence_note": "Section 5 reports false blocks on 5,957 opening requests that passed WildChat’s filters and the panel’s review.",
+    "bibtex_key": "luo2026multilingualfalseblocks",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/multilingual-false-blocks/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Where the Language Gap Hides: False Blocks, Misses and Review Load of a Multilingual Input Guard on Naturally Authored Requests",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.00616",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.00616v1."
+  },
+  {
+    "id": "muddlebench",
+    "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+    "authors": [
+      {
+        "given": "Beiduo",
+        "family": "Chen"
+      },
+      {
+        "given": "Muxi",
+        "family": "Chen"
+      },
+      {
+        "given": "Wenyu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Jianhuan",
+        "family": "Zhuo"
+      },
+      {
+        "given": "Tianwen",
+        "family": "Jiang"
+      },
+      {
+        "given": "Qiuyong",
+        "family": "Xiao"
+      },
+      {
+        "given": "Jihong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Barbara",
+        "family": "Plank"
+      }
+    ],
+    "first_public": "2026-12-03",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.05041",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.05041v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.05041v1",
+    "doi": "10.48550/arXiv.2612.05041",
+    "arxiv": "2612.05041",
+    "code_url": "https://github.com/Mckysse/MuddleBench",
+    "category": "evaluation",
+    "relationship": "extends",
+    "dataset_version": "5,000 user turns from WildChat.",
+    "summary": "Does a vague request always need a follow-up question? MuddleBench separates how clearly people word a request from whether they supply the information needed to act.",
+    "finding": "In the weighted WildChat sample, 33.3% of turns were ambiguous but complete. Another 6.2% were clearly worded but lacked information needed for the task.",
+    "evidence_url": "https://arxiv.org/html/2612.05041v1",
+    "evidence_note": "Table 2 reports the weighted estimates. Appendix C explains how the authors sampled and classified turns.",
+    "bibtex_key": "chen2026muddlebench",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/muddlebench/",
+    "relationship_label": "Extends WildChat",
+    "citation_title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.05041",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.05041v1."
+  },
+  {
+    "id": "refusal-carryover",
+    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+    "authors": [
+      {
+        "given": "Keuntae",
+        "family": "Kim"
+      },
+      {
+        "given": "Yong Suk",
+        "family": "Choi"
+      }
+    ],
+    "first_public": "2026-12-04",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.07331",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.07331v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.07331v1",
+    "doi": "10.48550/arXiv.2612.07331",
+    "arxiv": "2612.07331",
+    "category": "safety",
+    "relationship": "uses",
+    "dataset_version": "WildChat-1M",
+    "summary": "Does a model keep refusing once a user moves on to a harmless question? The authors replayed messages from WildChat with and without the earlier conversation.",
+    "finding": "Across eight models, an earlier refusal or jailbreak attempt raised the refusal rate for harmless follow-ups by 4.0 to 15.4 percentage points relative to matched conversations.",
+    "evidence_url": "https://arxiv.org/html/2612.07331v1",
+    "evidence_note": "Figure 1b compares the change in refusal rates when each model sees the preceding messages. The control conversations match the length of the histories with an earlier refusal or jailbreak attempt.",
+    "bibtex_key": "kim2026refusalcarryover",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/refusal-carryover/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.07331",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.07331v1."
+  },
+  {
+    "id": "expert-routing-privacy",
+    "title": "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference",
+    "authors": [
+      {
+        "given": "Zhongjiang",
+        "family": "Yao"
+      },
+      {
+        "given": "Shuangshuang",
+        "family": "Liang"
+      },
+      {
+        "given": "Chun",
+        "family": "Yang"
+      }
+    ],
+    "first_public": "2026-12-07",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.10721",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.10721v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10721v1",
+    "doi": "10.48550/arXiv.2612.10721",
+    "arxiv": "2612.10721",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "English prompts from a 60,000-conversation shard of WildChat-1M.",
+    "summary": "A mixture-of-experts model sends each token to a selection of smaller networks. The authors tested what an observer can learn about the user from the sequence of networks the model selects.",
+    "finding": "For OLMoE, the routing records distinguished prompts from the United States and five other countries with 69.2% accuracy in a binary test. They distinguished high from low moderation scores with 79.4% accuracy. Chance was 50% in both tests.",
+    "evidence_url": "https://arxiv.org/html/2612.10721v1",
+    "evidence_note": "Section VI describes the two labels. Table IV compares the results for OLMoE and Granite.",
+    "bibtex_key": "yao2026expertroutingprivacy",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/expert-routing-privacy/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.10721",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.10721v1."
+  },
+  {
+    "id": "harley",
+    "title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+    "authors": [
+      {
+        "given": "Ty",
+        "family": "Brassington"
+      },
+      {
+        "given": "Himani",
+        "family": "Paudayal"
+      },
+      {
+        "given": "Ryan",
+        "family": "Phan"
+      },
+      {
+        "given": "Mitchell",
+        "family": "Brown"
+      },
+      {
+        "given": "Tu",
+        "family": "Vu"
+      },
+      {
+        "given": "Marzena",
+        "family": "Karpinska"
+      }
+    ],
+    "first_public": "2026-12-07",
+    "date_note": "The authors revised the preprint on December 11, 2026.",
+    "date_source": "https://arxiv.org/abs/2612.10623",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.10623v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.10623v2",
+    "doi": "10.48550/arXiv.2612.10623",
+    "arxiv": "2612.10623",
+    "code_url": "https://github.com/TyBrassington/harley",
+    "project_url": "https://harley-sfu.github.io/harley-website/",
+    "category": "safety",
+    "relationship": "extends",
+    "dataset_version": "3,758 prompt sets from WildChat-4.8M-Full out of 5,215 in HARLEY.",
+    "summary": "HARLEY pairs versions of the same request with and without pressure to give a biased, deceptive or harmful answer. A third version rephrases the pressure.",
+    "finding": "Across 17 models and 200 human-reviewed sets, the share of misaligned replies rose from 4.3% on control prompts to 20.4% under pressure. Rephrasing the pressure produced a rate of 22.1%.",
+    "evidence_url": "https://arxiv.org/html/2612.10623v2",
+    "evidence_note": "Table 1 and Appendix B.2 describe the prompt sources and controls. Figure 1 compares model responses across prompt versions.",
+    "bibtex_key": "brassington2026harley",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/harley/",
+    "relationship_label": "Extends WildChat",
+    "citation_title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.10623",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.10623v2."
+  },
+  {
+    "id": "empathy-rewards",
+    "title": "Do Empathy Rewards Reflect Real Users?",
+    "authors": [
+      {
+        "given": "Xinche",
+        "family": "Zhang"
+      },
+      {
+        "given": "Runmin",
+        "family": "Gan"
+      },
+      {
+        "given": "Shanghong",
+        "family": "Xie"
+      },
+      {
+        "given": "Zhiyuan",
+        "family": "Ma"
+      },
+      {
+        "given": "Tianlin",
+        "family": "Huo"
+      },
+      {
+        "given": "Sen",
+        "family": "Song"
+      }
+    ],
+    "first_public": "2026-12-08",
+    "date_note": "The authors revised the preprint on December 9, 2026.",
+    "date_source": "https://arxiv.org/abs/2612.12758",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.12758v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.12758v2",
+    "doi": "10.48550/arXiv.2612.12758",
+    "arxiv": "2612.12758",
+    "category": "evaluation",
+    "relationship": "uses",
+    "dataset_version": "2,926 conversations from the non-toxic release of WildChat-4.8M and 1,020 from ShareChat.",
+    "summary": "The authors used the next user message to assess reactions to emotional support. They tested how much seeing the assistant’s reply improves predictions over reading the conversation up to that point.",
+    "finding": "On users held out of training, Qwen3-4B predicted reactions with an AUC of 0.756 from the conversation history alone and 0.770 with the assistant’s reply included.",
+    "evidence_url": "https://arxiv.org/html/2612.12758v2",
+    "evidence_note": "Section 2 describes the support conversations and reaction labels. Figure 2a compares predictions with and without the reply.",
+    "bibtex_key": "zhang2026empathyrewards",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/empathy-rewards/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Do Empathy Rewards Reflect Real Users?",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.12758",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.12758v2."
+  },
+  {
+    "id": "rubric-as-a-variable",
+    "title": "Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability",
+    "authors": [
+      {
+        "given": "Chao",
+        "family": "Li"
+      },
+      {
+        "given": "Yingying",
+        "family": "Yu"
+      },
+      {
+        "given": "Ruixia",
+        "family": "Sheng"
+      },
+      {
+        "given": "Tao",
+        "family": "Wang"
+      },
+      {
+        "given": "Bengu",
+        "family": "Wu"
+      }
+    ],
+    "first_public": "2026-12-14",
+    "date_note": "The authors revised the preprint on December 18, 2026.",
+    "date_source": "https://arxiv.org/abs/2612.22475",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.22475v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.22475v2",
+    "doi": "10.48550/arXiv.2612.22475",
+    "arxiv": "2612.22475",
+    "code_url": "https://github.com/Chao1208/rubric-as-a-variable",
+    "category": "evaluation",
+    "relationship": "uses",
+    "dataset_version": "240 single-turn requests in Chinese from WildChat-1M, with 40 in each of six task categories.",
+    "summary": "The authors rewrote one grading rule at a time and asked nine models to score the same answers again. They compared each change with a paraphrase that kept the rule intact.",
+    "finding": "Making a rule subjective increased the adjusted rate of verdict changes by 7.3 percentage points over paraphrasing it. Combining requirements increased it by 4.4 points and removing context by 3.0 points.",
+    "evidence_url": "https://arxiv.org/html/2612.22475v2",
+    "evidence_note": "Section 3.1 describes the 240 tasks. Section 4.1 defines the adjustment for repeat judgments. Sections 5.1–5.2 report the sample sizes and results.",
+    "bibtex_key": "li2026rubricasavariable",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/rubric-as-a-variable/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.22475",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.22475v2."
+  },
+  {
+    "id": "silent-model-updates",
+    "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+    "authors": [
+      {
+        "given": "Zihan",
+        "family": "Chen"
+      },
+      {
+        "given": "Di",
+        "family": "Zhu"
+      },
+      {
+        "given": "Lei Nico",
+        "family": "Zheng"
+      }
+    ],
+    "first_public": "2026-12-14",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.22758",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.22758v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.22758v1",
+    "doi": "10.48550/arXiv.2612.22758",
+    "arxiv": "2612.22758",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "866,527 conversations from WildChat-4.8M, recorded from April 2023 through September 2024.",
+    "summary": "The authors matched model changes in WildChat’s public code history to the conversations recorded before and after each change. Seven updates were silent and two were announced.",
+    "finding": "A classifier distinguished replies from before and after each update with an AUC of 0.70 to 0.88. Across five GPT-4 updates, the share of conversations with a second user message rose by 0.2 percentage points.",
+    "evidence_url": "https://arxiv.org/html/2612.22758v1",
+    "evidence_note": "Sections 3.1–3.2 identify the switches. Sections 5.1–5.3 compare the replies and users’ next actions.",
+    "bibtex_key": "chen2026silentmodelupdates",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/silent-model-updates/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.22758",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.22758v1."
+  },
+  {
+    "id": "personal-conversation-histories",
+    "title": "What is personal in an AI conversation history? Concept co-occurrence networks against matched controls and null models",
+    "authors": [
+      {
+        "given": "Alexander",
+        "family": "Towell"
+      },
+      {
+        "given": "John D.",
+        "family": "Matta"
+      }
+    ],
+    "first_public": "2026-12-15",
+    "date_note": "Version 1 was posted on Research Square.",
+    "date_source": "https://www.researchsquare.com/article/rs-11956902/v1.pdf",
+    "year": 2026,
+    "venue": "Research Square preprint",
+    "paper_url": "https://www.researchsquare.com/article/rs-11956902/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-11956902/v1.pdf",
+    "doi": "10.21203/rs.3.rs-11956902/v1",
+    "publisher": "Research Square",
+    "date_label": "Posted",
+    "date_source_label": "Preprint",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "766 WildChat histories, including 121 with conversations at least 30 days apart used in the prediction test.",
+    "summary": "Towell and Matta compared the topics that recur in one person’s chats with those that recur in other people’s chats. They also tested whether the same pairs of concepts reappear together.",
+    "finding": "Distinctive topics persisted across gaps of 30 and 90 days. Removing near-duplicate conversations from the same day cut the predictive gain from a person’s own concept pairs by 72%.",
+    "evidence_url": "https://www.researchsquare.com/article/rs-11956902/v1.pdf",
+    "evidence_note": "Pages 10–13 and 19–22 describe the comparisons across time and the test excluding near duplicates.",
+    "bibtex_key": "towell2026personalconversationhistories",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/personal-conversation-histories/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "What is personal in an AI conversation history? Concept co-occurrence networks against matched controls and null models",
+    "citation_type": "manuscript",
+    "bibtex_type": "unpublished",
+    "citation_url": "https://www.researchsquare.com/article/rs-11956902/v1",
+    "citation_year": 2026,
+    "citation_note": "Version 1 · DOI 10.21203/rs.3.rs-11956902/v1."
+  },
+  {
+    "id": "privgate",
+    "title": "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+    "authors": [
+      {
+        "given": "Yaxuan",
+        "family": "Xie"
+      },
+      {
+        "given": "Pengcheng",
+        "family": "Xia"
+      },
+      {
+        "given": "Liu",
+        "family": "Wang"
+      },
+      {
+        "given": "Haoyu",
+        "family": "Wang"
+      }
+    ],
+    "first_public": "2026-12-15",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.23838",
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "paper_url": "https://arxiv.org/html/2612.23838v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23838v1",
+    "doi": "10.48550/arXiv.2612.23838",
+    "arxiv": "2612.23838",
+    "code_url": "https://github.com/UnrealdDei/PrivGate",
+    "category": "privacy",
+    "relationship": "uses",
+    "dataset_version": "170 six-turn conversations adapted from redacted WildChat exchanges. The authors assigned details from 100 fictional profiles.",
+    "summary": "Details shared in separate messages can identify a person when combined. PrivGate keeps track of what a user has already revealed and rewrites outgoing messages to limit further disclosure.",
+    "finding": "After six turns, the attacker uniquely identified the correct profile among 1,100 candidates in 91.2% of unprotected conversations and 9.4% of conversations with PrivGate.",
+    "evidence_url": "https://arxiv.org/html/2612.23838v1",
+    "evidence_note": "Section 6.2 describes the profiles and conversations. Table 1 reports identification and sensitive attribute disclosure.",
+    "bibtex_key": "xie2026privgate",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/privgate/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.23838",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.23838v1."
+  },
+  {
+    "id": "what-people-come-back-to",
+    "title": "What people come back to: the environmental statistics of need in conversations with an AI assistant",
+    "authors": [
+      {
+        "given": "Mickh",
+        "family": "Furutin"
+      }
+    ],
+    "first_public": "2026-12-16",
+    "date_note": "Zenodo dates the second version of the preprint to December 16, 2026.",
+    "date_source": "https://zenodo.org/records/25295354",
+    "year": 2026,
+    "venue": "Zenodo preprint",
+    "paper_url": "https://zenodo.org/records/25295354",
+    "pdf_url": "https://zenodo.org/api/records/25295354/files/furutin-2026-what-people-come-back-to.pdf/content",
+    "doi": "10.5281/zenodo.25295354",
+    "publisher": "Zenodo",
+    "date_label": "Published",
+    "date_source_label": "Zenodo record",
+    "category": "behavior",
+    "relationship": "uses",
+    "dataset_version": "10,265 histories reconstructed from WildChat-4.8M using hashed IP addresses and browser headers.",
+    "summary": "Which words will a person bring up again in a later session? Furutin compared predictions based on how often a word appeared, how recently it appeared and how its uses were spaced over time.",
+    "finding": "Across 8,158 held-out histories, the ACT-R memory model’s top five predictions captured 9.2% of the words that returned in the next session. Ranking words by frequency captured 8.8% and ranking by recency captured 7.8%.",
+    "evidence_url": "https://zenodo.org/api/records/25295354/files/furutin-2026-what-people-come-back-to.pdf/content",
+    "evidence_note": "Sections 3.1 and 3.2 describe how the study grouped sessions. Table 3 and Section 5.4 compare the three prediction rules.",
+    "bibtex_key": "furutin2026whatpeoplecomebackto",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/what-people-come-back-to/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "What people come back to: the environmental statistics of need in conversations with an AI assistant",
+    "citation_type": "manuscript",
+    "bibtex_type": "unpublished",
+    "citation_url": "https://zenodo.org/records/25295354",
+    "citation_year": 2026,
+    "citation_note": "Version 2 · DOI 10.5281/zenodo.25295354."
+  },
+  {
+    "id": "oasis",
+    "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+    "authors": [
+      {
+        "given": "Jiawei",
+        "family": "Chen"
+      },
+      {
+        "given": "Ruotong",
+        "family": "Pan"
+      },
+      {
+        "given": "Boxi",
+        "family": "Cao"
+      },
+      {
+        "given": "Yunfei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Lingdi",
+        "family": "Kong"
+      },
+      {
+        "given": "Wenwu",
+        "family": "Ou"
+      },
+      {
+        "given": "Xianpei",
+        "family": "Han"
+      },
+      {
+        "given": "Le",
+        "family": "Sun"
+      },
+      {
+        "given": "Xiangyu",
+        "family": "Wu"
+      },
+      {
+        "given": "Hongyu",
+        "family": "Lin"
+      }
+    ],
+    "first_public": "2026-12-18",
+    "date_note": "First arXiv version.",
+    "date_source": "https://arxiv.org/abs/2612.30186",
+    "year": 2027,
+    "venue": "ICLR 2027",
+    "paper_url": "https://arxiv.org/html/2612.30186v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.30186v1",
+    "doi": "10.48550/arXiv.2612.30186",
+    "arxiv": "2612.30186",
+    "project_url": "https://chenjiawei30.github.io/oasis/",
+    "category": "training",
+    "relationship": "uses",
+    "dataset_version": "WildChat",
+    "summary": "OASIS trains a user simulator on ThoughtTrace and uses it to generate possible concerns and needs that WildChat users left unstated. The assistant learns from these simulated thoughts alongside the dialogue.",
+    "finding": "After supervised fine-tuning, Qwen3-8B scored 24.71 on WildBench with simulated user thoughts and −17.50 with ordinary WildChat dialogue.",
+    "evidence_url": "https://arxiv.org/html/2612.30186v1",
+    "evidence_note": "Sections 3.2 and 3.3 describe the simulator and training procedure. Table 5 compares the two supervised training conditions.",
+    "bibtex_key": "chen2026oasis",
+    "record_url": "https://yuntiandeng.com/wildchat/papers/oasis/",
+    "relationship_label": "Uses WildChat",
+    "citation_title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+    "citation_type": "article-journal",
+    "bibtex_type": "misc",
+    "citation_url": "https://arxiv.org/abs/2612.30186",
+    "citation_year": 2026,
+    "citation_note": "arXiv:2612.30186v1."
   }
 ]

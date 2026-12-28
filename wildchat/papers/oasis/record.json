@@ -1,0 +1,7 @@
+---
+layout: null
+paper_id: oasis
+permalink: /wildchat/papers/oasis/record.json
+---
+{%- assign paper = site.data.wildchat.papers | where: 'id', page.paper_id | first -%}
+{{ paper | jsonify }}
