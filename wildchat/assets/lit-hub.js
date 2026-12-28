@@ -139,8 +139,9 @@
     }
 
     var bibtex = /^@[a-z]+\s*\{/.test(query) && !/\}\s*@[a-z]+\s*\{/.test(query);
-    var bibTitle = bibtex && (query.match(/,\s*title\s*=\s*\{+([^{}]+)\}+/) ||
-      query.match(/,\s*title\s*=\s*"([^{}"]+)"(?=\s*[,}])/));
+    var bibTitle = bibtex && (query.match(/,\s*title\s*=\s*\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})+)\}(?=\s*[,}])/) ||
+      query.match(/,\s*title\s*=\s*"((?:[^{}"]|\{[^{}"]*\})+)"(?=\s*[,}])/));
+    if (bibTitle) bibTitle = bibTitle[1].replace(/[{}]/g, "");
     var bibYear = bibtex && (query.match(/,\s*year\s*=\s*\{(20\d{2})\}/) ||
       query.match(/,\s*year\s*=\s*"(20\d{2})"(?=\s*[,}])/) ||
       query.match(/,\s*year\s*=\s*(20\d{2})(?=\s*[,}])/));
@@ -170,7 +171,7 @@
         matchesSearch = reference[2] === title || reference[2].startsWith(title + ".");
       }
       if (!matchesSearch && bibTitle && bibYear) {
-        matchesSearch = bibYear[1] === paper.dataset.citationYear && bibTitle[1] === normalizeSearch(paper.dataset.title);
+        matchesSearch = bibYear[1] === paper.dataset.citationYear && bibTitle === normalizeSearch(paper.dataset.title);
       }
       if (!matchesSearch && !link && key) {
         matchesSearch = (paper.dataset.bibtexKey || "").toLowerCase() === key;
