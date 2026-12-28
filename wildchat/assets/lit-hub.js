@@ -99,6 +99,7 @@
       link = link.slice(0, queryStart) + (keptParams.length ? "?" + keptParams.join("&") : "");
     }
     var arxiv = link.match(/^https?:\/\/arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?(?:\?.*)?$/i);
+    if (!link) arxiv = input.match(/^(?:arxiv:\s*)?(\d{4}\.\d{4,5})v[1-9]\d*$/i);
     var query = normalizeSearch(arxiv ? "arXiv:" + arxiv[1] : link || input);
     var cite = !link && input.match(/^\\cite[pt]?\{([^{}]+)\}$/i);
     var key = (cite ? cite[1].trim() : input).toLowerCase();
