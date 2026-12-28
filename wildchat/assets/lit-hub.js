@@ -155,6 +155,8 @@
     var titleField = query.match(/^title\s*=\s*(?:\{(.+)\}|"([^"]+)")\s*,?$/);
     if (titleField) pastedTitle = titleField[1] || titleField[2];
     if (!bibtex && !link) pastedTitle = pastedTitle.replace(/[{}]/g, "");
+    var initialName = !link && query.replace(/^([a-z ]+), ([a-z])\.$/, "$2. $1");
+    var byInitial = initialName && /^[a-z]\. [a-z ]+$/.test(initialName);
     var words = [];
     if (!link && query.indexOf(" ") !== -1 && !papers.some(function (paper) {
       return matchesVenue(paper) && normalizeSearch(paper.dataset.search).indexOf(query) !== -1;
@@ -188,6 +190,12 @@
         matchesSearch = Array.prototype.some.call(paper.querySelectorAll("h2 a, .wc-paper-links a"), function (a) {
           return a.href === link;
         });
+      }
+      if (byInitial) {
+        var authors = paper.querySelector(".wc-authors");
+        if (authors && authors.dataset.initials) {
+          matchesSearch = normalizeSearch(authors.dataset.initials).split("|").indexOf(initialName) !== -1;
+        }
       }
       var matchesFilters = Object.keys(state).every(function (name) {
         return tokenMatch(paper.dataset[name], state[name]);
