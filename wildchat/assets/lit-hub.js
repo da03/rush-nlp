@@ -209,7 +209,8 @@
       if (byInitial) {
         var authors = paper.querySelector(".wc-authors");
         if (authors && authors.dataset.initials) {
-          matchesSearch = normalizeSearch(authors.dataset.initials).split("|").indexOf(initialName) !== -1;
+          matchesSearch = normalizeSearch(authors.dataset.initials).split("|").indexOf(initialName) !== -1 ||
+            normalizeSearch(authors.textContent).split(", ").indexOf(query) !== -1;
         }
       }
       var matchesFilters = Object.keys(state).every(function (name) {
