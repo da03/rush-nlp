@@ -139,8 +139,11 @@
     }
 
     var bibtex = /^@[a-z]+\s*\{/.test(query) && !/\}\s*@[a-z]+\s*\{/.test(query);
-    var bibTitle = bibtex && query.match(/,\s*title\s*=\s*\{+([^{}]+)\}+/);
-    var bibYear = bibtex && query.match(/,\s*year\s*=\s*\{(20\d{2})\}/);
+    var bibTitle = bibtex && (query.match(/,\s*title\s*=\s*\{+([^{}]+)\}+/) ||
+      query.match(/,\s*title\s*=\s*"([^{}"]+)"(?=\s*[,}])/));
+    var bibYear = bibtex && (query.match(/,\s*year\s*=\s*\{(20\d{2})\}/) ||
+      query.match(/,\s*year\s*=\s*"(20\d{2})"(?=\s*[,}])/) ||
+      query.match(/,\s*year\s*=\s*(20\d{2})(?=\s*[,}])/));
     var reference = !link && query.replace(/\((20\d{2})\)(?=\. )/, "$1").match(/\b(20\d{2})\. (.+)$/);
     var pastedTitle = query.replace(/^"(.+)"[.,]?$|^“(.+)”[.,]?$/, "$1$2").replace(/[.,]$/, "");
     var words = [];
