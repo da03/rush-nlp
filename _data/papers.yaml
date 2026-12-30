@@ -224,6 +224,7 @@ papers:
       demo_url: https://interactivetraining.ai/live
       demo_label: Steer a training run
       pdf_url: https://arxiv.org/pdf/2607.18314
+      code: https://github.com/yuntian-group/interactive-training
       image: /images/interactive_training_2.gif
       conference: EACL 2027 Demo
       year: 2027
