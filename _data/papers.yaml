@@ -529,6 +529,7 @@ papers:
       authors: <strong>Yuntian Deng</strong>, Alexander M. Rush
       paper_url: https://proceedings.neurips.cc/paper_files/paper/2020/hash/01a0683665f38d8e5e567b3b15ca98bf-Abstract.html
       pdf_url: https://arxiv.org/pdf/2006.01112
+      code: https://github.com/harvardnlp/cascaded-generation
       image: /images/cascaded-generation.gif
       conference: NeurIPS 2020
       slides: /slides/neurips20_cascaded_generation_10min.pdf
