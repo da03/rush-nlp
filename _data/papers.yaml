@@ -482,6 +482,7 @@ papers:
       authors: <strong>Yuntian Deng</strong>, Volodymyr Kuleshov, Alexander M Rush
       paper_url: https://aclanthology.org/2022.emnlp-main.815/
       pdf_url: https://aclanthology.org/2022.emnlp-main.815.pdf
+      code: https://github.com/da03/criticize_text_generation
       image: /images/model_criticism.png
       conference: EMNLP 2022
       year: 2022
