@@ -596,6 +596,7 @@ papers:
       conference: EMNLP 2018
       paper_url: https://aclanthology.org/D18-1443/
       pdf_url: https://arxiv.org/pdf/1808.10792
+      code: https://github.com/sebastianGehrmann/bottom-up-summary
       image: /images/bottomup.png
       year: 2018
     - title: "OpenNMT: Neural Machine Translation Toolkit"
