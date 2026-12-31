@@ -526,6 +526,7 @@ papers:
       authors: Keyon Vafa, <strong>Yuntian Deng</strong>, David Blei, Alexander Rush
       paper_url: https://aclanthology.org/2021.emnlp-main.807/
       pdf_url: https://arxiv.org/pdf/2109.06387
+      code: https://github.com/keyonvafa/sequential-rationales
       image: /images/emnlp21_rationale.png
       slides: 
       conference: EMNLP 2021 (<strong>Oral</strong>)
