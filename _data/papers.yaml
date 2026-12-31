@@ -257,6 +257,7 @@ papers:
       authors: Wentao Zhang, Shariyar Murtaza, Junaid Bhatti, Utkarsh Soni, Yifan Nie, Eugene Wen, <strong>Yuntian Deng</strong>
       paper_url: https://aclanthology.org/2026.findings-emnlp.2198/
       pdf_url: https://aclanthology.org/2026.findings-emnlp.2198.pdf
+      code: https://github.com/yuntian-group/cdsep
       image: /images/control-data-flow.gif
       conference: EMNLP 2026 Findings
       year: 2026
