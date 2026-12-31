@@ -330,6 +330,7 @@ papers:
       authors: Yinxi Li, <strong>Yuntian Deng</strong>, Pengyu Nie
       paper_url: https://aclanthology.org/2026.acl-long.2199/
       pdf_url: https://aclanthology.org/2026.acl-long.2199.pdf
+      code: https://github.com/uw-swag/tokdrift
       image: /images/tokdrift.png
       conference: ACL 2026
       year: 2026
