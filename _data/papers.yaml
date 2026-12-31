@@ -312,6 +312,8 @@ papers:
       paper_url: https://openreview.net/forum?id=o5j63mCxIq
       demo_url: https://www.ai-observatory.org/#explorer
       demo_label: Explore AI usage
+      dataset_url: https://huggingface.co/datasets/aiobservatory/annotations
+      dataset_label: Get the annotations
       image: /images/ai-observatory-publications.png
       conference: NeurIPS 2026 Evaluations &amp; Datasets Track
       notes: <strong>Featured on <a href="https://www.washingtonpost.com/business/2026/08/18/ai-observatory-tries-reveal-how-people-really-use-technology/">The Washington Post homepage</a></strong><br>Long-form coverage in <strong><a href="https://www.technologyreview.com/2026/08/18/1142226/how-people-use-ai/">MIT Technology Review</a></strong>
