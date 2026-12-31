@@ -392,6 +392,8 @@ papers:
     - title: "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in the Wild"
       authors: Bill Yuchen Lin, <strong>Yuntian Deng</strong>, Khyathi Chandu, Faeze Brahman, Abhilasha Ravichander, Valentina Pyatkin, Nouha Dziri, Ronan Le Bras, Yejin Choi
       paper_url: https://arxiv.org/abs/2406.04770
+      dataset_url: https://huggingface.co/datasets/allenai/WildBench/viewer/v2/test
+      dataset_label: Explore WildBench
       pdf_url: https://arxiv.org/pdf/2406.04770
       code: https://github.com/allenai/WildBench
       image: /images/wildbench.png
