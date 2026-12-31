@@ -367,6 +367,7 @@ papers:
       authors: Xiaoyan Bai, Itamar Pres, <strong>Yuntian Deng</strong>, Chenhao Tan, Stuart Shieber, Fernanda Viégas, Martin Wattenberg, Andrew Lee
       paper_url: https://arxiv.org/abs/2510.00184
       pdf_url: https://arxiv.org/pdf/2510.00184
+      code: https://github.com/ajyl/icot
       image: /images/multiplication-transformers.png
       conference: arXiv 2025
       year: 2025
