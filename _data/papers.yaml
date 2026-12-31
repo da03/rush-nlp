@@ -351,6 +351,7 @@ papers:
       demo_url: https://aggregativeqa.com/dataview
       demo_label: Browse benchmark questions
       pdf_url: https://arxiv.org/pdf/2505.23765
+      code: https://github.com/yuntian-group/wildchat_aggregative_question_answering
       image: /images/aggregation.png
       conference: EMNLP 2025 (<strong>Oral</strong>)
       year: 2025
