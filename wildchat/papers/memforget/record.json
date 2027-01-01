@@ -1,0 +1,7 @@
+---
+layout: null
+paper_id: memforget
+permalink: /wildchat/papers/memforget/record.json
+---
+{%- assign paper = site.data.wildchat.papers | where: 'id', page.paper_id | first -%}
+{{ paper | jsonify }}

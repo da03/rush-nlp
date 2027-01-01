@@ -1,0 +1,7 @@
+---
+layout: null
+paper_id: iris-safety-evaluations
+permalink: /wildchat/papers/iris-safety-evaluations/record.json
+---
+{%- assign paper = site.data.wildchat.papers | where: 'id', page.paper_id | first -%}
+{{ paper | jsonify }}

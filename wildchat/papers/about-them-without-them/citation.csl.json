@@ -1,0 +1,7 @@
+---
+layout: null
+paper_id: about-them-without-them
+permalink: /wildchat/papers/about-them-without-them/citation.csl.json
+---
+{%- assign paper = site.data.wildchat.papers | where: 'id', page.paper_id | first -%}
+{% include wildchat/csl.json paper=paper %}
